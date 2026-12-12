@@ -162,21 +162,15 @@ const PAGES = {};
 
 /* ------------------------------------------------------------------ Overview */
 PAGES.overview = () => {
-  const s = D.summary, o = D.orders, ns = nextSession(s.as_of);
-  const sells = o.sell_next_open.length, buys = o.free_slots > 0 ? o.buy.length : 0;
-  let st, icon, title, text;
-  if (sells) { st = 'st-serious'; icon = '!'; title = `${sells} position${sells > 1 ? 's' : ''} to sell at ${dayName(ns)}'s open`; text = o.sell_next_open.map(x => esc(x.name)).join(', ') + ' closed below the trailing exit line.'; }
-  else if (o.free_slots > 0) { st = 'st-info'; icon = '↑'; title = `${o.free_slots} free slot${o.free_slots > 1 ? 's' : ''}: ${buys} buy-stop orders ready for ${dayName(ns)}`; text = 'Orders only fill if a stock trades above its trigger price.'; }
-  else { st = 'st-good'; icon = '✓'; title = `All ${s.slots} slots are full: nothing new to buy on ${dayName(ns)}`; text = `${o.protect.length} positions are being held. Each one has an exit line; nothing has crossed it.`; }
+  const s = D.summary;
   const inv = s.invested / s.equity * 100;
-  return head('NEW-B: buying fresh IPOs that break out', `A fixed set of rules that buys newly listed Indian mainboard stocks when they rise above the highest price of their first three trading days, and sells them with a trailing 15% safety net. The model portfolio below follows those rules exactly, every day.`) +
-    `<div class="banner"><div class="icon ${st}">${icon}</div><div><h3>${title}</h3><p>${text} <a href="#today">See the order sheet →</a></p></div></div>
-    <div class="kpis">
+  return head('Backtest: how the rules did since 2018', `A simulated ₹10 lakh account that followed the rules exactly from January 2018 to today. This is history, not your account: for what to do now, see <a href="#today">What to do today</a>.`) +
+    `<div class="kpis">
       ${kpi('Model portfolio today', inr(s.final), `started at ₹10 L on ${dt(s.start)}`)}
       ${kpi('Return per year (CAGR)', pct(s.cagr, 1, false), `Nifty 500: ${pct(s.bench['Nifty 500'].cagr, 1, false)}`)}
       ${kpi('Worst fall from a peak', pct(s.maxdd, 1), `Nifty 500: ${pct(s.bench['Nifty 500'].maxdd, 1)}`)}
       ${kpi('Trades won', pct(s.win_rate, 0, false), `${s.trades} closed trades`)}
-      ${kpi('Slots in use', `${s.open} / ${s.slots}`, `${pct(inv, 0, false)} of money invested`)}
+      ${kpi('Model slots in use', `${s.open} / ${s.slots}`, `${pct(inv, 0, false)} of its money invested`)}
       ${kpi('Now vs peak', s.current_dd > -0.05 ? 'At a high' : pct(s.current_dd, 1), 'how far below its best value')}
     </div>
     <h2>The idea in four steps</h2>
@@ -223,91 +217,89 @@ function yearEnds(dates, series) {
 
 /* ------------------------------------------------------------------ Today */
 PAGES.today = () => {
-  const o = D.orders, ns = nextSession(o.as_of), cap = ST.capital;
-  const scale = cap / o.equity;
-  const sec = (t, sub, body) => `<div class="card"><h3>${t}</h3><div class="sub">${sub}</div>${body}</div>`;
-  const sell = o.sell_next_open.length ? tableHTML([
-    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) }, { k: 'entry_px', label: 'Bought at', f: px }, { k: 'exit_px', label: 'Close today', f: px },
-    { k: 'ret', label: 'Result', f: v => pct(v) }], o.sell_next_open) : '<div class="empty">No position closed below its exit line today. Nothing to sell.</div>';
-  const filled = o.filled_today.length ? tableHTML([
-    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) }, { k: 'entry_px', label: 'Filled at', f: px }, { k: 'stop', label: 'Place stop-loss at', f: px }], o.filled_today)
-    : '<div class="empty">No buy order filled today.</div>';
-  const stopped = o.stopped_today.length ? `<p class="muted">Stopped out today (already sold by the stop-loss order): ${o.stopped_today.map(x => `${esc(x.name)} ${pct(x.ret)}`).join(', ')}.</p>` : '';
-  const prot = tableHTML([
-    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) },
-    { k: 'qty', label: 'Shares (your capital)', f: (v, r) => num(Math.floor(r.qty * scale)), title: 'Model quantity scaled to your capital' },
-    { k: 'entry_px', label: 'Bought at', f: px }, { k: 'last', label: 'Last close', f: px },
-    { k: 'hard_stop', label: 'Stop-loss order', f: px, title: 'Keep a stop-loss (SL-M) order here at all times: it sells intraday if the price touches it' },
-    { k: 'trail', label: 'Trailing exit line', f: px, title: '15% below the highest close since buying. Checked at the close.' },
-    { k: 'room_pct', label: 'Room to exit', f: v => pct(v), title: 'How far the price can fall before the exit triggers' },
-  ], o.protect);
-  const buyRows = o.buy.map(b => {
-    const amt = Math.min(cap * b.vol_size_pct / 100, 0.05 * b.tv_med20);
-    return { ...b, amt, qty: Math.floor(amt / b.trigger) };
-  });
+  const o = D.orders, ns = nextSession(o.as_of), cap = ST.capital, scale = cap / o.equity;
+  const nPos = o.protect.length, free = o.free_slots;
+  const buyRows = o.buy.map(b => { const amt = Math.min(cap * b.vol_size_pct / 100, 0.05 * b.tv_med20); return { ...b, amt, qty: Math.floor(amt / b.trigger) }; });
+  const todo = [];
+  if (o.sell_next_open.length) todo.push(`<b>Sell ${o.sell_next_open.length} stock${o.sell_next_open.length > 1 ? 's' : ''}</b> at the market open (see below).`);
+  if (o.filled_today.length) todo.push(`<b>Put a stop-loss</b> on the ${o.filled_today.length} stock${o.filled_today.length > 1 ? 's' : ''} bought today (see below).`);
+  if (free > 0 && buyRows.length) todo.push(`<b>Place ${buyRows.length} buy orders</b> (GTT) for your ${free} empty slot${free > 1 ? 's' : ''}. Most will not fill; that is normal.`);
+  if (nPos && !o.sell_next_open.length) todo.push(`<b>Nothing to do</b> for the ${nPos} stock${nPos > 1 ? 's' : ''} you hold: their stop-losses stay in place.`);
+  if (!todo.length) todo.push('<b>Nothing to do today.</b>');
+  const sec = (n, t, sub, body) => `<div class="card"><h3>${t}</h3>${sub ? `<div class="sub">${sub}</div>` : ''}${body}</div>`;
+  let h = head(`What to do before ${dayName(ns)}'s open (${dt(ns)})`, `Based on the market close of ${dt(o.as_of)}. This page is updated every weekday evening at about 7:30 pm.`);
+  if (!o.started) h += `<div class="banner"><div class="icon st-info">i</div><div><h3>You are starting fresh on ${dt(o.live_start)}</h3>
+      <p>You own nothing yet, so all ${D.summary.slots} slots are empty. Stocks that broke out before you started are not chased: you only buy <b>new</b> breakouts, using the orders below.</p></div></div>`;
+  h += `<div class="card"><h3>Your checklist</h3><ol class="list">${todo.map(t => `<li>${t}</li>`).join('')}</ol>
+      <div class="calc" style="margin-top:12px"><label for="cap"><b>Your capital</b></label><input id="cap" type="number" min="10000" step="10000" value="${cap}">
+      <span class="muted">${inr(cap)} · all share quantities below are worked out for this amount (saved only in your browser).</span></div>
+      <p class="caption" style="margin-top:8px">Your account: <b>${nPos} of ${D.summary.slots}</b> slots used · ${free} empty.</p></div>`;
+  if (o.sell_next_open.length) h += sec(1, 'Sell these at the open', 'They closed below their exit line today.', tableHTML([
+    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) }, { k: 'entry_px', label: 'You bought at', f: px }, { k: 'exit_px', label: 'Closed today at', f: px }, { k: 'ret', label: 'Result', f: v => pct(v) }], o.sell_next_open));
+  if (o.stopped_today.length) h += `<p class="muted">Already sold today by the stop-loss: ${o.stopped_today.map(x => `${esc(x.name)} (${pct(x.ret)})`).join(', ')}.</p>`;
+  if (o.filled_today.length) h += sec(2, 'Bought today: add a stop-loss now', 'Create a GTT <b>sell</b> order at this price so the stock is sold automatically if it falls 15%.', tableHTML([
+    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) }, { k: 'entry_px', label: 'Bought at', f: px }, { k: 'stop', label: 'Stop-loss price', f: px }], o.filled_today));
+  if (nPos) h += sec('·', `Stocks you hold (${nPos})`, 'Keep each stop-loss order in place. Each evening this page checks the exit line for you; if a stock closes below it, this page tells you to sell.', tableHTML([
+    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) }, { k: 'qty', label: 'Shares', f: (v, r) => num(Math.floor(r.qty * scale)) },
+    { k: 'entry_px', label: 'Bought at', f: px }, { k: 'last', label: 'Last close', f: px }, { k: 'hard_stop', label: 'Stop-loss order', f: px },
+    { k: 'trail', label: 'Exit if it closes below', f: px }, { k: 'room_pct', label: 'Room left', f: v => pct(v) }], o.protect));
   const buyTbl = tableHTML([
-    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) + (r.flag_discount ? ' ' + flagChip('discount', 'Listed >10% below issue price (logged, not a rule)') : '') },
-    { k: 'trigger', label: 'Trigger', f: px, title: 'Buy-stop trigger: one tick above the level' },
-    { k: 'limit', label: 'Limit', f: px, title: 'Do not pay more than this (trigger + 2%)' },
-    { k: 'last', label: 'Last close', f: px }, { k: 'distance_pct', label: 'Distance', f: v => pct(v), title: 'Last close vs the level' },
-    { k: 'vol_size_pct', label: 'Size', f: v => pct(v, 1, false), title: 'Share of capital: 15% × 3.92 / this stock\'s volatility, kept within 5–30%' },
-    { k: 'amt', label: 'Amount', f: inr }, { k: 'qty', label: 'Shares', f: v => num(v) },
-    { k: 'sessions_left', label: 'Days left', title: 'Sessions left in the 180-session entry window' },
+    { k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) },
+    { k: 'trigger', label: 'Trigger price', f: px, title: 'The order activates when the price reaches this' },
+    { k: 'limit', label: 'Limit price', f: px, title: 'The most you will pay' },
+    { k: 'qty', label: 'Quantity', f: v => `<b>${num(v)}</b>` }, { k: 'amt', label: '≈ Amount', f: inr },
+    { k: 'last', label: 'Price now', f: px }, { k: 'distance_pct', label: 'Must rise', f: v => v >= 0 ? 'at the level' : pct(-v, 1, false) },
   ], buyRows);
-  const full = o.free_slots <= 0;
-  return head(`Order sheet for ${dayName(ns)}, ${dt(ns)}`, `Everything to do before the market opens, computed from the close of ${dt(o.as_of)}. Enter your capital and every quantity is recalculated for you.`,
-    `<b>How to use this page</b>Work from top to bottom: (1) sell what must be sold, (2) protect what you hold, (3) place buy-stop orders only if a slot is free. Most days nothing changes: that is normal.`) +
-    `<div class="card calc"><label for="cap"><b>Your capital</b></label><input id="cap" type="number" min="10000" step="10000" value="${cap}">
-     <span class="muted">= ${inr(cap)}. Saved in this browser only. The model portfolio is ${inr(o.equity)}, so quantities are scaled by ${num(scale, 4)}.</span></div>
-    ${sec('1 · Sell at the open', 'These closed below their trailing exit line today. The backtest sold at that close; in practice sell at the next open.', sell + stopped)}
-    ${sec('2 · New positions: set the stop-loss', 'A buy order filled today. Place a stop-loss order 15% below the fill price straight away.', filled)}
-    ${sec(`3 · Keep protecting ${o.protect.length} open position${o.protect.length === 1 ? '' : 's'}`, 'Keep a stop-loss order at the hard stop. After each close, if the close is below the trailing exit line, sell at the next open.', prot)}
-    <div class="card"><h3>4 · Buy-stop orders ${full ? '(all slots full: do not place)' : `for ${o.free_slots} free slot${o.free_slots > 1 ? 's' : ''}`}</h3>
-      <div class="sub">${full ? `All ${D.summary.slots} slots are in use, so the rules say no new trades. This list shows what would be bought if a slot frees up; it is sorted by how close each stock is.` :
-      `Place a GTT / stop-limit buy order for each stock (trigger and limit as shown). The first ${o.free_slots} to fill take the free slots; then cancel the rest. Only stocks within 20% of their level are listed.`}</div>
-      ${o.crowding_30d >= 8 ? `<p>${flagChip('crowded market', '')} ${o.crowding_30d} IPO breakouts in the last 30 days. In 2024–26 crowded periods did worse; this is logged, not a rule.</p>` : ''}
-      <div style="${full ? 'opacity:.6' : ''}">${buyTbl}</div></div>` + footer();
+  h += free > 0 ? sec(3, `Buy orders for your ${free} empty slot${free > 1 ? 's' : ''}`,
+      `Place one <b>GTT buy</b> order per row. Each one waits and only buys if the stock rises to its trigger price. Quantities differ because calmer stocks get bigger positions.`,
+      buyTbl + `<div class="explain" style="margin-top:14px;max-width:none"><b>How to place a GTT buy order (Zerodha Kite; other brokers are similar)</b>
+        Search the stock → <b>Buy</b> → <b>Create GTT</b> → type <b>Single</b> → <i>Trigger price</i> = the trigger above, <i>Price</i> = the limit above, <i>Quantity</i> as shown → <b>Create</b>.
+        GTT orders stay active for a year, so you only enter them once. Delete a row's order when it drops off this list.</div>
+        <div class="card" style="margin:14px 0 0;box-shadow:none"><h3>When one of them buys</h3><ol class="list">
+        <li>Immediately create a GTT <b>sell</b> (stop-loss) at 15% below your buy price. Tomorrow evening this page will also show it.</li>
+        <li>If all ${D.summary.slots} slots are now full, delete the remaining buy orders.</li>
+        <li>From then on, check this page each evening. It tells you when to sell.</li></ol></div>
+        <p class="caption">Only stocks within 20% of their trigger are listed; the rest are on the <a href="#watchlist">watchlist</a>. The list changes every evening. If you run out of cash, your broker simply rejects the extra order: that is fine. This site assumes your orders fill as planned; if you missed one or got a different price, just keep following this page for the stocks you actually own.</p>`)
+    : sec(3, 'No new buy orders', `All ${D.summary.slots} slots are full. New breakouts are skipped until one of your stocks is sold.`, '');
+  return h + footer();
 };
 PAGES.today.after = () => {
   const i = $('#cap'); if (i) i.onchange = () => { const v = +i.value; if (v > 0) { ST.capital = v; localStorage.setItem('capital', v); render(); } };
 };
 
-/* ------------------------------------------------------------------ Positions */
-PAGES.positions = () => {
-  const P = D.positions.positions;
-  if (!P.length) return head('Open positions', '') + '<div class="empty">No open positions right now.</div>' + footer();
-  const tv = sum(P.map(p => p.value));
-  let h = head('Open positions', `${P.length} of ${D.summary.slots} slots in use · ${inr(tv)} invested in the model portfolio (${pct(tv / D.positions.equity * 100, 0, false)} of it).`,
-    `<b>How to read the charts</b>Candles show each day's price (blue = closed higher than it opened, red = lower). The dashed gray line is the <b>level</b> (the high of days 1–3). The blue line is the price we bought at. The red line is the <b>15% stop</b>. The orange step line is the <b>trailing exit line</b>: 15% below the highest close since buying. It only ever moves up. A close below it means sell.`);
-  h += chartCard('pos-room', 'How much room each position has', 'Distance from the last close down to the exit line (whichever of stop or trail is higher)', { cls: 'short' });
-  for (const p of P) {
-    h += `<div class="card"><div class="pos-head"><span class="big">${esc(p.name)}</span><span class="muted">${esc(tick(p.symbol))} · listed ${dt(p.listed)}</span>
+/* ------------------------------------------------------------------ Positions (your live account) */
+function posCards(P, prefix) {
+  return P.map(p => { const id = prefix + tick(p.symbol);
+    return `<div class="card"><div class="pos-head"><span class="big">${esc(p.name)}</span><span class="muted">${esc(tick(p.symbol))} · listed ${dt(p.listed)}</span>
       <span class="big">${pct(p.gain)}</span></div>
       <div class="facts"><span>Bought <b>${dt(p.entry)}</b> at <b>${px(p.entry_px)}</b></span><span>Last close <b>${px(p.last)}</b></span>
-      <span>Held <b>${p.days_held}</b> sessions</span><span>Highest close <b>${px(p.highest_close)}</b></span>
-      <span>Exit line <b>${px(p.exit_line)}</b> (${p.exit_rule})</span><span>Room <b>${pct(p.room_pct)}</b></span><span>Weight <b>${pct(p.pct_equity, 1, false)}</b> of portfolio</span></div>
-      <div class="chart-head"><div></div><div class="chart-tools"><button class="btn" data-tbl="pc-${esc(tick(p.symbol))}">Table</button></div></div>
-      <div id="card-pc-${esc(tick(p.symbol))}"><div class="chart" id="pc-${esc(tick(p.symbol))}"></div><div class="chart-table" id="pc-${esc(tick(p.symbol))}-tbl"></div></div></div>`;
-  }
-  return h + footer();
-};
-PAGES.positions.after = () => {
-  const P = D.positions.positions;
-  const s = [...P].sort((a, b) => a.room_pct - b.room_pct);
-  draw('pos-room', [{ type: 'bar', orientation: 'h', y: s.map(p => p.name), x: s.map(p => p.room_pct), marker: { color: css('--c1') }, text: s.map(p => pct(p.room_pct)), textposition: 'outside', textfont: { color: css('--ink') }, cliponaxis: false, hovertemplate: '%{y}: %{x:.1f}% above its exit line<extra></extra>' }],
-    { xaxis: { title: { text: 'Room before the exit triggers (%)' }, ticksuffix: '%', showgrid: true }, yaxis: { automargin: true }, margin: { l: 10, r: 50 } },
-    { cols: [{ k: 'name', label: 'Stock', l: 1 }, { k: 'exit_line', label: 'Exit line', f: px }, { k: 'last', label: 'Last', f: px }, { k: 'room_pct', label: 'Room', f: v => pct(v) }], rows: s });
+      <span>Held <b>${p.days_held}</b> days</span><span>Sell if it closes below <b>${px(p.exit_line)}</b></span><span>Room left <b>${pct(p.room_pct)}</b></span></div>
+      <div class="chart-head"><div></div><div class="chart-tools"><button class="btn" data-tbl="${id}">Table</button></div></div>
+      <div id="card-${id}"><div class="chart" id="${id}"></div><div class="chart-table" id="${id}-tbl"></div></div></div>`; }).join('');
+}
+function posCharts(P, prefix) {
   for (const p of P) {
-    const ch = p.chart, ed = ch.d.slice(p.entry_idx);
-    const pad = ch.d[Math.max(0, p.entry_idx - 40)];
-    candles('pc-' + tick(p.symbol), ch, [
+    const ch = p.chart, ed = ch.d.slice(p.entry_idx), pad = ch.d[Math.max(0, p.entry_idx - 40)];
+    candles(prefix + tick(p.symbol), ch, [
       { name: 'Level (days 1–3 high)', v: p.level, c: '--ink2', dash: 'dash' },
       { name: 'Bought at', x: ed, y: ed.map(() => p.entry_px), c: '--c1', dash: 'dot' },
-      { name: '15% stop', x: ed, y: ed.map(() => p.hard_stop), c: '--c8' },
-      { name: 'Trailing exit line', x: ed, y: p.trail_line, c: '--c2', shape: 'hv' },
-    ], [{ name: 'Entry', x: p.entry, y: p.entry_px, symbol: 'triangle-up', c: '--c1' }], { range: [pad, ch.d[ch.d.length - 1]] });
+      { name: '15% stop-loss', x: ed, y: ed.map(() => p.hard_stop), c: '--c8' },
+      { name: 'Exit line (trailing)', x: ed, y: p.trail_line, c: '--c2', shape: 'hv' },
+    ], [{ name: 'Bought', x: p.entry, y: p.entry_px, symbol: 'triangle-up', c: '--c1' }], { range: [pad, ch.d[ch.d.length - 1]] });
   }
+}
+PAGES.positions = () => {
+  const Pz = D.positions, P = Pz.positions, M = Pz.model_positions || [];
+  let h = head('My positions', `Your account since ${dt(Pz.live_start)}: ${P.length} of ${D.summary.slots} slots used.`,
+    P.length ? `<b>How to read the charts</b>Each candle is one day (blue = up day, red = down day). Dashed gray = the <b>level</b> the stock broke. Blue dotted = your buy price. Red = your <b>15% stop-loss</b>. Orange = the <b>exit line</b>, 15% under the best close so far; it only moves up. A close below the orange line means sell next morning.` : '');
+  h += P.length ? posCards(P, 'pc-') : `<div class="empty" style="margin-bottom:18px">You don't own anything yet. When one of your buy orders fills, the stock appears here with a chart showing its stop-loss and exit line.<br><a href="#today">See the buy orders →</a></div>`;
+  if (M.length) h += `<details class="card"><summary><b>For reference: the backtest model's current holdings (not yours)</b> <span class="muted">· ${M.length} stocks it bought before you started</span></summary>
+      <p class="muted" style="margin-top:10px">The simulated ₹10 lakh portfolio has been following the rules since 2018 and holds these right now. You do not buy them: they broke out before your start date.</p>
+      ${tableHTML([{ k: 'name', label: 'Stock', l: 1, f: (v, r) => name(r) }, { k: 'entry', label: 'Model bought', l: 1, f: dt }, { k: 'entry_px', label: 'At', f: px },
+        { k: 'last', label: 'Last', f: px }, { k: 'gain', label: 'Gain', f: v => pct(v) }, { k: 'exit_line', label: 'Exit line', f: px }], M)}</details>`;
+  return h + footer();
 };
+PAGES.positions.after = () => posCharts(D.positions.positions, 'pc-');
 
 /* ------------------------------------------------------------------ Watchlist */
 PAGES.watchlist = () => {
@@ -727,8 +719,8 @@ PAGES.system = () => {
 
 /* ================================================================== router */
 function render() {
-  const page = (location.hash.slice(1) || 'overview').split('?')[0], fn = PAGES[page] || PAGES.overview;
-  $$('.sidebar a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + (PAGES[page] ? page : 'overview')));
+  const page = (location.hash.slice(1) || 'today').split('?')[0], fn = PAGES[page] || PAGES.today;
+  $$('.sidebar a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + (PAGES[page] ? page : 'today')));
   const app = $('#app');
   try { app.innerHTML = fn(); if (fn.after) fn.after(); }
   catch (e) { console.error(e); app.innerHTML = `<div class="empty">This page could not be drawn: ${esc(e.message)}</div>`; }

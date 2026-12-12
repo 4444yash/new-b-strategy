@@ -427,19 +427,38 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
     eq_prev = daily.equity.shift(1).fillna(CAPITAL)
 
     # ---- trades (portfolio) and signals
-    L = L.copy(); L['exit_type'] = [label_exit(a, b, c) for a, b, c in zip(L.reason, L.entry_px, L.exit_px)]
-    trades = []
-    for tid, t in L.sort_values('entry').iterrows():
+    def trade_rows(L, eq_prev):
+        out = []
+        if L is None or not len(L):
+            return out
+        L = L.copy(); L['exit_type'] = [label_exit(a, b, c) for a, b, c in zip(L.reason, L.entry_px, L.exit_px)]
+        for tid, t in L.sort_values('entry').iterrows():
+            out.append(_trade_row(t, eq_prev))
+        return out
+
+    def _trade_row(t, eq_prev):
         dd = data[t.symbol]; c = dd.close.values
         peak = c[t.entry_idx:t.exit_idx + 1].max() / t.entry_px * 100 - 100
         e0 = float(eq_prev.get(pd.Timestamp(t.entry), np.nan))
-        trades.append(dict(symbol=t.symbol, name=nm(t.symbol), listed=t.list_date, entry=t.entry, entry_px=t.entry_px,
-                           exit=t.exit if t.reason != 'open' else None, exit_px=t.exit_px, reason=t.reason, exit_type=t.exit_type,
-                           hold=int(t.hold), ret=t.ret if t.reason != 'open' else (c[-1] / t.entry_px - 1) * 100,
-                           pnl=t.pnl, alloc=t.alloc, size_pct=t.alloc / e0 * 100 if e0 == e0 else None, peak_gain=peak,
-                           days_to_entry=int(t.entry_idx), in_sample=bool(t.in_sample),
-                           live=bool(pd.Timestamp(t.entry) >= LIVE_START)))
+        return dict(symbol=t.symbol, name=nm(t.symbol), listed=t.list_date, entry=t.entry, entry_px=t.entry_px,
+                    exit=t.exit if t.reason != 'open' else None, exit_px=t.exit_px, reason=t.reason, exit_type=t.exit_type,
+                    hold=int(t.hold), ret=t.ret if t.reason != 'open' else (c[-1] / t.entry_px - 1) * 100,
+                    pnl=t.pnl, alloc=t.alloc, size_pct=t.alloc / e0 * 100 if e0 == e0 else None, peak_gain=peak,
+                    days_to_entry=int(t.entry_idx), in_sample=bool(t.in_sample),
+                    live=bool(pd.Timestamp(t.entry) >= LIVE_START))
+
+    trades = trade_rows(L, eq_prev)
     taken = set(L.symbol)
+
+    # ---- the LIVE book: a real account that starts with no positions on LIVE_START and follows only new breakouts
+    TL = T[pd.to_datetime(T.entry) >= LIVE_START].reset_index(drop=True)
+    if len(TL) and (mkt.cal >= LIVE_START).any():
+        dL, LL = simulate(TL, Market(data, start=LIVE_START.strftime('%Y-%m-%d')), SIZING, SLOTS)
+        live_eq, live_cash = float(dL.equity.iloc[-1]), float(dL.cash.iloc[-1])
+        live_trades = trade_rows(LL, dL.equity.shift(1).fillna(CAPITAL))
+    else:
+        dL, LL, live_eq, live_cash, live_trades = None, None, float(CAPITAL), float(CAPITAL), []
+
     ent = T.entry.values
     sig = []
     for t in T.sort_values('entry').itertuples():
@@ -453,19 +472,28 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
     write_json('trades.json', dict(trades=trades, signals=sig))
 
     # ---- open positions, today's events
-    pos = []
-    for tid, t in L[L.reason == 'open'].iterrows():
+    def positions_of(L, eq):
+        out = []
+        if L is None or not len(L):
+            return out
+        for tid, t in L[L.reason == 'open'].iterrows():
+            out.append(_pos(t, eq))
+        return out
+
+    def _pos(t, eq):
         x = data[t.symbol]; c = x.close.values; px = t.entry_px; qty = t.alloc * (1 - COST_SIDE) / px
         hi = c[t.entry_idx:].max(); stop = px * (1 - PARAMS['stop']); trail = hi * (1 - PARAMS['trail'])
         trail_line = (pd.Series(c[t.entry_idx:]).cummax() * (1 - PARAMS['trail'])).round(2).tolist()
-        pos.append(dict(symbol=t.symbol, name=nm(t.symbol), listed=t.list_date, entry=t.entry, entry_idx=int(t.entry_idx),
+        return (dict(symbol=t.symbol, name=nm(t.symbol), listed=t.list_date, entry=t.entry, entry_idx=int(t.entry_idx),
                         entry_px=px, level=t.level, qty=int(qty), last=c[-1], last_date=x.date.iloc[-1], gain=(c[-1] / px - 1) * 100,
                         value=qty * c[-1], pct_equity=qty * c[-1] / eq * 100, highest_close=hi, hard_stop=stop, trail=trail,
                         exit_line=max(stop, trail), exit_rule='trail' if trail > stop else 'hard stop',
                         room_pct=(c[-1] / max(stop, trail) - 1) * 100, days_held=len(c) - 1 - int(t.entry_idx),
                         chart=ohlc(x), trail_line=trail_line))
-    exits_today = [x for x in trades if x['exit'] is not None and pd.Timestamp(x['exit']) == today]
-    entries_today = [x for x in trades if pd.Timestamp(x['entry']) == today]
+    model_pos = positions_of(L, eq)                       # backtest model portfolio (reference only)
+    pos = positions_of(LL, live_eq)                       # your live account
+    exits_today = [x for x in live_trades if x['exit'] is not None and pd.Timestamp(x['exit']) == today]
+    entries_today = [x for x in live_trades if pd.Timestamp(x['entry']) == today]
 
     # ---- watchlist (untraded, inside the 180-session window)
     traded = set(T.symbol); w = []
@@ -478,12 +506,12 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
         h, l, c = x.high.values, x.low.values, x.close.values
         lvl = h[:3].max(); atr = _atr_pct(h, l, c, n)
         pct = float(np.clip(0.15 * REF_ATR_PCT / atr, 0.05, 0.30)); tv = float(np.median((x.volume * x.close).values[-20:]))
-        amt = min(eq * pct, 0.05 * tv); iss = issue.get(sym)
+        amt = min(live_eq * pct, 0.05 * tv); iss = issue.get(sym)
         trig = tick_up(lvl + 0.01)
         w.append(dict(symbol=sym, name=nm(sym), listed=x.date.iloc[0], sessions=n, sessions_left=PARAMS['max_entry'] - n + 1,
                       level=lvl, trigger=trig, limit=tick_up(trig * 1.02), last=c[-1], last_date=x.date.iloc[-1],
                       distance_pct=(c[-1] / lvl - 1) * 100, atr_pct=atr, vol_size_pct=pct * 100, tv_med20=tv,
-                      model_size_pct=amt / eq * 100, model_qty=int(amt / trig) if trig else 0,
+                      model_size_pct=amt / live_eq * 100, model_qty=int(amt / trig) if trig else 0,
                       issue_price=iss, listing_open_vs_issue=(x.open.iloc[0] / iss - 1) * 100 if iss else None,
                       flag_discount=bool(iss and (x.open.iloc[0] / iss - 1) < -0.10), chart=ohlc(x)))
     w.sort(key=lambda r: -r['distance_pct'])
@@ -491,7 +519,8 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
 
     # ---- orders for the next session
     free = SLOTS - len(pos)
-    orders = dict(as_of=today, free_slots=free, open_positions=len(pos), equity=eq, cash=cash,
+    orders = dict(as_of=today, free_slots=free, open_positions=len(pos), equity=live_eq, cash=live_cash,
+                  live_start=LIVE_START, started=bool(today >= LIVE_START),
                   buy=[dict(symbol=r['symbol'], name=r['name'], trigger=r['trigger'], limit=r['limit'], level=r['level'],
                             last=r['last'], distance_pct=r['distance_pct'], vol_size_pct=r['vol_size_pct'], tv_med20=r['tv_med20'],
                             model_size_pct=r['model_size_pct'], model_qty=r['model_qty'], sessions_left=r['sessions_left'],
@@ -506,8 +535,9 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
                                 trail=p['trail'], exit_line=p['exit_line'], last=p['last'], room_pct=p['room_pct'],
                                 exit_rule=p['exit_rule']) for p in pos],
                   crowding_30d=crowd_now)
-    write_json('positions.json', dict(as_of=today, equity=eq, cash=cash, positions=pos, exits_today=exits_today,
-                                      entries_today=entries_today))
+    write_json('positions.json', dict(as_of=today, equity=live_eq, cash=live_cash, positions=pos, exits_today=exits_today,
+                                      entries_today=entries_today, live_trades=live_trades, live_start=LIVE_START,
+                                      model_equity=eq, model_positions=model_pos))
     write_json('orders.json', orders)
 
     # ---- equity, drawdown, benchmarks, calendar returns
@@ -551,10 +581,11 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
                    cagr=s['CAGR'], maxdd=s['maxDD'], calmar=s['Calmar'], sharpe=s['Sharpe'], vol=s['vol'],
                    cagr_18_23=s['CAGR_2018_23'], cagr_24_26=s['CAGR_2024_26'], dd_18_23=s['DD_2018_23'], dd_24_26=s['DD_2024_26'],
                    worst_year=s['worst_year'], avg_invested=s['avg_invested'], current_dd=float(dd.iloc[-1]),
-                   trades=len(cl), open=len(pos), win_rate=len(wins) / len(cl) * 100 if cl else None,
+                   trades=len(cl), open=len(model_pos), win_rate=len(wins) / len(cl) * 100 if cl else None,
                    avg_win=np.mean(wins) if wins else None, avg_loss=np.mean(losses) if losses else None,
                    profit_factor=gp / gl if gl else None, signals=len(T), skipped=len(T) - len(L),
-                   equity=eq, cash=cash, invested=eq - cash, free_slots=free, slots=SLOTS,
+                   equity=eq, cash=cash, invested=eq - cash, model_open=len(model_pos), free_slots=free, slots=SLOTS,
+                   live_equity=live_eq, live_open=len(pos),
                    n_buy=len(orders['buy']), n_sell=len(orders['sell_next_open']), n_watch=len(w),
                    universe=len(data), bench=bsum,
                    exit_mix_signals={k: int(sum(1 for x in sig if x['exit_type'] == k)) for k in ['stop', 'trail_loss', 'trail_profit', 'open']})
@@ -612,7 +643,7 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
     live = [x for x in sig if x['live']]
     exp = {k: sum(1 for x in hist if x['exit_type'] == k) / len(hist) * 100 for k in ['stop', 'trail_loss', 'trail_profit']}
     lc = [x for x in live if x['exit_type'] != 'open']
-    eq_live = e[e.index >= LIVE_START]
+    eq_live = dL.equity if dL is not None else e.iloc[0:0]
     write_json('scorecard.json', dict(live_start=LIVE_START, expected=exp,
                                       expected_big=sum(1 for x in hist if x['ret'] >= 50) / len(hist) * 100,
                                       live_closed=len(lc), live_open=sum(1 for x in live if x['exit_type'] == 'open'),

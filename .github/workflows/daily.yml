@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: '0 14 * * 1-5'    # 19:30 IST, Monday-Friday (after NSE publishes the bhavcopy)
     - cron: '30 4 * * 6'      # Saturday 10:00 IST: weekly run that also refreshes the risk statistics (--full)
+  push:                       # redeploy when the code or the site changes (data-only bot commits do not trigger runs)
+    branches: [main]
+    paths: ['engine/**', 'site/index.html', 'site/assets/**', '.github/workflows/**', 'requirements.txt']
   workflow_dispatch:          # "Run workflow" button in the Actions tab
     inputs:
       full:

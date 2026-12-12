@@ -129,3 +129,4 @@ dl.gloss dt { font-weight: 650; margin-top: 14px; } dl.gloss dd { margin: 2px 0 
 .footer { margin-top: 40px; font-size: 12.5px; color: var(--ink2); border-top: 1px solid var(--grid); padding-top: 14px; }
 .num-pos { color: var(--ink); } .arrow-up::before { content: "▲ "; color: var(--pos); font-size: 10px; } .arrow-down::before { content: "▼ "; color: var(--neg); font-size: 10px; }
 .wrap td { white-space: normal; min-width: 90px; } .wrap td:first-child { min-width: 150px; }
+details.card summary { cursor: pointer; } details.card summary::marker { color: var(--ink2); }
