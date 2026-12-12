@@ -1,0 +1,57 @@
+signals 332: big winners 47, small winners 110, losers 175
+
+=== A+B. KNOWN AT ENTRY: medians by group | Spearman rho with return, 2018-23 vs 2024+ ===
+feature                big win small win     loser | rho 18-23  rho 24+
+days_to_breakout         9.000     9.500     8.000 |     +0.09    +0.11  
+listing_pop              0.013    -0.007     0.016 |     +0.03    -0.17  
+pullback_depth          -0.129    -0.145    -0.153 |     +0.07    +0.05  
+gap_at_breakout         -0.032    -0.033    -0.040 |     +0.04    +0.19  
+fill_vs_prev_close       0.046     0.043     0.052 |     -0.08    -0.20  
+vol_ratio_prev5          0.214     0.183     0.249 |     -0.09    -0.19  
+range_before             0.110     0.109     0.127 |     -0.04    -0.14  
+entry_vs_list_open       0.063     0.054     0.086 |     -0.04    -0.17  
+atr_pct                  4.546     4.489     5.288 |     -0.04    -0.22  
+log_tv                   8.365     8.440     8.708 |     -0.12    -0.14  CONSISTENT
+n500_ret_1m              0.026     0.014     0.011 |     +0.08    +0.09  
+n500_ret_3m              0.060     0.023     0.026 |     -0.05    +0.06  
+n500_above_200dma        1.000     1.000     1.000 |     -0.12    -0.05  
+sc_ret_1m                0.023     0.017     0.012 |     +0.05    +0.07  
+sc_ret_3m                0.080     0.033     0.045 |     +0.00    -0.01  
+sc_above_50dma           1.000     1.000     1.000 |     +0.06    +0.07  
+ipo_breakouts_30d        3.000     5.000     6.000 |     -0.10    -0.18  CONSISTENT
+last10_mean_ret         -2.839    -3.367    -2.851 |     -0.15    -0.07  
+last10_win               0.300     0.300     0.300 |     -0.09    +0.03  
+
+=== BREAKOUT-DAY CLOSE (known at end of entry day): medians by group | Spearman rho with return, 2018-23 vs 2024+ ===
+feature                big win small win     loser | rho 18-23  rho 24+
+bday_close_vs_fill      -0.003     0.007    -0.008 |     +0.28    +0.31  CONSISTENT
+bday_vol_vs_avg          0.877     1.303     1.492 |     -0.02    -0.05  
+bday_close_loc           0.635     0.741     0.622 |     +0.21    +0.19  CONSISTENT
+
+=== C. AFTER ENTRY (not known at entry): medians by group | Spearman rho with return, 2018-23 vs 2024+ ===
+feature                big win small win     loser | rho 18-23  rho 24+
+ret_after_1d             0.023     0.029    -0.011 |     +0.40    +0.42  CONSISTENT
+ret_after_3d             0.042     0.047    -0.021 |     +0.52    +0.59  CONSISTENT
+ret_after_5d             0.042     0.065    -0.028 |     +0.51    +0.61  CONSISTENT
+ret_after_10d            0.073     0.129    -0.038 |     +0.61    +0.71  CONSISTENT
+mae_5d                  -0.055    -0.054    -0.079 |     +0.39    +0.52  CONSISTENT
+
+=== D. THE EARLY-DAYS SPLIT: how many of each group are below entry after k sessions ===
+after  1 sessions below entry: big winners 45% | small winners 27% | losers 59%
+after  3 sessions below entry: big winners 26% | small winners 21% | losers 61%
+after  5 sessions below entry: big winners 32% | small winners 20% | losers 62%
+after 10 sessions below entry: big winners 19% | small winners 12% | losers 69%
+
+=== E. CLUSTERING: does the IPO market run hot and cold? (outcome of a signal vs the last 10 closed signals) ===
+2018-23
+                 count  mean  median  big%
+last10_mean_ret                           
+cold                39  31.5    15.4  25.6
+mid                 38  23.1    -1.9  15.8
+hot                 38  20.4    -3.6  26.3
+2024+
+                 count  mean  median  big%
+last10_mean_ret                           
+cold                72   8.2     0.1   8.3
+mid                 64   7.4    -4.6  12.5
+hot                 67   8.2    -6.5   9.0

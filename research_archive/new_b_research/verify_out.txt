@@ -1,0 +1,32 @@
+
+################ BASE only (10% x 10) ################
+1. FCFS took 341 of 385 trades. Mean trade return: taken 7.25% | skipped 11.92% | all 7.79%  (win rate taken 42.2% vs skipped 40.9%)
+2. Reconciliation: start 1,000,000 + realized P&L of 341 closed trades 7,923,137 + open positions value 0 - their cost = 8,923,137; sim final equity 8,923,137
+   cash at end 8,923,137 = 1,000,000 + realized P&L 7,923,137 - capital still in open trades 0  -> open trades marked at 0
+   per-trade check: max |rupee-P&L return - price return net of costs| = 0.000000 pts
+3. NO-SELECTION: max 21 positions ever open at once -> size 1/21 = 4.76% each, every trade taken (384/385): CAGR 16.16% | maxDD -7.83% | Calmar 2.06 | ex-2024 9.00%
+4. BOUNDS (same slots & sizing):
+                                 CAGR%  maxDD%  Calmar  ex2024%  final_x   taken
+ORACLE WORST (future knowledge)   9.25  -28.02    0.33     8.68     2.18  350.00
+random selection 5th pct         18.67  -15.59    1.23    11.66     4.50  338.00
+random selection median          23.11  -14.11    1.65    13.60     6.21  343.00
+random selection 95th pct        27.34  -13.52    1.97    16.25     8.36  346.05
+ORACLE BEST (future knowledge)   37.42  -12.26    3.05    20.91    16.33  328.00
+ACTUAL FCFS sim                  28.29  -13.67    2.07    14.53     8.92  341.00
+   actual FCFS CAGR beats 97% of the 200 random selections
+
+################ BASE + S2 (7% x 14) ################
+1. FCFS took 725 of 912 trades. Mean trade return: taken 5.95% | skipped 2.55% | all 5.25%  (win rate taken 42.1% vs skipped 31.6%)
+2. Reconciliation: start 1,000,000 + realized P&L of 725 closed trades 13,039,819 + open positions value 0 - their cost = 14,039,819; sim final equity 14,039,819
+   cash at end 14,039,819 = 1,000,000 + realized P&L 13,039,819 - capital still in open trades -0  -> open trades marked at 0
+   per-trade check: max |rupee-P&L return - price return net of costs| = 0.000000 pts
+3. NO-SELECTION: max 34 positions ever open at once -> size 1/34 = 2.94% each, every trade taken (910/912): CAGR 16.17% | maxDD -12.58% | Calmar 1.29 | ex-2024 10.47%
+4. BOUNDS (same slots & sizing):
+                                 CAGR%  maxDD%  Calmar  ex2024%  final_x  taken
+ORACLE WORST (future knowledge)   1.53  -59.46    0.03     2.47     1.14  779.0
+random selection 5th pct         19.37  -25.95    0.80    13.62     4.74  741.0
+random selection median          23.52  -21.60    1.08    16.63     6.40  750.0
+random selection 95th pct        27.49  -17.68    1.49    19.49     8.45  758.0
+ORACLE BEST (future knowledge)   49.07  -14.92    3.29    31.66    33.38  694.0
+ACTUAL FCFS sim                  35.08  -15.17    2.31    24.48    14.04  725.0
+   actual FCFS CAGR beats 100% of the 200 random selections

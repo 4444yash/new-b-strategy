@@ -1,0 +1,84 @@
+
+######## BASE only (10% x 10) ########  actual: CAGR 28.29% maxDD -13.67% Calmar 2.07
+taken vs skipped by strategy:
+             count   mean
+strat taken              
+BASE  False     44  11.92
+      True     341   7.25
+old random-packing benchmark: inclusion rate by hold length (FCFS inclusion alongside):
+           mean_ret  random_pack_incl  fcfs_incl
+hold_q                                          
+short         -8.55              0.95       0.89
+mid-short      1.02              0.92       0.90
+mid-long       4.30              0.85       0.86
+long          36.27              0.84       0.89
+
+FAIR LUCK: miss 10% of signals at random, take the rest first-come-first-served (100 runs)
+          CAGR%  maxDD%  Calmar  ex2024%
+min       18.83  -16.56    1.34     9.54
+5th pct   21.80  -15.31    1.52    11.25
+median    26.62  -13.67    1.96    13.74
+95th pct  29.57  -11.93    2.36    16.64
+max       31.81  -11.65    2.50    18.29
+actual (no misses) CAGR is above 77% of these runs
+
+FAIR LUCK: miss 20% of signals at random, take the rest first-come-first-served (100 runs)
+          CAGR%  maxDD%  Calmar  ex2024%
+min       17.40  -16.22    1.21     8.97
+5th pct   19.05  -15.67    1.40     9.88
+median    25.27  -13.00    1.92    13.28
+95th pct  30.11  -11.53    2.42    16.72
+max       32.28  -10.59    2.62    18.19
+actual (no misses) CAGR is above 87% of these runs
+
+FAIR LUCK: miss 30% of signals at random, take the rest first-come-first-served (100 runs)
+          CAGR%  maxDD%  Calmar  ex2024%
+min       15.68  -18.19    0.89     6.25
+5th pct   16.87  -15.90    1.25     8.64
+median    22.98  -13.00    1.77    12.67
+95th pct  28.64  -10.86    2.52    16.67
+max       30.00   -9.59    2.67    17.31
+actual (no misses) CAGR is above 93% of these runs
+
+######## BASE + S2 (7% x 14) ########  actual: CAGR 35.08% maxDD -15.17% Calmar 2.31
+taken vs skipped by strategy:
+             count  mean
+strat taken             
+BASE  False     82  4.43
+      True     303  8.70
+S2    False    105  1.09
+      True     422  3.97
+old random-packing benchmark: inclusion rate by hold length (FCFS inclusion alongside):
+           mean_ret  random_pack_incl  fcfs_incl
+hold_q                                          
+short         -7.36              0.91       0.79
+mid-short     -1.40              0.83       0.74
+mid-long       2.18              0.80       0.78
+long          28.79              0.75       0.86
+
+FAIR LUCK: miss 10% of signals at random, take the rest first-come-first-served (100 runs)
+          CAGR%  maxDD%  Calmar  ex2024%
+min       27.23  -18.84    1.68    18.24
+5th pct   29.90  -17.82    1.77    20.24
+median    33.10  -15.46    2.13    22.76
+95th pct  35.93  -14.32    2.42    24.64
+max       37.00  -13.66    2.67    25.77
+actual (no misses) CAGR is above 90% of these runs
+
+FAIR LUCK: miss 20% of signals at random, take the rest first-come-first-served (100 runs)
+          CAGR%  maxDD%  Calmar  ex2024%
+min       22.28  -19.51    1.18    15.37
+5th pct   25.79  -17.92    1.58    17.24
+median    30.65  -15.51    1.96    20.47
+95th pct  34.11  -13.76    2.41    23.10
+max       35.91  -12.07    2.66    24.03
+actual (no misses) CAGR is above 97% of these runs
+
+FAIR LUCK: miss 30% of signals at random, take the rest first-come-first-served (100 runs)
+          CAGR%  maxDD%  Calmar  ex2024%
+min       19.84  -21.15    1.05    11.55
+5th pct   22.04  -19.55    1.20    13.54
+median    27.15  -15.08    1.75    18.03
+95th pct  31.83  -12.77    2.25    21.59
+max       34.51  -12.38    2.33    22.81
+actual (no misses) CAGR is above 100% of these runs

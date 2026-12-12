@@ -1,0 +1,749 @@
+{
+  "resolved": [
+    {
+      "num": 1,
+      "name": "Cello World",
+      "ticker": "CELLO.NS",
+      "listing_date": "06 Nov 2023",
+      "mcap": 14313,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\CELLO.NS.csv",
+      "total_bars": 157
+    },
+    {
+      "num": 2,
+      "name": "Transteel Seating",
+      "ticker": "TRANSTEEL.NS",
+      "listing_date": "06 Nov 2023",
+      "mcap": 141,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\TRANSTEEL.NS.csv",
+      "total_bars": 156
+    },
+    {
+      "num": 3,
+      "name": "Honasa Consumer",
+      "ticker": "HONASA.NS",
+      "listing_date": "07 Nov 2023",
+      "mcap": 10524,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\HONASA.NS.csv",
+      "total_bars": 157
+    },
+    {
+      "num": 4,
+      "name": "ESAF Small Finance Bank",
+      "ticker": "ESAFSFB.NS",
+      "listing_date": "10 Nov 2023",
+      "mcap": 3089,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ESAFSFB.NS.csv",
+      "total_bars": 157
+    },
+    {
+      "num": 5,
+      "name": "Laxmi Goldorna",
+      "ticker": "LGHL.NS",
+      "listing_date": "10 Nov 2023",
+      "mcap": 282,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\LGHL.NS.csv",
+      "total_bars": 162
+    },
+    {
+      "num": 6,
+      "name": "Micropro Software",
+      "ticker": "MICROPRO.NS",
+      "listing_date": "10 Nov 2023",
+      "mcap": 116,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MICROPRO.NS.csv",
+      "total_bars": 156
+    },
+    {
+      "num": 7,
+      "name": "Protean eGov Technologies",
+      "ticker": "PROTEAN.NS",
+      "listing_date": "13 Nov 2023",
+      "mcap": 3211,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\PROTEAN.NS.csv",
+      "total_bars": 92
+    },
+    {
+      "num": 8,
+      "name": "ASK Automotive",
+      "ticker": "ASKAUTOLTD.NS",
+      "listing_date": "15 Nov 2023",
+      "mcap": 5559,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ASKAUTOLTD.NS.csv",
+      "total_bars": 156
+    },
+    {
+      "num": 9,
+      "name": "Baba Food Processing",
+      "ticker": "BABA.BO",
+      "listing_date": "15 Nov 2023",
+      "mcap": 124,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\BABA.BO.csv",
+      "total_bars": 162
+    },
+    {
+      "num": 11,
+      "name": "Kalyani Cast-Tech",
+      "ticker": "KALYANI.BO",
+      "listing_date": "17 Nov 2023",
+      "mcap": 100,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\KALYANI.BO.csv",
+      "total_bars": 156
+    },
+    {
+      "num": 12,
+      "name": "Indian Renewable Energy Development Agency",
+      "ticker": "IREDA.NS",
+      "listing_date": "29 Nov 2023",
+      "mcap": 8601,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\IREDA.NS.csv",
+      "total_bars": 154
+    },
+    {
+      "num": 13,
+      "name": "Gandhar Oil Refinery",
+      "ticker": "GANDHAR.NS",
+      "listing_date": "30 Nov 2023",
+      "mcap": 1654,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\GANDHAR.NS.csv",
+      "total_bars": 154
+    },
+    {
+      "num": 14,
+      "name": "Tata Technologies",
+      "ticker": "TATATECH.NS",
+      "listing_date": "30 Nov 2023",
+      "mcap": 20283,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\TATATECH.NS.csv",
+      "total_bars": 154
+    },
+    {
+      "num": 15,
+      "name": "Fedbank Financial Services",
+      "ticker": "FEDFINA.NS",
+      "listing_date": "30 Nov 2023",
+      "mcap": 5207,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\FEDFINA.NS.csv",
+      "total_bars": 154
+    },
+    {
+      "num": 16,
+      "name": "Flair Writing Industries",
+      "ticker": "FLAIR.NS",
+      "listing_date": "01 Dec 2023",
+      "mcap": 3204,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\FLAIR.NS.csv",
+      "total_bars": 154
+    },
+    {
+      "num": 18,
+      "name": "Amic Forging",
+      "ticker": "AMIC.BO",
+      "listing_date": "06 Dec 2023",
+      "mcap": 132,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\AMIC.BO.csv",
+      "total_bars": 153
+    },
+    {
+      "num": 19,
+      "name": "Graphisads",
+      "ticker": "GRAPHISAD.NS",
+      "listing_date": "13 Dec 2023",
+      "mcap": 203,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\GRAPHISAD.NS.csv",
+      "total_bars": 151
+    },
+    {
+      "num": 20,
+      "name": "Accent Microcell",
+      "ticker": "ACCENTMIC.NS",
+      "listing_date": "15 Dec 2023",
+      "mcap": 295,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ACCENTMIC.NS.csv",
+      "total_bars": 151
+    },
+    {
+      "num": 21,
+      "name": "SJ Logistics",
+      "ticker": "SJLOGISTIC.NS",
+      "listing_date": "19 Dec 2023",
+      "mcap": 181,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\SJLOGISTIC.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 22,
+      "name": "DOMS Industries",
+      "ticker": "DOMS.NS",
+      "listing_date": "20 Dec 2023",
+      "mcap": 4794,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\DOMS.NS.csv",
+      "total_bars": 151
+    },
+    {
+      "num": 23,
+      "name": "India Shelter Finance",
+      "ticker": "INDIASHLTR.NS",
+      "listing_date": "20 Dec 2023",
+      "mcap": 5295,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\INDIASHLTR.NS.csv",
+      "total_bars": 151
+    },
+    {
+      "num": 24,
+      "name": "Inox India",
+      "ticker": "INOXINDIA.NS",
+      "listing_date": "21 Dec 2023",
+      "mcap": 5990,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\INOXINDIA.NS.csv",
+      "total_bars": 151
+    },
+    {
+      "num": 25,
+      "name": "Muthoot Microfin",
+      "ticker": "MUTHOOTMF.NS",
+      "listing_date": "26 Dec 2023",
+      "mcap": 4961,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MUTHOOTMF.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 26,
+      "name": "Motisons Jewellers",
+      "ticker": "MOTISONS.NS",
+      "listing_date": "26 Dec 2023",
+      "mcap": 541,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MOTISONS.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 27,
+      "name": "Suraj Estate Developers",
+      "ticker": "SURAJEST.NS",
+      "listing_date": "26 Dec 2023",
+      "mcap": 1597,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\SURAJEST.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 28,
+      "name": "Shanti Spintex",
+      "ticker": "SHANTI.NS",
+      "listing_date": "27 Dec 2023",
+      "mcap": 118,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\SHANTI.NS.csv",
+      "total_bars": 162
+    },
+    {
+      "num": 29,
+      "name": "RBZ Jewellers",
+      "ticker": "RBZJEWEL.NS",
+      "listing_date": "27 Dec 2023",
+      "mcap": 400,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\RBZJEWEL.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 30,
+      "name": "Credo Brands",
+      "ticker": "MUFTI.NS",
+      "listing_date": "27 Dec 2023",
+      "mcap": 1819,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MUFTI.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 31,
+      "name": "Happy Forgings",
+      "ticker": "HAPPYFORGE.NS",
+      "listing_date": "27 Dec 2023",
+      "mcap": 8007,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\HAPPYFORGE.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 32,
+      "name": "Electro Force",
+      "ticker": "EFORCE.NS",
+      "listing_date": "27 Dec 2023",
+      "mcap": 218,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\EFORCE.NS.csv",
+      "total_bars": 149
+    },
+    {
+      "num": 33,
+      "name": "Azad Engineering",
+      "ticker": "AZAD.NS",
+      "listing_date": "28 Dec 2023",
+      "mcap": 3098,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\AZAD.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 34,
+      "name": "Innova Captab",
+      "ticker": "INNOVACAP.NS",
+      "listing_date": "29 Dec 2023",
+      "mcap": 2564,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\INNOVACAP.NS.csv",
+      "total_bars": 150
+    },
+    {
+      "num": 35,
+      "name": "Supreme Power Equipment",
+      "ticker": "SUPREMEPWR.NS",
+      "listing_date": "29 Dec 2023",
+      "mcap": 162,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\SUPREMEPWR.NS.csv",
+      "total_bars": 149
+    },
+    {
+      "num": 38,
+      "name": "Kaushalya Logistics",
+      "ticker": "KLL.NS",
+      "listing_date": "08 Jan 2024",
+      "mcap": 139,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\KLL.NS.csv",
+      "total_bars": 147
+    },
+    {
+      "num": 39,
+      "name": "Jyoti CNC Automation",
+      "ticker": "JYOTICNC.NS",
+      "listing_date": "16 Jan 2024",
+      "mcap": 7528,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\JYOTICNC.NS.csv",
+      "total_bars": 147
+    },
+    {
+      "num": 40,
+      "name": "IBL Finance",
+      "ticker": "IBLFL.NS",
+      "listing_date": "16 Jan 2024",
+      "mcap": 126,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\IBLFL.NS.csv",
+      "total_bars": 146
+    },
+    {
+      "num": 42,
+      "name": "Australian Premium Solar",
+      "ticker": "APS.NS",
+      "listing_date": "18 Jan 2024",
+      "mcap": 107,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\APS.NS.csv",
+      "total_bars": 146
+    },
+    {
+      "num": 43,
+      "name": "Medi Assist Healthcare Services",
+      "ticker": "MEDIASSIST.NS",
+      "listing_date": "23 Jan 2024",
+      "mcap": 2941,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MEDIASSIST.NS.csv",
+      "total_bars": 146
+    },
+    {
+      "num": 44,
+      "name": "Epack Durable",
+      "ticker": "EPACK.NS",
+      "listing_date": "30 Jan 2024",
+      "mcap": 2207,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\EPACK.NS.csv",
+      "total_bars": 145
+    },
+    {
+      "num": 45,
+      "name": "Konstelec Engineers",
+      "ticker": "KONSTELEC.NS",
+      "listing_date": "30 Jan 2024",
+      "mcap": 106,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\KONSTELEC.NS.csv",
+      "total_bars": 144
+    },
+    {
+      "num": 47,
+      "name": "Nova Agritech",
+      "ticker": "NOVAAGRI.NS",
+      "listing_date": "31 Jan 2024",
+      "mcap": 379,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\NOVAAGRI.NS.csv",
+      "total_bars": 145
+    },
+    {
+      "num": 48,
+      "name": "Delaplex",
+      "ticker": "DELAPLEX.NS",
+      "listing_date": "02 Feb 2024",
+      "mcap": 175,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\DELAPLEX.NS.csv",
+      "total_bars": 144
+    },
+    {
+      "num": 49,
+      "name": "Megatherm Induction",
+      "ticker": "MEGATHERM.NS",
+      "listing_date": "05 Feb 2024",
+      "mcap": 203,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MEGATHERM.NS.csv",
+      "total_bars": 143
+    },
+    {
+      "num": 50,
+      "name": "BLS E-Services",
+      "ticker": "BLSE.NS",
+      "listing_date": "06 Feb 2024",
+      "mcap": 1227,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\BLSE.NS.csv",
+      "total_bars": 144
+    },
+    {
+      "num": 51,
+      "name": "Baweja Studios",
+      "ticker": "BAWEJA.NS",
+      "listing_date": "06 Feb 2024",
+      "mcap": 332,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\BAWEJA.NS.csv",
+      "total_bars": 143
+    },
+    {
+      "num": 53,
+      "name": "Italian Edibles",
+      "ticker": "ITALIANE.NS",
+      "listing_date": "12 Feb 2024",
+      "mcap": 100,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ITALIANE.NS.csv",
+      "total_bars": 142
+    },
+    {
+      "num": 54,
+      "name": "Jana Small Finance Bank",
+      "ticker": "JSFB.NS",
+      "listing_date": "14 Feb 2024",
+      "mcap": 4330,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\JSFB.NS.csv",
+      "total_bars": 143
+    },
+    {
+      "num": 55,
+      "name": "Rashi Peripherals",
+      "ticker": "RPTECH.NS",
+      "listing_date": "14 Feb 2024",
+      "mcap": 2049,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\RPTECH.NS.csv",
+      "total_bars": 143
+    },
+    {
+      "num": 56,
+      "name": "Capital Small Finance Bank",
+      "ticker": "CAPITALSFB.NS",
+      "listing_date": "14 Feb 2024",
+      "mcap": 2109,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\CAPITALSFB.NS.csv",
+      "total_bars": 143
+    },
+    {
+      "num": 57,
+      "name": "Alpex Solar",
+      "ticker": "ALPEXSOLAR.NS",
+      "listing_date": "15 Feb 2024",
+      "mcap": 281,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ALPEXSOLAR.NS.csv",
+      "total_bars": 142
+    },
+    {
+      "num": 58,
+      "name": "Entero Healthcare Solutions",
+      "ticker": "ENTERO.NS",
+      "listing_date": "16 Feb 2024",
+      "mcap": 5472,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ENTERO.NS.csv",
+      "total_bars": 143
+    },
+    {
+      "num": 59,
+      "name": "Wise Travel India",
+      "ticker": "WTICAB.NS",
+      "listing_date": "19 Feb 2024",
+      "mcap": 350,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\WTICAB.NS.csv",
+      "total_bars": 141
+    },
+    {
+      "num": 61,
+      "name": "Atmastco",
+      "ticker": "ATMASTCO.NS",
+      "listing_date": "23 Feb 2024",
+      "mcap": 190,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ATMASTCO.NS.csv",
+      "total_bars": 141
+    },
+    {
+      "num": 63,
+      "name": "Esconet Technologies",
+      "ticker": "ESCONET.NS",
+      "listing_date": "23 Feb 2024",
+      "mcap": 104,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ESCONET.NS.csv",
+      "total_bars": 141
+    },
+    {
+      "num": 64,
+      "name": "Interiors & More",
+      "ticker": "INM.NS",
+      "listing_date": "23 Feb 2024",
+      "mcap": 159,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\INM.NS.csv",
+      "total_bars": 141
+    },
+    {
+      "num": 65,
+      "name": "Zenith Drugs",
+      "ticker": "ZENITHDRUG.NS",
+      "listing_date": "27 Feb 2024",
+      "mcap": 136,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\ZENITHDRUG.NS.csv",
+      "total_bars": 140
+    },
+    {
+      "num": 66,
+      "name": "Deem Roll-Tech",
+      "ticker": "DEEM.NS",
+      "listing_date": "27 Feb 2024",
+      "mcap": 108,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\DEEM.NS.csv",
+      "total_bars": 140
+    },
+    {
+      "num": 67,
+      "name": "Juniper Hotels",
+      "ticker": "JUNIPER.NS",
+      "listing_date": "28 Feb 2024",
+      "mcap": 8010,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\JUNIPER.NS.csv",
+      "total_bars": 141
+    },
+    {
+      "num": 68,
+      "name": "GPT Healthcare",
+      "ticker": "GPTHEALTH.NS",
+      "listing_date": "29 Feb 2024",
+      "mcap": 1526,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\GPTHEALTH.NS.csv",
+      "total_bars": 141
+    },
+    {
+      "num": 69,
+      "name": "Sadhav Shipping",
+      "ticker": "SADHAV.NS",
+      "listing_date": "01 Mar 2024",
+      "mcap": 136,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\SADHAV.NS.csv",
+      "total_bars": 140
+    },
+    {
+      "num": 70,
+      "name": "Owais Metal and Mineral Processing",
+      "ticker": "OWAIS.NS",
+      "listing_date": "04 Mar 2024",
+      "mcap": 158,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\OWAIS.NS.csv",
+      "total_bars": 139
+    },
+    {
+      "num": 72,
+      "name": "Exicom Tele-Systems",
+      "ticker": "EXICOM.NS",
+      "listing_date": "05 Mar 2024",
+      "mcap": 1716,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\EXICOM.NS.csv",
+      "total_bars": 140
+    },
+    {
+      "num": 73,
+      "name": "Platinum Industries",
+      "ticker": "PLATIND.NS",
+      "listing_date": "05 Mar 2024",
+      "mcap": 939,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\PLATIND.NS.csv",
+      "total_bars": 140
+    },
+    {
+      "num": 74,
+      "name": "Mukka Proteins",
+      "ticker": "MUKKA.NS",
+      "listing_date": "07 Mar 2024",
+      "mcap": 840,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MUKKA.NS.csv",
+      "total_bars": 140
+    },
+    {
+      "num": 75,
+      "name": "M.V.K. Agro Food Product",
+      "ticker": "MVKAGRO.NS",
+      "listing_date": "07 Mar 2024",
+      "mcap": 186,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\MVKAGRO.NS.csv",
+      "total_bars": 139
+    },
+    {
+      "num": 76,
+      "name": "R K Swamy",
+      "ticker": "RKSWAMY.NS",
+      "listing_date": "12 Mar 2024",
+      "mcap": 1454,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\RKSWAMY.NS.csv",
+      "total_bars": 139
+    },
+    {
+      "num": 77,
+      "name": "Indus Infra Trust",
+      "ticker": "INDUSINVIT.BO",
+      "listing_date": "12 Mar 2024",
+      "mcap": 4429,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\INDUSINVIT.BO.csv",
+      "total_bars": 139
+    },
+    {
+      "num": 78,
+      "name": "J.G. Chemicals",
+      "ticker": "JGCHEM.NS",
+      "listing_date": "13 Mar 2024",
+      "mcap": 866,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\JGCHEM.NS.csv",
+      "total_bars": 139
+    },
+    {
+      "num": 79,
+      "name": "Sona Machinery",
+      "ticker": "SONAMAC.NS",
+      "listing_date": "13 Mar 2024",
+      "mcap": 196,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\SONAMAC.NS.csv",
+      "total_bars": 138
+    },
+    {
+      "num": 80,
+      "name": "Shree Karni Fabcom",
+      "ticker": "SHREE.BO",
+      "listing_date": "14 Mar 2024",
+      "mcap": 161,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\SHREE.BO.csv",
+      "total_bars": 147
+    },
+    {
+      "num": 81,
+      "name": "Gopal Snacks",
+      "ticker": "GOPAL.NS",
+      "listing_date": "14 Mar 2024",
+      "mcap": 4997,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\GOPAL.NS.csv",
+      "total_bars": 139
+    },
+    {
+      "num": 82,
+      "name": "Pune e-Stock Broking",
+      "ticker": "PESB.BO",
+      "listing_date": "15 Mar 2024",
+      "mcap": 130,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\PESB.BO.csv",
+      "total_bars": 138
+    },
+    {
+      "num": 83,
+      "name": "Pratham EPC Projects",
+      "ticker": "PRATHAM.NS",
+      "listing_date": "18 Mar 2024",
+      "mcap": 133,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\PRATHAM.NS.csv",
+      "total_bars": 137
+    },
+    {
+      "num": 84,
+      "name": "Popular Vehicles & Services",
+      "ticker": "PVSL.NS",
+      "listing_date": "19 Mar 2024",
+      "mcap": 2100,
+      "cache_file": "c:\\Users\\ASAD\\Desktop\\v42\\new_strategy\\data_cache\\PVSL.NS.csv",
+      "total_bars": 138
+    }
+  ],
+  "failed": [
+    [
+      10,
+      "ROX Hi-Tech",
+      "16 Nov 2023",
+      190,
+      "ROX.NS"
+    ],
+    [
+      17,
+      "Swashthik Plascon",
+      "05 Dec 2023",
+      151,
+      "SWASHTHIK.BO"
+    ],
+    [
+      36,
+      "Sameera Agro",
+      "01 Jan 2024",
+      214,
+      "SAMEERA.BO"
+    ],
+    [
+      37,
+      "Akanksha Power",
+      "03 Jan 2024",
+      102,
+      "AKANKSHA.NS"
+    ],
+    [
+      41,
+      "New Swan Multitech",
+      "18 Jan 2024",
+      126,
+      "NEWSWAN.BO"
+    ],
+    [
+      46,
+      "Addictive Learning Technology",
+      "30 Jan 2024",
+      223,
+      "LAWSIKHO.NS"
+    ],
+    [
+      52,
+      "Apeejay Surrendra Park Hotels",
+      "12 Feb 2024",
+      3307,
+      "PARKHTLS.NS"
+    ],
+    [
+      60,
+      "Vibhor Steel Tubes",
+      "20 Feb 2024",
+      286,
+      "VIBHOR.NS"
+    ],
+    [
+      62,
+      "Thaai Casting",
+      "23 Feb 2024",
+      178,
+      "THAAI.NS"
+    ],
+    [
+      71,
+      "Purv Flexipack",
+      "05 Mar 2024",
+      149,
+      "PURV.NS"
+    ],
+    [
+      85,
+      "AVP Infracon",
+      "20 Mar 2024",
+      187,
+      "AVP.NS"
+    ]
+  ]
+}

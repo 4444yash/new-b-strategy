@@ -1,0 +1,56 @@
+
+=================== ALL 332 SIGNALS ===================
+                                  trades  avg_net  median_net  share%
+exit                                                                 
+1. initial -15% stop                  85    -15.6       -15.5    25.6
+2. trail exit BELOW buy price         87     -7.9        -8.2    26.2
+3. trail exit AT/ABOVE buy price     151     40.0        20.7    45.5
+4. still open                          9     53.8        47.5     2.7
+   of the trail exits at/above buy price: 2 still a small NET loss after 0.5% costs (exit within 0.5% of entry)
+
+-- How deep did WINNERS go below the buy price? (intraday low; winners n=157, big winners >=50% n=47)
+   before first reaching +10%:
+     all winners  median  -5.8% | -15 to -12%: 9 | -12 to -10%: 9 | -10 to -8%: 26 | -8 to -5%: 45 | -5 to -2%: 46 | -2 to 0%: 22 | deeper than -10%: 11%
+     big winners  median  -5.9% | -15 to -12%: 3 | -12 to -10%: 2 | -10 to -8%: 9 | -8 to -5%: 14 | -5 to -2%: 9 | -2 to 0%: 10 | deeper than -10%: 11%
+   over the whole trade:
+     all winners  median  -5.9% | -15 to -12%: 9 | -12 to -10%: 9 | -10 to -8%: 26 | -8 to -5%: 49 | -5 to -2%: 44 | -2 to 0%: 20 | deeper than -10%: 11%
+     big winners  median  -5.9% | -15 to -12%: 3 | -12 to -10%: 2 | -10 to -8%: 9 | -8 to -5%: 16 | -5 to -2%: 8 | -2 to 0%: 9 | deeper than -10%: 11%
+   on a CLOSING basis (whole trade): winners median -1.1%, big winners median -2.4%, worst big winner -14.2%
+   sessions from entry to first +10%: winners median 3, big winners median 6
+-- the stopped-out trades: 85; how high did they get first? median best close -1.0%, 6% were up >= 5% at some close, 0% >= 10%
+-- deepest dips that still ended as BIG winners:
+       symbol   mae  mae_close   ret
+VIDYAWIRES.NS -14.5      -14.2  59.7
+HAPPSTMNDS.NS -13.7      -12.6  84.0
+ SHADOWFAX.NS -13.1      -10.2 158.2
+ANANDRATHI.NS -11.1       -9.6 493.2
+   KSHINTL.NS -10.8      -10.4 165.4
+    LXCHEM.NS  -9.6       -7.8 156.9
+
+=================== 133 PORTFOLIO TRADES ===================
+                                  trades  avg_net  median_net  share%
+exit                                                                 
+1. initial -15% stop                  34    -15.6       -15.5    25.6
+2. trail exit BELOW buy price         24     -7.8        -7.9    18.0
+3. trail exit AT/ABOVE buy price      72     52.4        21.3    54.1
+4. still open                          3     32.4        29.5     2.3
+   of the trail exits at/above buy price: 0 still a small NET loss after 0.5% costs (exit within 0.5% of entry)
+
+-- How deep did WINNERS go below the buy price? (intraday low; winners n=75, big winners >=50% n=26)
+   before first reaching +10%:
+     all winners  median  -4.9% | -15 to -12%: 1 | -12 to -10%: 6 | -10 to -8%: 9 | -8 to -5%: 20 | -5 to -2%: 27 | -2 to 0%: 12 | deeper than -10%: 9%
+     big winners  median  -4.9% | -15 to -12%: 0 | -12 to -10%: 2 | -10 to -8%: 5 | -8 to -5%: 6 | -5 to -2%: 7 | -2 to 0%: 6 | deeper than -10%: 8%
+   over the whole trade:
+     all winners  median  -5.2% | -15 to -12%: 1 | -12 to -10%: 6 | -10 to -8%: 9 | -8 to -5%: 22 | -5 to -2%: 27 | -2 to 0%: 10 | deeper than -10%: 9%
+     big winners  median  -5.4% | -15 to -12%: 0 | -12 to -10%: 2 | -10 to -8%: 5 | -8 to -5%: 7 | -5 to -2%: 7 | -2 to 0%: 5 | deeper than -10%: 8%
+   on a CLOSING basis (whole trade): winners median -0.5%, big winners median -2.0%, worst big winner -10.4%
+   sessions from entry to first +10%: winners median 3, big winners median 7
+-- the stopped-out trades: 34; how high did they get first? median best close -0.4%, 12% were up >= 5% at some close, 0% >= 10%
+-- deepest dips that still ended as BIG winners:
+       symbol   mae  mae_close   ret
+ANANDRATHI.NS -11.1       -9.6 493.2
+   KSHINTL.NS -10.8      -10.4 165.4
+    LXCHEM.NS  -9.6       -7.8 156.9
+ATHERENERG.NS  -9.6       -7.7  89.8
+VENUSPIPES.NS  -8.7       -7.9 250.9
+  LENSKART.NS  -8.6       -5.9  67.5

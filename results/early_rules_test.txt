@@ -1,0 +1,31 @@
+=== FROZEN ===
+frozen                                   CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9 | signal mean  13.6% 
+
+=== a. FAILED-BREAKOUT EXIT AT THE ENTRY-DAY CLOSE ===
+close < fill-0%                          CAGR  32.2 DD  -19.0 Calmar 1.70 | 18-23  28.6 DD  -19.0 | 24-26  39.9 DD  -14.9 | signal mean   7.4% | exits 168
+close < fill-2%                          CAGR  37.4 DD  -15.0 Calmar 2.49 | 18-23  37.7 DD  -14.4 | 24-26  36.7 DD  -15.0 | signal mean   9.9% | exits 86
+close < fill-4%                          CAGR  41.7 DD  -15.6 Calmar 2.68 | 18-23  41.3 DD  -14.4 | 24-26  42.7 DD  -15.6 | signal mean  12.1% | exits 34
+close < fill-6%                          CAGR  41.8 DD  -14.6 Calmar 2.87 | 18-23  40.6 DD  -14.4 | 24-26  44.3 DD  -14.6 | signal mean  12.7% | exits 17
+close loc < 0.2                          CAGR  41.6 DD  -15.4 Calmar 2.70 | 18-23  41.8 DD  -14.4 | 24-26  41.1 DD  -15.4 | signal mean  11.9% | exits 26
+close loc < 0.3                          CAGR  39.9 DD  -16.8 Calmar 2.37 | 18-23  42.1 DD  -15.8 | 24-26  35.5 DD  -16.8 | signal mean  11.7% | exits 50
+close < fill-2% or loc < 0.2             CAGR  36.3 DD  -15.0 Calmar 2.42 | 18-23  36.0 DD  -14.4 | 24-26  36.7 DD  -15.0 | signal mean   9.5% | exits 89
+
+=== b. BUY AT THE CLOSE OF A CONFIRMED BREAKOUT (instead of the buy-stop) ===
+close > LEVEL, close loc >= 0.0          CAGR  45.2 DD  -18.5 Calmar 2.44 | 18-23  43.6 DD  -18.5 | 24-26  48.5 DD  -16.2 | signal mean  14.8% | signals 300
+close > LEVEL, close loc >= 0.5          CAGR  44.1 DD  -18.7 Calmar 2.36 | 18-23  44.6 DD  -18.7 | 24-26  43.1 DD  -16.2 | signal mean  14.7% | signals 299
+close > LEVEL, close loc >= 0.7          CAGR  47.2 DD  -21.2 Calmar 2.23 | 18-23  43.4 DD  -21.2 | 24-26  55.3 DD  -15.1 | signal mean  15.4% | signals 291
+
+=== c. EARLY NO-PROGRESS EXIT ===
+below entry after 1 sessions -> sell     CAGR  34.5 DD  -16.2 Calmar 2.13 | 18-23  30.0 DD  -16.2 | 24-26  44.0 DD  -12.6 | signal mean   8.0% | exits 148
+below entry after 2 sessions -> sell     CAGR  46.5 DD  -14.5 Calmar 3.21 | 18-23  34.0 DD  -14.5 | 24-26  75.2 DD  -12.1 | signal mean  11.1% | exits 136
+below entry after 3 sessions -> sell     CAGR  44.5 DD  -15.4 Calmar 2.89 | 18-23  36.6 DD  -15.4 | 24-26  61.8 DD  -15.2 | signal mean  10.9% | exits 128
+below entry after 5 sessions -> sell     CAGR  40.1 DD  -21.0 Calmar 1.91 | 18-23  41.3 DD  -15.1 | 24-26  37.8 DD  -21.0 | signal mean   9.0% | exits 125
+below entry after 10 sessions -> sell    CAGR  43.0 DD  -16.1 Calmar 2.68 | 18-23  44.0 DD  -12.3 | 24-26  41.0 DD  -16.1 | signal mean  11.1% | exits 98
+below entry after 15 sessions -> sell    CAGR  36.7 DD  -17.3 Calmar 2.12 | 18-23  36.4 DD  -15.2 | 24-26  37.2 DD  -17.3 | signal mean   9.4% | exits 85
+
+=== d. SKIP WHEN THE IPO MARKET IS CROWDED ===
+skip if >= 4 breakouts in 30 days        CAGR  39.5 DD  -16.2 Calmar 2.44 | 18-23  43.7 DD  -16.2 | 24-26  31.3 DD  -13.4 | signal mean  23.5% | skipped 205
+skip if >= 6 breakouts in 30 days        CAGR  45.9 DD  -16.4 Calmar 2.80 | 18-23  46.8 DD  -14.4 | 24-26  44.0 DD  -16.4 | signal mean  22.3% | skipped 147
+skip if >= 8 breakouts in 30 days        CAGR  48.4 DD  -14.4 Calmar 3.36 | 18-23  46.8 DD  -14.4 | 24-26  51.8 DD  -11.0 | signal mean  19.5% | skipped 99
+skip if >= 10 breakouts in 30 days       CAGR  47.4 DD  -15.6 Calmar 3.03 | 18-23  46.8 DD  -14.4 | 24-26  48.6 DD  -15.6 | signal mean  16.5% | skipped 60
+skip if >= 12 breakouts in 30 days       CAGR  46.5 DD  -14.9 Calmar 3.12 | 18-23  46.8 DD  -14.4 | 24-26  46.0 DD  -14.9 | signal mean  14.7% | skipped 32

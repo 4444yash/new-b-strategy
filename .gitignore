@@ -1,0 +1,12 @@
+# scraped source pages (160 MB) and caches: re-creatable, not needed to run the strategy
+data/raw/
+research_archive/raw_caches/
+*.db
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.claude/
+*.log
+.DS_Store
+Thumbs.db

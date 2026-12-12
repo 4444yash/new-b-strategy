@@ -1,0 +1,52 @@
+symbol,name,cohort,yahoo_ticker,first_bar,bars,vol_gcd,status,daily_file
+AFIL.NS,Akme Fintrade (India) Limited,2. OOS 1 2024 H1,AFIL.NS,2024-06-26,588.0,10.0,included,data/ohlcv_daily_yahoo_added/AFIL.NS.csv
+ARISINFRA.NS,Arisinfra Solutions Limited,3. OOS 2 2024 H2,ARIS.NS,2025-06-25,340.0,1.0,included,data/ohlcv_daily_yahoo_added/ARISINFRA.NS.csv
+BABA.BO,Baba Food Processing,1. IS Dev 2023,BABA.BO,2023-06-01,846.0,1.0,excluded: WRONG TICKER (old company),
+BAJAJHFL.NS,Bajaj Housing Finance Limited,2. OOS 1 2024 H1,BAJAJHFL.NS,2024-09-16,532.0,1.0,included,data/ohlcv_daily_yahoo_added/BAJAJHFL.NS.csv
+BALAJEE.NS,Shree Tirupati Balajee FIBC Limited,2. OOS 1 2024 H1,BALAJEE.NS,2024-09-12,533.0,1.0,included,data/ohlcv_daily_yahoo_added/BALAJEE.NS.csv
+BAWEJA.NS,Baweja Studios,1. IS Dev 2023,BAWEJA.NS,2024-02-06,679.0,800.0,excluded: SME (lot-traded),
+BLSE.NS,BLS E-Services,1. IS Dev 2023,BLSE.NS,2024-02-06,681.0,2.0,included,data/ohlcv_daily_yahoo_added/BLSE.NS.csv
+CAPITALSFB.NS,Capital Small Finance Bank,1. IS Dev 2023,CAPITALSFB.NS,2024-02-14,674.0,1.0,included,data/ohlcv_daily_yahoo_added/CAPITALSFB.NS.csv
+CEIGALL.NS,Ceigall India Limited,2. OOS 1 2024 H1,CEIGALL.NS,2024-08-08,557.0,1.0,included,data/ohlcv_daily_yahoo_added/CEIGALL.NS.csv
+COTFAB.BO,United Cotfab Limited,2. OOS 1 2024 H1,COTFAB.BO,2024-06-24,588.0,2000.0,excluded: SME (lot-traded),
+DEEM.NS,Deem Roll-Tech,1. IS Dev 2023,DEEM.NS,2024-02-27,665.0,1000.0,excluded: SME (lot-traded),
+DELAPLEX.NS,Delaplex,1. IS Dev 2023,DELAPLEX.NS,2024-02-02,681.0,600.0,excluded: SME (lot-traded),
+DURLAX.NS,Durlax Top Surface Limited,2. OOS 1 2024 H1,DURLAX.NS,2024-06-26,587.0,2000.0,excluded: SME (lot-traded),
+ECOSMOBLTY.NS,Ecos (India) Mobility & Hospitality Limited,2. OOS 1 2024 H1,ECOSMOBLTY.NS,2024-09-04,540.0,1.0,included,data/ohlcv_daily_yahoo_added/ECOSMOBLTY.NS.csv
+EMMFORCE.BO,Emmforce Autotech Limited,2. OOS 1 2024 H1,EMMFORCE.BO,2024-04-30,624.0,1200.0,excluded: SME (lot-traded),
+ESAFSFB.NS,ESAF Small Finance Bank,1. IS Dev 2023,ESAFSFB.NS,2023-11-10,737.0,1.0,included,data/ohlcv_daily_yahoo_added/ESAFSFB.NS.csv
+FIRSTCRY.NS,Brainbees Solutions Limited,2. OOS 1 2024 H1,FIRSTCRY.NS,2024-08-13,555.0,1.0,included,data/ohlcv_daily_yahoo_added/FIRSTCRY.NS.csv
+FLAIR.NS,Flair Writing Industries,1. IS Dev 2023,FLAIR.NS,2023-12-01,724.0,1.0,included,data/ohlcv_daily_yahoo_added/FLAIR.NS.csv
+GANDHAR.NS,Gandhar Oil Refinery,1. IS Dev 2023,GANDHAR.NS,2023-11-30,726.0,1.0,included,data/ohlcv_daily_yahoo_added/GANDHAR.NS.csv
+GPTHEALTH.NS,GPT Healthcare,1. IS Dev 2023,GPTHEALTH.NS,2024-02-29,663.0,1.0,included,data/ohlcv_daily_yahoo_added/GPTHEALTH.NS.csv
+GRAPHISAD.NS,Graphisads,1. IS Dev 2023,GRAPHISAD.NS,2023-12-13,716.0,1200.0,excluded: SME (lot-traded),
+IEML.NS,Indian Emulsifiers Limited,2. OOS 1 2024 H1,IEML.NS,2024-05-22,611.0,1000.0,excluded: SME (lot-traded),
+ITALIANE.NS,Italian Edibles,1. IS Dev 2023,ITALIANE.NS,2024-02-12,675.0,2000.0,excluded: SME (lot-traded),
+KROSS.NS,Kross Limited,2. OOS 1 2024 H1,KROSS.NS,2024-09-16,532.0,1.0,included,data/ohlcv_daily_yahoo_added/KROSS.NS.csv
+MICROPRO.NS,Micropro Software,1. IS Dev 2023,MICROPRO.NS,2023-11-10,736.0,1600.0,excluded: SME (lot-traded),
+MUFTI.NS,Credo Brands,1. IS Dev 2023,MUFTI.NS,2023-12-27,708.0,1.0,included,data/ohlcv_daily_yahoo_added/MUFTI.NS.csv
+MUTHOOTMF.NS,Muthoot Microfin,1. IS Dev 2023,MUTHOOTMF.NS,2023-12-26,708.0,1.0,included,data/ohlcv_daily_yahoo_added/MUTHOOTMF.NS.csv
+NORTHARC.NS,Northern Arc Capital Limited,2. OOS 1 2024 H1,NORTHARC.NS,2024-09-24,526.0,1.0,included,data/ohlcv_daily_yahoo_added/NORTHARC.NS.csv
+PARKHOTELS.NS,PARKHOTELS,1. IS Dev 2023,PARKHOTELS.NS,2024-02-12,677.0,1.0,included,data/ohlcv_daily_yahoo_added/PARKHOTELS.NS.csv
+PNGJL.NS,P N Gadgil Jewellers Limited,2. OOS 1 2024 H1,PNGJL.NS,2024-09-17,531.0,1.0,included,data/ohlcv_daily_yahoo_added/PNGJL.NS.csv
+PROTEAN.NS,Protean eGov Technologies,1. IS Dev 2023,PROTEAN.NS,2025-02-06,432.0,1.0,"excluded: CHECK: Yahoo starts 2025, listed Nov 2023",
+PURVFLEXI.NS,PURVFLEXI,1. IS Dev 2023,PURVFLEXI.NS,2024-03-05,659.0,1600.0,excluded: SME (lot-traded),
+PVSL.NS,Popular Vehicles & Services,1. IS Dev 2023,PVSL.NS,2024-03-19,651.0,1.0,included,data/ohlcv_daily_yahoo_added/PVSL.NS.csv
+QUESTLAB.NS,Quest Laboratories Limited,2. OOS 1 2024 H1,QUESTLAB.NS,2024-05-23,610.0,1200.0,excluded: SME (lot-traded),
+RULKA.NS,Rulka Electricals Limited,2. OOS 1 2024 H1,RULKA.NS,2024-05-24,609.0,600.0,excluded: SME (lot-traded),
+SCHLOSS.NS,Schloss Bangalore Limited (The Leela),3. OOS 2 2024 H2,THELEELA.NS,2025-06-02,357.0,1.0,included,data/ohlcv_daily_yahoo_added/SCHLOSS.NS.csv
+SHANTI.NS,Shanti Spintex,1. IS Dev 2023,SHANTI.NS,2023-06-01,848.0,1.0,excluded: WRONG TICKER (old company),
+SPCL.NS,Shivalic Power Control Limited,2. OOS 1 2024 H1,SPCL.NS,2024-07-01,584.0,1200.0,excluded: SME (lot-traded),
+SPL.BO,SPL,1. IS Dev 2023,SPL.BO,2023-12-05,721.0,1600.0,excluded: SME (lot-traded),
+SSDL.BO,Saraswati Saree Depot Limited,2. OOS 1 2024 H1,SSDL.BO,2024-08-20,549.0,1.0,included,data/ohlcv_daily_yahoo_added/SSDL.BO.csv
+STYLEBAAZA.NS,Baazar Style Retail Limited,2. OOS 1 2024 H1,STYLEBAAZA.NS,2024-09-06,538.0,1.0,included,data/ohlcv_daily_yahoo_added/STYLEBAAZA.NS.csv
+SWANAGRO.BO,SWANAGRO,1. IS Dev 2023,SWANAGRO.BO,2024-01-18,689.0,2000.0,excluded: SME (lot-traded),
+TATATECH.NS,Tata Technologies,1. IS Dev 2023,TATATECH.NS,2023-11-30,726.0,1.0,included,data/ohlcv_daily_yahoo_added/TATATECH.NS.csv
+THREEMPAPE.BO,Three M Paper Boards Limited,2. OOS 1 2024 H1,THREEMPAPE.BO,2024-07-22,570.0,2000.0,excluded: SME (lot-traded),
+TUNWAL.NS,Tunwal E-Motors Limited,2. OOS 1 2024 H1,TUNWAL.NS,2024-07-23,569.0,2000.0,excluded: SME (lot-traded),
+UNIECOM.NS,Unicommerce eSolutions Limited,2. OOS 1 2024 H1,UNIECOM.NS,2024-08-13,555.0,1.0,included,data/ohlcv_daily_yahoo_added/UNIECOM.NS.csv
+VISHAL.NS,Vishal Mega Mart Limited,3. OOS 2 2024 H2,VMM.NS,2024-12-18,468.0,1.0,included,data/ohlcv_daily_yahoo_added/VISHAL.NS.csv
+VRAJ.NS,Vraj Iron and Steel Limited,2. OOS 1 2024 H1,VRAJ.NS,2024-07-03,583.0,1.0,included,data/ohlcv_daily_yahoo_added/VRAJ.NS.csv
+VSTL.NS,VSTL,1. IS Dev 2023,VSTL.NS,2024-02-20,671.0,1.0,included,data/ohlcv_daily_yahoo_added/VSTL.NS.csv
+WCIL.NS,Western Carriers (India) Limited,2. OOS 1 2024 H1,WCIL.NS,2024-09-24,526.0,1.0,included,data/ohlcv_daily_yahoo_added/WCIL.NS.csv
+STANDARD.NS,Standard Glass Lining Technology Limited,3. OOS 2 2024 H2,,,,,excluded: no Yahoo data found,

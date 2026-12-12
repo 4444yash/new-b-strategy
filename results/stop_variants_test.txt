@@ -1,0 +1,36 @@
+=== FROZEN (check: must be 47.65 / -14.92) ===
+frozen: stop 15%, no breakeven       CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9 | signal mean  13.6% big>=50%: 47
+
+=== 1. BREAKEVEN STOP after the trade reaches +X% ===
+BE on high  +5% -> stop at +0%       CAGR  28.4 DD  -20.6 Calmar 1.38 | 18-23  27.4 DD  -20.6 | 24-26  30.3 DD  -16.7 | signal mean   5.3% big>=50%: 23 | breakeven exits 163
+BE on high  +5% -> stop at +1%       CAGR  28.5 DD  -20.5 Calmar 1.39 | 18-23  25.2 DD  -20.5 | 24-26  35.4 DD  -15.6 | signal mean   4.8% big>=50%: 20 | breakeven exits 161
+BE on high  +8% -> stop at +0%       CAGR  33.7 DD  -20.6 Calmar 1.64 | 18-23  33.8 DD  -20.6 | 24-26  33.6 DD  -14.3 | signal mean   6.9% big>=50%: 30 | breakeven exits 143
+BE on high  +8% -> stop at +1%       CAGR  33.3 DD  -20.5 Calmar 1.62 | 18-23  30.7 DD  -20.5 | 24-26  38.7 DD  -14.7 | signal mean   6.4% big>=50%: 27 | breakeven exits 151
+BE on high  +10% -> stop at +0%      CAGR  41.2 DD  -13.9 Calmar 2.96 | 18-23  38.6 DD  -13.9 | 24-26  46.6 DD  -13.4 | signal mean   8.1% big>=50%: 34 | breakeven exits 119
+BE on high  +10% -> stop at +1%      CAGR  39.6 DD  -15.8 Calmar 2.51 | 18-23  36.6 DD  -15.8 | 24-26  45.7 DD  -12.5 | signal mean   7.4% big>=50%: 31 | breakeven exits 131
+BE on high  +15% -> stop at +0%      CAGR  44.4 DD  -15.0 Calmar 2.95 | 18-23  42.4 DD  -15.0 | 24-26  48.6 DD  -14.9 | signal mean  10.7% big>=50%: 42 | breakeven exits 64
+BE on high  +15% -> stop at +1%      CAGR  44.1 DD  -16.9 Calmar 2.62 | 18-23  40.1 DD  -16.9 | 24-26  52.5 DD  -14.7 | signal mean  10.0% big>=50%: 40 | breakeven exits 73
+BE on high  +20% -> stop at +0%      CAGR  48.5 DD  -15.2 Calmar 3.19 | 18-23  47.9 DD  -15.2 | 24-26  49.7 DD  -14.5 | signal mean  12.9% big>=50%: 46 | breakeven exits 34
+BE on high  +20% -> stop at +1%      CAGR  48.8 DD  -15.2 Calmar 3.22 | 18-23  46.2 DD  -15.2 | 24-26  54.2 DD  -14.7 | signal mean  12.6% big>=50%: 45 | breakeven exits 39
+BE on high  +30% -> stop at +0%      CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9 | signal mean  13.6% big>=50%: 47 | breakeven exits 1
+BE on high  +30% -> stop at +1%      CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9 | signal mean  13.6% big>=50%: 47 | breakeven exits 1
+BE on close +5% -> stop at +0%       CAGR  34.2 DD  -20.6 Calmar 1.66 | 18-23  31.3 DD  -20.6 | 24-26  40.1 DD  -13.7 | signal mean   7.3% big>=50%: 30 | breakeven exits 142
+BE on close +5% -> stop at +1%       CAGR  34.1 DD  -20.5 Calmar 1.66 | 18-23  28.7 DD  -20.5 | 24-26  45.7 DD  -13.6 | signal mean   6.8% big>=50%: 27 | breakeven exits 151
+BE on close +8% -> stop at +0%       CAGR  43.4 DD  -14.3 Calmar 3.02 | 18-23  40.7 DD  -13.9 | 24-26  48.9 DD  -14.3 | signal mean   9.6% big>=50%: 38 | breakeven exits 92
+BE on close +8% -> stop at +1%       CAGR  41.5 DD  -14.1 Calmar 2.93 | 18-23  36.9 DD  -14.0 | 24-26  51.2 DD  -14.1 | signal mean   9.1% big>=50%: 36 | breakeven exits 103
+BE on close +10% -> stop at +0%      CAGR  45.2 DD  -15.0 Calmar 3.01 | 18-23  42.1 DD  -15.0 | 24-26  51.7 DD  -14.3 | signal mean  10.3% big>=50%: 41 | breakeven exits 75
+BE on close +10% -> stop at +1%      CAGR  42.1 DD  -15.0 Calmar 2.82 | 18-23  36.9 DD  -15.0 | 24-26  53.3 DD  -14.2 | signal mean   9.8% big>=50%: 39 | breakeven exits 84
+BE on close +15% -> stop at +0%      CAGR  48.1 DD  -15.3 Calmar 3.14 | 18-23  47.5 DD  -15.3 | 24-26  49.4 DD  -14.6 | signal mean  12.8% big>=50%: 46 | breakeven exits 43
+BE on close +15% -> stop at +1%      CAGR  47.4 DD  -16.2 Calmar 2.92 | 18-23  43.5 DD  -16.2 | 24-26  55.5 DD  -14.9 | signal mean  12.5% big>=50%: 45 | breakeven exits 49
+BE on close +20% -> stop at +0%      CAGR  47.6 DD  -15.0 Calmar 3.16 | 18-23  46.7 DD  -15.0 | 24-26  49.5 DD  -14.8 | signal mean  13.6% big>=50%: 47 | breakeven exits 10
+BE on close +20% -> stop at +1%      CAGR  47.6 DD  -15.0 Calmar 3.18 | 18-23  46.7 DD  -15.0 | 24-26  49.5 DD  -14.7 | signal mean  13.5% big>=50%: 47 | breakeven exits 13
+BE on close +30% -> stop at +0%      CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9 | signal mean  13.6% big>=50%: 47
+BE on close +30% -> stop at +1%      CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9 | signal mean  13.6% big>=50%: 47
+
+=== 2. INITIAL STOP WIDTH ===
+initial stop 8%                      CAGR  26.0 DD  -25.4 Calmar 1.02 | 18-23  25.3 DD  -25.4 | 24-26  27.3 DD  -17.8 | signal mean   7.2% big>=50%: 33
+initial stop 10%                     CAGR  41.6 DD  -20.4 Calmar 2.03 | 18-23  41.3 DD  -20.4 | 24-26  42.2 DD  -13.4 | signal mean  10.8% big>=50%: 42
+initial stop 12%                     CAGR  44.8 DD  -15.9 Calmar 2.82 | 18-23  47.2 DD  -15.9 | 24-26  40.2 DD  -14.1 | signal mean  12.7% big>=50%: 44
+initial stop 15%                     CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9 | signal mean  13.6% big>=50%: 47
+initial stop 18%                     CAGR  49.7 DD  -16.1 Calmar 3.10 | 18-23  48.1 DD  -16.1 | 24-26  53.0 DD  -15.0 | signal mean  14.3% big>=50%: 48
+initial stop 20%                     CAGR  49.8 DD  -16.4 Calmar 3.04 | 18-23  48.2 DD  -16.4 | 24-26  53.1 DD  -14.9 | signal mean  14.3% big>=50%: 48

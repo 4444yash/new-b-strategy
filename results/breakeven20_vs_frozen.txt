@@ -1,0 +1,67 @@
+=== PORTFOLIO (Rs 10 L start, vol-scaled 15% x 6) ===
+Frozen                 final Rs   318.5 L | TOTAL return    3085% | 2018-23 total   877% | 2024-26 total  226% | maxDD -14.9% | trades 133
+BE +20% high -> 0%     final Rs   335.5 L | TOTAL return    3255% | 2018-23 total   921% | 2024-26 total  229% | maxDD -15.2% | trades 138
+BE +20% high -> +1%    final Rs   341.5 L | TOTAL return    3315% | 2018-23 total   852% | 2024-26 total  259% | maxDD -15.2% | trades 138
+BE +20% close -> 0%    final Rs   317.7 L | TOTAL return    3077% | 2018-23 total   871% | 2024-26 total  227% | maxDD -15.0% | trades 133
+
+=== YEAR BY YEAR portfolio return % ===
+            Frozen  BE +20% high -> 0%  BE +20% high -> +1%  BE +20% close -> 0%
+date                                                                            
+2018-12-31    20.0                19.1                 19.2                 19.1
+2019-12-31    48.3                48.2                 48.3                 48.3
+2020-12-31     6.9                 7.0                  7.2                  6.9
+2021-12-31    95.3                99.2                 83.2                 95.3
+2022-12-31    29.5                37.6                 38.0                 29.6
+2023-12-31   103.0                97.2                 98.5                103.1
+2024-12-31   101.2               101.8                105.8                101.5
+2025-12-31     9.1                 9.6                  9.5                  9.3
+2026-12-31    48.5                48.6                 59.3                 48.5
+
+=== TRADE LEVEL (all signals) ===
+Frozen                 signals 332 | sum of trade returns   4516% | avg  13.6% | win 47.3% | big winners 47 (their total  4717%) | breakeven exits  0 (avg nan%)
+                       % of move captured by winning exits: median 48% | mean 47% | total gain captured / total peak gain (winners) 60%
+BE +20% high -> 0%     signals 332 | sum of trade returns   4293% | avg  12.9% | win 43.1% | big winners 46 (their total  4552%) | breakeven exits 34 (avg -0.5%)
+                       % of move captured by winning exits: median 50% | mean 49% | total gain captured / total peak gain (winners) 61%
+BE +20% high -> +1%    signals 332 | sum of trade returns   4198% | avg  12.6% | win 53.3% | big winners 45 (their total  4481%) | breakeven exits 39 (avg 0.5%)
+                       % of move captured by winning exits: median 40% | mean 40% | total gain captured / total peak gain (winners) 58%
+BE +20% close -> 0%    signals 332 | sum of trade returns   4509% | avg  13.6% | win 46.1% | big winners 47 (their total  4717%) | breakeven exits 10 (avg -0.5%)
+                       % of move captured by winning exits: median 49% | mean 48% | total gain captured / total peak gain (winners) 61%
+
+=== WHICH TRADES CHANGED (frozen vs BE +20% high -> 0%) ===
+changed trades 34 | helped 18 (total +54 pts) | hurt 16 (total -277 pts)
+               frozen  BE20   diff
+symbol                            
+LIKHITHA.NS     165.6  -0.5 -166.1
+AEROPLANE.NS     37.9  -0.5  -38.4
+GKSL.NS          32.3  -0.5  -32.8
+ANGELONE.NS       9.8  -0.5  -10.3
+KIMS.NS           8.7  -0.5   -9.2
+BANSALWIRE.NS     4.4  -0.5   -4.9
+HGINFRA.NS        4.1  -0.5   -4.6
+AETHER.NS         2.5  -0.5   -3.0
+METROBRAND.NS     1.6  -0.5   -2.1
+GROWW.NS          1.2  -0.5   -1.7
+FRACTAL.NS        1.1  -0.5   -1.6
+SHRINGARMS.BO     0.2  -0.5   -0.7
+PRASOLCHEM.NS     0.1  -0.5   -0.6
+GRSE.NS           0.1  -0.5   -0.6
+DHOOTTRANS.NS    -0.0  -0.5   -0.5
+SWIGGY.NS        -0.3  -0.5   -0.2
+RUSTOMJEE.NS     -0.7  -0.5    0.2
+SAATVIKGL.NS     -0.9  -0.5    0.4
+CMSINFO.NS       -1.4  -0.5    0.9
+MPIMANIPAL.NS    -1.8  -0.5    1.3
+EXXARO.NS        -1.8  -0.5    1.3
+PREMIERENE.NS    -1.8  -0.5    1.3
+DEVYANI.NS       -1.8  -0.5    1.3
+FIVESTAR.NS      -2.1  -0.5    1.6
+GARUDA.NS        -2.4  -0.5    1.9
+STANLEY.NS       -2.8  -0.5    2.3
+GRINFRA.NS       -3.1  -0.5    2.6
+LCL.NS           -3.2  -0.5    2.7
+BLUESTONE.NS     -3.5  -0.5    3.0
+SANSTAR.NS       -5.3  -0.5    4.8
+LEMONTREE.NS     -6.7  -0.5    6.2
+DEEPA.NS         -6.9  -0.5    6.4
+OLAELEC.NS       -7.5  -0.5    7.0
+MAPMYINDIA.NS    -9.5  -0.5    9.0

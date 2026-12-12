@@ -1,0 +1,20 @@
+{
+  "protocol": "Every idea was chosen on 2018-23 data only (the selection period) and then had to hold on 2024-26 (the confirmation period), which it had never seen. An idea that helps in only one of the two periods is treated as luck, not edge.",
+  "tests": [
+    {"idea": "Filter on QIB / NII / retail subscription", "why": "Big institutions bidding heavily might signal a better IPO.", "result": "Every threshold lowered the 2018-23 return. In 2024+ the hottest IPOs (50x+ QIB) were the worst trades.", "verdict": "rejected", "script": "engine/qib_filter_test.py"},
+    {"idea": "36 IPO facts (anchors, issue size, valuation, financials, lead banks, review-site verdicts, industry)", "why": "Maybe good companies make better breakouts.", "result": "No fact worked in both periods. A model combining them scored AUC 0.76 on the data it was built on and 0.46 on new data (worse than a coin flip): overfitting.", "verdict": "rejected", "script": "engine/ipo_feature_analysis.py"},
+    {"idea": "Re-check skipped signals when a slot frees up", "why": "Good breakouts are skipped when all 6 slots are full.", "result": "Drawdowns got deeper (-16% to -21%) with no gain in return.", "verdict": "rejected", "script": "engine/slot_rules_test.py"},
+    {"idea": "Swap a stale holding for a fresh signal", "why": "Free a slot from a stock going nowhere.", "result": "Short holding limits (10-20 days) hurt badly; long ones barely ever fired (1-7 swaps in 9 years).", "verdict": "rejected", "script": "engine/slot_rules_test.py"},
+    {"idea": "Exit failed breakouts early / buy at the close / exit if no progress after k days", "why": "Losers look weak in the first days.", "result": "So do winners: 45% of the big winners were below the entry price after day 1. Every early-exit rule cut the big winners.", "verdict": "rejected", "script": "engine/early_rules_test.py"},
+    {"idea": "Listing-day gain or loss vs the issue price", "why": "A weak listing might mean a weak stock.", "result": "No overall effect (correlation 0.03). Skipping listings that opened more than 10% below the issue price helped only in 2024+.", "verdict": "log forward", "script": "engine/listing_gain_test.py"},
+    {"idea": "Volume / volatility contraction before the breakout", "why": "A classic chart-pattern idea (a quiet base before the move).", "result": "Every version was worse (26-42% CAGR vs 48%). Most breakouts happen on days 4-9, too early for a base to form.", "verdict": "rejected", "script": "engine/contraction_test.py"},
+    {"idea": "Move the stop to breakeven after +5% ... +30%", "why": "Protect trades that went into profit.", "result": "Below +20% it hurts (at +10% it killed 13 of 47 big winners). At +20% it was neutral overall but lost a +166% winner.", "verdict": "rejected", "script": "engine/stop_variants_test.py"},
+    {"idea": "Initial stop width 8% ... 20%", "why": "A tighter stop loses less per loser.", "result": "8-12% is clearly worse (normal noise stops you out). 18-20% adds 1-4 points of return in both periods with a deeper drawdown: an optional risk preference, not an improvement.", "verdict": "rejected", "script": "engine/stop_variants_test.py"},
+    {"idea": "Skip new signals when IPO breakouts are crowded (8+ in 30 days)", "why": "Hot IPO markets end badly.", "result": "No effect in 2018-23 (it almost never fired), helpful in 2024-26 (51.8% vs 49.3% CAGR, drawdown -11% vs -15%). One period only.", "verdict": "log forward", "script": "engine/winner_loser_profile.py"}
+  ],
+  "conclusion": "Nothing known at the time of entry reliably separates winners from losers. The edge comes from the exits: losers are cut at about -15% while a few winners run +100% or more. Which of those winners you happen to hold (slots are first come, first served) is where luck enters.",
+  "flags": [
+    {"key": "flag_discount", "name": "Listing discount", "rule": "Listing-day open more than 10% below the issue price"},
+    {"key": "flag_crowded", "name": "Crowded IPO market", "rule": "8 or more IPO breakouts in the previous 30 days"}
+  ]
+}

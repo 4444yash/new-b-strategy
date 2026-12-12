@@ -1,0 +1,116 @@
+=== 1. RETURNS & RISK ===
+period 2018-01-22 -> 2026-12-10 (8.88 years) | start Rs 10.00 L -> end Rs 318.53 L | total return 3085%
+CAGR 47.65% | annual vol 18.10% | downside vol 12.18% | Sharpe(rf 6%) 1.96 | Sortino 2.91 | max DD -14.92% | Calmar 3.19 | Ulcer index 5.96% | UPI (CAGR-6%)/Ulcer 6.99
+daily: best 6.44% worst -6.16% positive 51.3% skew 0.21 kurtosis 3.2
+weekly: best 16.9% worst -7.5% positive 55.5%
+monthly: best 27.9% worst -9.4% median 1.9% positive 64.8% (70/108) | avg up month 6.8% avg down month -3.2%
+yearly: best 103.0% (2023) worst 6.9% (2020) losing years 0
+rolling 12m return: min -0.8% p10 14.0% median 40.7% max 194.4% negative 0.1% of windows
+rolling 36m annualised return: min 29.5% p10 39.9% median 62.2% max 92.0% negative 0.0% of windows
+
+=== 2. MONTHLY RETURNS % ===
+       Jan   Feb  Mar   Apr   May   Jun   Jul   Aug   Sep   Oct   Nov  Dec   Year
+y                                                                                
+2018   0.0   0.0  1.3  17.5  -6.8  -5.2   7.1  11.3  -8.5   2.3   0.6  1.5   20.0
+2019  -6.6   5.2  7.2  -1.0   4.0   2.5  -5.0   2.3  12.1  10.4   9.0  1.6   48.3
+2020   1.6   0.5 -4.8   0.0   0.0   0.0  -1.1   0.2   0.8   1.5   2.9  5.3    6.9
+2021   5.7  11.3  2.1   7.9  10.5   5.8  11.6  12.5  -4.4   7.4  -1.1  1.1   95.3
+2022  -4.0  -3.0  1.0   6.3  -3.9  -3.6   8.5   3.7  13.8  13.6  -2.4 -1.4   29.5
+2023   7.8  -3.0  2.7   7.3  14.2   8.4  13.6  12.7  -2.8   4.1   9.5  0.4  103.0
+2024  27.9  12.0  3.7   0.9   7.9  11.7  -4.3  -1.5   2.1  -4.8  12.9  7.7  101.2
+2025  -9.4  -2.4  0.0  -0.1  -0.0   7.9   3.4   5.1   8.7  -0.6  -1.3 -1.3    9.1
+2026  -0.6   8.0 -4.7  17.5   6.1   1.7  -1.8   8.0   1.5  -2.6   7.9  1.3   48.5
+
+=== 3. DRAWDOWNS ===
+      peak     trough  recovered  depth  fall_days  recover_days  total_days
+2025-01-08 2025-06-05 2025-08-19  -14.9        148          75.0         223
+2018-04-20 2018-06-28 2018-08-23  -14.4         69          56.0         125
+2021-11-09 2022-06-28 2022-09-01  -13.3        231          65.0         296
+2018-09-04 2019-02-04 2019-03-08  -11.4        153          32.0         185
+2024-06-20 2024-10-22 2024-11-28  -11.3        124          37.0         161
+2026-10-08 2026-10-23    not yet  -10.4         15           NaN          63
+2025-09-25 2026-01-27 2026-02-26  -10.1        124          30.0         154
+2024-03-05 2024-03-20 2024-04-12   -8.8         15          23.0          38
+drawdowns deeper than 5%: 29 | deeper than 10%: 7 | time below previous peak: 84% of days | longest stretch below a peak 296 days | current DD -0.8%
+
+=== 4. EXPOSURE & CAPITAL USE ===
+avg invested 66% | median 76% | days 0 positions 8% | days all 6 slots used 32% | avg open positions 4.0
+position size % of equity: median 11.9 | mean 12.4 | p10 5.0 | p90 21.1 | max 30.0 | liquidity cap bound on 13 trades
+fees paid Rs 8.6 L (2.8% of net profit) | turnover (buys / avg equity) 2.0x per year
+signals 332 | taken 133 | skipped (slots full or no cash) 199
+
+=== 5. TRADES IN THE PORTFOLIO ===
+trades 133 | win rate 56.4% | avg win 51.6% | avg loss -12.4% | payoff ratio 4.16 | expectancy 23.7% per trade (1.58 R)
+profit factor (rupees) 4.79 | without the 5 best trades 2.75 | without the 10 best 1.69
+median trade 4.1% | largest win 493.2% (ANANDRATHI.NS) | largest loss -18.8% (NURECA.NS) | max consecutive wins 9 | losses 4
+R-multiples: losers mostly -1R (36 trades at about -1R); winners >= 3R: 28 | >= 5R: 15 | >= 10R: 6
+concentration of rupee profit: best 1 17% | best 5 54% | best 10 82% | best 20 104%
+return distribution (net %):
+ret
+(-100, -15]    34
+(-15, -10]      8
+(-10, -5]      11
+(-5, 0]         5
+(0, 10]        18
+(10, 25]       22
+(25, 50]        9
+(50, 100]      13
+(100, 1000]    13
+best close reached while in the trade (median): winners +45%, losers +4% | winners keep 50% of their best close (median) - the 15% trail gives back the rest
+losers that were up >= 10% at some close before losing: 13 of 58
+
+exit reasons:
+          trades  median_hold  avg_ret  pnl_lakh
+reason                                          
+open           3         23.0     32.4      45.5
+stop          31         13.0    -15.5     -55.4
+stop-gap       3          2.0    -17.0      -3.3
+trail         96         51.0     37.3     321.7
+
+=== 6. HOLDING PERIOD ===
+median hold 37 days (winners 74, losers 16) | mean 66 | longest 643
+         trades  win_pct  avg_ret  pnl_lakh  pnl_share%
+hold                                                   
+0-5          13      7.7    -12.9     -21.8        -7.1
+6-10         15     33.3     -5.5      -4.1        -1.3
+11-20        24     54.2     11.9      17.9         5.8
+21-40        19     36.8      0.8      18.0         5.8
+41-60        14     57.1      3.7       5.8         1.9
+61-120       31     77.4     26.7      94.5        30.6
+121-250      11    100.0     90.0      84.9        27.5
+250+          6    100.0    204.9     113.3        36.7
+days from listing to entry: median 9 | within 10 days 55% | after 60 days 11%
+price already up from listing open at entry: median 7.9%
+
+=== 7. YEAR BY YEAR ===
+      start_L  end_L  return%  maxDD_in_year%  invested%  trades_closed  win%  avg_trade%  IPOs_listed
+date                                                                                                  
+2018     10.0   12.0     20.0           -14.4       50.7              9  55.6         5.1           21
+2019     12.0   17.8     48.3            -7.5       70.1             13  61.5         7.2           16
+2020     17.7   19.0      6.9            -8.8       31.5              7  57.1        41.5           14
+2021     19.4   37.2     95.3            -8.2       82.6             15  60.0        46.8           61
+2022     38.4   48.1     29.5           -12.7       65.3             14  57.1         7.7           35
+2023     47.9   97.7    103.0            -7.1       78.5              8  87.5        51.5           20
+2024     98.0  196.5    101.2           -11.3       81.5             24  45.8        40.4           90
+2025    194.5  214.5      9.1           -14.9       52.9             20  45.0         7.6           94
+2026    212.9  318.5     48.5           -10.4       80.1             23  60.9        16.4           80
+
+=== 8. BENCHMARKS (same dates, price indices, no dividends) ===
+                    final_lakh   CAGR  maxDD  Calmar  Sharpe    vol  CAGR_2018_23  CAGR_2024_26  worst_year
+NEW-B (vol 15% x6)      318.53  47.65 -14.92    3.19    1.96  18.10         46.83         49.32        6.90
+Nifty 50                 23.64  10.17 -38.44    0.26    0.32  16.89         12.22          6.16       -0.95
+Nifty 500                24.76  10.75 -38.30    0.28    0.35  16.78         12.25          7.79       -6.31
+Nifty Midcap 50          32.71  14.28 -47.87    0.30    0.47  20.98         15.78         11.30      -10.52
+Nifty Smallcap 250       24.56  10.65 -59.97    0.18    0.32  19.57         11.44          9.06      -28.27
+vs Nifty 500: correlation 0.38 | beta 0.41 | alpha 36.6% per year | strategy in the 10 worst Nifty 500 months: -24.2/-4.8, -11.4/-4.7, -8.8/-8.5, -7.9/-2.4, -6.4/-4.8, -6.3/-5.0, -6.3/+0.5, -5.9/+1.5, -5.2/-3.6, -4.5/+0.0  (index/strategy %)
+
+=== 9. ROBUSTNESS ===
+miss 20% of signals (50 runs): CAGR p10 35.9 | median 42.6 | p90 47.0 | maxDD median -15.9 | worst -24.0
+remove the 10 best signals: CAGR 29.8 | maxDD -18.0
+extra slippage (+0.5% entry, -0.25% exit): CAGR 45.9 | maxDD -15.6
+take EVERY signal at 1/33 of equity (no selection at all): CAGR 14.9 | maxDD -9.3
+all signals, trade level: 2018-23 listings n 129 mean 22.5% win 51% | 2024+ listings n 203 mean 8.0% win 45%
+block bootstrap (2000 paths, 1-month blocks): CAGR p5 32.7 median 48.7 | maxDD median -17.8 | 1-in-20 -26.0 | P(DD worse than -20%) 31% | -25% 7% | -30% 1.2%
+
+=== 10. APPROX. AFTER-TAX ===
+pay STCG on each year's net realised gains (15% to 2023, 20% from 2024; ignores cess/surcharge): final Rs 212.7 L | CAGR 41.1% | tax paid Rs 45.9 L

@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPO Breakout Strategy Engine | Quantitative Edge</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body {
+      background-color: #0b0f19;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .glass-card {
+      background: rgba(17, 24, 39, 0.75);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 1rem;
+    }
+    .tab-active {
+      border-bottom: 2px solid #38bdf8;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+    /* Custom scrollbars */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Navbar -->
+  <header class="border-b border-slate-800 bg-slate-900/60 sticky top-0 z-50 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <a href="/" class="p-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-slate-300 transition-colors flex items-center space-x-1.5 text-sm font-medium">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>Main Dashboard</span>
+        </a>
+        <div class="h-6 w-px bg-slate-700"></div>
+        <div class="flex items-center space-x-2">
+          <span class="p-1.5 bg-sky-500/10 text-sky-400 rounded-lg">
+            <i data-lucide="zap" class="w-5 h-5"></i>
+          </span>
+          <h1 class="text-lg font-bold text-white tracking-tight">IPO Breakout Engine</h1>
+        </div>
+      </div>
+      <div class="flex items-center space-x-4 text-xs text-slate-400">
+        <div class="hidden sm:flex items-center space-x-1.5 bg-slate-800/80 px-3 py-1.5 rounded-full border border-slate-700/60">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Last Scan: {{ live_state.timestamp if live_state and live_state.timestamp != 'N/A' else 'Daily 3:45 PM' }}</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="bg-gradient-to-b from-sky-950/20 to-transparent border-b border-slate-800/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-semibold uppercase tracking-wider mb-2">
+            Systematic Trend Following
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Opening Week Friday Close Breakout</h2>
+          <p class="text-slate-400 text-sm mt-1 max-w-2xl">
+            A pure quantitative IPO strategy tested across 325 trades over 9 historical regimes (2018–2026). Strict 7% loss truncation paired with an ATR-adaptive Supertrend exit.
+          </p>
+        </div>
+        <!-- Quick Stats Cards -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="glass-card p-3 text-center">
+            <div class="text-xs text-slate-400 font-medium">Profit Factor</div>
+            <div class="text-xl font-bold text-emerald-400 mt-0.5">2.07</div>
+            <div class="text-[10px] text-slate-500">All 325 Trades</div>
+          </div>
+          <div class="glass-card p-3 text-center">
+            <div class="text-xs text-slate-400 font-medium">Payoff Ratio</div>
+            <div class="text-xl font-bold text-sky-400 mt-0.5">3.59x</div>
+            <div class="text-[10px] text-slate-500">Win +23% / Loss -6.5%</div>
+          </div>
+          <div class="glass-card p-3 text-center">
+            <div class="text-xs text-slate-400 font-medium">Edge / ₹10k Trade</div>
+            <div class="text-xl font-bold text-emerald-400 mt-0.5">+₹441</div>
+            <div class="text-[10px] text-slate-500">After 0.5% Friction</div>
+          </div>
+          <div class="glass-card p-3 text-center">
+            <div class="text-xs text-slate-400 font-medium">Max Drawdown</div>
+            <div class="text-xl font-bold text-amber-400 mt-0.5">-3.75%</div>
+            <div class="text-[10px] text-slate-500">16-Slot Fixed Model</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <div class="flex space-x-6 border-b border-slate-800 mt-8 text-sm">
+        <button onclick="switchTab('tab-live')" id="btn-tab-live" class="tab-button tab-active pb-3 flex items-center space-x-2">
+          <i data-lucide="radio" class="w-4 h-4"></i>
+          <span>Active Trades & Radar</span>
+          {% if live_state and live_state.new_buy_signals|length > 0 %}
+          <span class="px-1.5 py-0.5 bg-emerald-500 text-slate-900 text-[10px] font-bold rounded-full">{{ live_state.new_buy_signals|length }}</span>
+          {% endif %}
+        </button>
+        <button onclick="switchTab('tab-history')" id="btn-tab-history" class="tab-button text-slate-400 hover:text-slate-200 pb-3 flex items-center space-x-2">
+          <i data-lucide="history" class="w-4 h-4"></i>
+          <span>Trade History (325)</span>
+        </button>
+        <button onclick="switchTab('tab-cohorts')" id="btn-tab-cohorts" class="tab-button text-slate-400 hover:text-slate-200 pb-3 flex items-center space-x-2">
+          <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+          <span>Yearly Cohorts & Expectancy</span>
+        </button>
+        <button onclick="switchTab('tab-blueprint')" id="btn-tab-blueprint" class="tab-button text-slate-400 hover:text-slate-200 pb-3 flex items-center space-x-2">
+          <i data-lucide="book-open" class="w-4 h-4"></i>
+          <span>Strategy Blueprint</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 w-full">
+
+    <!-- ============================================== -->
+    <!-- TAB 1: ACTIVE TRADES & BREAKOUT RADAR          -->
+    <!-- ============================================== -->
+    <div id="tab-live" class="tab-content space-y-8">
+      
+      <!-- Action Alerts: Buy Signals -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center space-x-2">
+            <span class="p-1 bg-emerald-500/10 text-emerald-400 rounded">
+              <i data-lucide="bell-ring" class="w-4 h-4"></i>
+            </span>
+            <h3 class="text-base font-semibold text-white">Action Alerts: New Breakout Signals (Execute at Next Open)</h3>
+          </div>
+          <span class="text-xs text-slate-400">Triggered today at 3:30 PM close</span>
+        </div>
+
+        {% if live_state and live_state.new_buy_signals and live_state.new_buy_signals|length > 0 %}
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {% for sig in live_state.new_buy_signals %}
+          <div class="glass-card p-5 border-l-4 border-l-emerald-400">
+            <div class="flex justify-between items-start">
+              <div>
+                <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide">Buy Signal</span>
+                <h4 class="text-xl font-bold text-white mt-0.5">{{ sig.symbol }}</h4>
+                <div class="text-xs text-slate-400 mt-1">Friday Base Reference: ₹{{ sig.friday_ref }}</div>
+              </div>
+              <div class="text-right">
+                <div class="text-xl font-extrabold text-white">₹{{ sig.signal_close }}</div>
+                <div class="text-xs text-emerald-400 font-semibold">+{{ sig.breakout_pct }}% Breakout</div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-800 grid grid-cols-2 gap-2 text-xs">
+              <div>
+                <span class="text-slate-500 block">Execution:</span>
+                <span class="text-slate-200 font-medium">Market Open (9:15 AM)</span>
+              </div>
+              <div>
+                <span class="text-slate-500 block">Hard Stop Loss (-7%):</span>
+                <span class="text-rose-400 font-medium">₹{{ sig.hard_stop_loss }}</span>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="glass-card p-6 text-center text-slate-400 text-sm">
+          <i data-lucide="check-circle" class="w-8 h-8 mx-auto text-slate-600 mb-2"></i>
+          No new breakout buy signals triggered today. Monitoring active candidates below.
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- Active Running Holdings -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center space-x-2">
+            <span class="p-1 bg-sky-500/10 text-sky-400 rounded">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+            </span>
+            <h3 class="text-base font-semibold text-white">Active Running Positions</h3>
+          </div>
+          <span class="text-xs text-slate-400">Trailing with Supertrend (10, 2.0)</span>
+        </div>
+
+        {% if live_state and live_state.active_holdings and live_state.active_holdings|length > 0 %}
+        <div class="overflow-x-auto glass-card">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-800/60 text-xs text-slate-400 uppercase font-semibold border-b border-slate-700/60">
+              <tr>
+                <th class="py-3 px-4">Symbol</th>
+                <th class="py-3 px-4">Entry Date</th>
+                <th class="py-3 px-4">Entry Price</th>
+                <th class="py-3 px-4">Current Price</th>
+                <th class="py-3 px-4">Hard Stop (-7%)</th>
+                <th class="py-3 px-4">Supertrend Line</th>
+                <th class="py-3 px-4">Hold Days</th>
+                <th class="py-3 px-4 text-right">Unrealized PnL</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/80">
+              {% for pos in live_state.active_holdings %}
+              <tr class="hover:bg-slate-800/30 transition-colors">
+                <td class="py-3 px-4 font-semibold text-white">{{ pos.symbol }}</td>
+                <td class="py-3 px-4 text-slate-400">{{ pos.entry_date }}</td>
+                <td class="py-3 px-4 text-slate-300">₹{{ pos.entry_price }}</td>
+                <td class="py-3 px-4 text-slate-200 font-medium">₹{{ pos.current_price }}</td>
+                <td class="py-3 px-4 text-rose-400 font-mono text-xs">₹{{ pos.hard_stop_loss }}</td>
+                <td class="py-3 px-4 text-sky-400 font-mono text-xs">₹{{ pos.trailing_supertrend }}</td>
+                <td class="py-3 px-4 text-slate-400">{{ pos.hold_days }}d</td>
+                <td class="py-3 px-4 text-right font-bold {% if pos.pnl_pct >= 0 %}text-emerald-400{% else %}text-rose-400{% endif %}">
+                  {{ '+' if pos.pnl_pct >= 0 else '' }}{{ pos.pnl_pct }}%
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% else %}
+        <div class="glass-card p-6 text-center text-slate-400 text-sm">
+          <i data-lucide="shield-check" class="w-8 h-8 mx-auto text-slate-600 mb-2"></i>
+          Portfolio currently 100% in cash. Waiting for qualifying IPO breakouts.
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- Breakout Radar (Watchlist) -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center space-x-2">
+            <span class="p-1 bg-amber-500/10 text-amber-400 rounded">
+              <i data-lucide="radar" class="w-4 h-4"></i>
+            </span>
+            <h3 class="text-base font-semibold text-white">Breakout Radar (Base-Building Watchlist)</h3>
+          </div>
+          <span class="text-xs text-slate-400">Mainboard IPOs consolidating below opening Friday close</span>
+        </div>
+
+        {% if live_state and live_state.watchlist_candidates and live_state.watchlist_candidates|length > 0 %}
+        <div class="overflow-x-auto glass-card">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-800/60 text-xs text-slate-400 uppercase font-semibold border-b border-slate-700/60">
+              <tr>
+                <th class="py-3 px-4">Symbol</th>
+                <th class="py-3 px-4">Listing Friday</th>
+                <th class="py-3 px-4">Friday Reference Price</th>
+                <th class="py-3 px-4">Current Price</th>
+                <th class="py-3 px-4 text-right">Distance to Breakout</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/80">
+              {% for w in live_state.watchlist_candidates %}
+              <tr class="hover:bg-slate-800/30 transition-colors">
+                <td class="py-3 px-4 font-semibold text-white">{{ w.symbol }}</td>
+                <td class="py-3 px-4 text-slate-400 text-xs">{{ w.listing_friday }}</td>
+                <td class="py-3 px-4 text-sky-300 font-mono">₹{{ w.friday_ref }}</td>
+                <td class="py-3 px-4 text-slate-300">₹{{ w.current_price }}</td>
+                <td class="py-3 px-4 text-right">
+                  <span class="px-2 py-1 rounded text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                    {{ w.distance_pct }}% below trigger
+                  </span>
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% else %}
+        <div class="glass-card p-6 text-center text-slate-400 text-sm">
+          No watchlist candidates currently below reference level.
+        </div>
+        {% endif %}
+      </div>
+
+    </div>
+
+    <!-- ============================================== -->
+    <!-- TAB 2: TRADE HISTORY (ALL 325 TRADES)          -->
+    <!-- ============================================== -->
+    <div id="tab-history" class="tab-content hidden space-y-4">
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-3">
+        <div>
+          <h3 class="text-base font-semibold text-white">Full Systematic Trade Log</h3>
+          <p class="text-xs text-slate-400">All 325 empirical breakout trades across 9 years with 0.5% round-trip friction applied.</p>
+        </div>
+        <div class="flex items-center space-x-2">
+          <input type="text" id="history-search" onkeyup="filterHistoryTable()" placeholder="Search symbol or cohort..." class="bg-slate-800 border border-slate-700 text-sm rounded-lg px-3 py-1.5 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500">
+        </div>
+      </div>
+
+      <div class="overflow-x-auto glass-card">
+        <table id="history-table" class="w-full text-left text-sm">
+          <thead class="bg-slate-800/60 text-xs text-slate-400 uppercase font-semibold border-b border-slate-700/60">
+            <tr>
+              <th class="py-3 px-4">Symbol / Name</th>
+              <th class="py-3 px-4">Cohort</th>
+              <th class="py-3 px-4">Entry Date</th>
+              <th class="py-3 px-4">Entry</th>
+              <th class="py-3 px-4">Exit Date</th>
+              <th class="py-3 px-4">Exit</th>
+              <th class="py-3 px-4">Peak Gain</th>
+              <th class="py-3 px-4">Hold</th>
+              <th class="py-3 px-4">Exit Reason</th>
+              <th class="py-3 px-4 text-right">Net PnL</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/80">
+            {% if historical_data and historical_data.historical_trades %}
+              {% for t in historical_data.historical_trades %}
+              <tr class="hover:bg-slate-800/30 transition-colors">
+                <td class="py-3 px-4">
+                  <div class="font-bold text-white">{{ t.symbol }}</div>
+                  <div class="text-[11px] text-slate-400 truncate max-w-[160px]">{{ t.name }}</div>
+                </td>
+                <td class="py-3 px-4 text-xs text-slate-400">{{ t.cohort }}</td>
+                <td class="py-3 px-4 text-xs text-slate-300 font-mono">{{ t.entry_date[:10] }}</td>
+                <td class="py-3 px-4 text-xs text-slate-300">₹{{ t.entry_price }}</td>
+                <td class="py-3 px-4 text-xs text-slate-300 font-mono">{{ t.exit_date[:10] }}</td>
+                <td class="py-3 px-4 text-xs text-slate-300">₹{{ t.exit_price }}</td>
+                <td class="py-3 px-4 text-xs text-slate-400 font-mono">+{{ t.peak_gain_pct }}%</td>
+                <td class="py-3 px-4 text-xs text-slate-400">{{ t.hold_days }}d</td>
+                <td class="py-3 px-4">
+                  {% if 'Supertrend' in t.exit_reason %}
+                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Supertrend</span>
+                  {% elif 'Hard SL' in t.exit_reason %}
+                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-rose-500/10 text-rose-400 border border-rose-500/20">Hard Stop</span>
+                  {% else %}
+                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-700 text-slate-300">{{ t.exit_reason }}</span>
+                  {% endif %}
+                </td>
+                <td class="py-3 px-4 text-right font-bold {% if t.pnl_pct >= 0 %}text-emerald-400{% else %}text-rose-400{% endif %}">
+                  {{ '+' if t.pnl_pct >= 0 else '' }}{{ t.pnl_pct }}%
+                </td>
+              </tr>
+              {% endfor %}
+            {% else %}
+              <tr>
+                <td colspan="10" class="py-6 text-center text-slate-400">Historical trade data loading or unavailable.</td>
+              </tr>
+            {% endif %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- TAB 3: YEARLY COHORTS & EXPECTANCY             -->
+    <!-- ============================================== -->
+    <div id="tab-cohorts" class="tab-content hidden space-y-8">
+      
+      <!-- Performance Banner -->
+      <div class="glass-card p-6 border-l-4 border-l-sky-500">
+        <h3 class="text-lg font-bold text-white">Empirical Multi-Regime Evidence</h3>
+        <p class="text-sm text-slate-300 mt-1 max-w-4xl">
+          Unlike curve-fitted backtests, this strategy was evaluated across <strong class="text-white">10 distinct historical cohorts (2018 to 2026)</strong> with zero parameter changes. 9 out of 10 cohorts generated positive net expectancy even after factoring in a conservative 50 bps round-trip transaction drag.
+        </p>
+      </div>
+
+      <!-- 10-Cohort Master Table -->
+      <div class="overflow-x-auto glass-card">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-slate-800/60 text-xs text-slate-400 uppercase font-semibold border-b border-slate-700/60">
+            <tr>
+              <th class="py-3 px-4">Cohort / Regime</th>
+              <th class="py-3 px-4">Calendar Span</th>
+              <th class="py-3 px-4 text-center">Trades</th>
+              <th class="py-3 px-4 text-center">Win Rate</th>
+              <th class="py-3 px-4">Avg Win</th>
+              <th class="py-3 px-4">Avg Loss</th>
+              <th class="py-3 px-4">Payoff</th>
+              <th class="py-3 px-4">Expectancy (%)</th>
+              <th class="py-3 px-4">Expectancy ($R$)</th>
+              <th class="py-3 px-4 text-center">Edge / ₹10k Trade</th>
+              <th class="py-3 px-4 text-right">Profit Factor</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/80">
+            {% if historical_data and historical_data.cohort_summary %}
+              {% for c in historical_data.cohort_summary %}
+              <tr class="hover:bg-slate-800/30 transition-colors">
+                <td class="py-3 px-4 font-semibold text-white">{{ c.cohort }}</td>
+                <td class="py-3 px-4 text-xs text-slate-400 font-mono">{{ c.span }}</td>
+                <td class="py-3 px-4 text-center font-mono">{{ c.trades }}</td>
+                <td class="py-3 px-4 text-center font-mono">{{ c.win_rate }}%</td>
+                <td class="py-3 px-4 text-emerald-400 font-mono">+{{ c.avg_win }}%</td>
+                <td class="py-3 px-4 text-rose-400 font-mono">{{ c.avg_loss }}%</td>
+                <td class="py-3 px-4 text-sky-400 font-mono">{{ c.payoff }}x</td>
+                <td class="py-3 px-4 font-bold font-mono {% if c.expectancy_pct >= 0 %}text-emerald-400{% else %}text-rose-400{% endif %}">
+                  {{ '+' if c.expectancy_pct >= 0 else '' }}{{ c.expectancy_pct }}%
+                </td>
+                <td class="py-3 px-4 font-mono text-slate-300">{{ '+' if c.expectancy_r >= 0 else '' }}{{ c.expectancy_r }}R</td>
+                <td class="py-3 px-4 text-center font-bold font-mono {% if c.expectancy_rs10k >= 0 %}text-emerald-400{% else %}text-rose-400{% endif %}">
+                  {{ '+' if c.expectancy_rs10k >= 0 else '' }}₹{{ c.expectancy_rs10k|int }}
+                </td>
+                <td class="py-3 px-4 text-right font-extrabold {% if c.pf >= 1.0 %}text-emerald-400{% else %}text-rose-400{% endif %}">
+                  {{ c.pf }}
+                </td>
+              </tr>
+              {% endfor %}
+
+              <!-- Combined Row -->
+              {% if historical_data.combined_summary %}
+              <tr class="bg-slate-800/80 border-t-2 border-slate-700 font-bold">
+                <td class="py-4 px-4 text-sky-400">{{ historical_data.combined_summary.cohort }}</td>
+                <td class="py-4 px-4 text-xs text-slate-300 font-mono">{{ historical_data.combined_summary.span }}</td>
+                <td class="py-4 px-4 text-center font-mono text-white">{{ historical_data.combined_summary.trades }}</td>
+                <td class="py-4 px-4 text-center font-mono text-white">{{ historical_data.combined_summary.win_rate }}%</td>
+                <td class="py-4 px-4 text-emerald-400 font-mono">+{{ historical_data.combined_summary.avg_win }}%</td>
+                <td class="py-4 px-4 text-rose-400 font-mono">{{ historical_data.combined_summary.avg_loss }}%</td>
+                <td class="py-4 px-4 text-sky-400 font-mono">{{ historical_data.combined_summary.payoff }}x</td>
+                <td class="py-4 px-4 text-emerald-400 font-mono font-bold">+{{ historical_data.combined_summary.expectancy_pct }}%</td>
+                <td class="py-4 px-4 text-sky-300 font-mono">+{{ historical_data.combined_summary.expectancy_r }}R</td>
+                <td class="py-4 px-4 text-center font-bold font-mono text-emerald-400">+₹{{ historical_data.combined_summary.expectancy_rs10k|int }}</td>
+                <td class="py-4 px-4 text-right font-extrabold text-emerald-400">{{ historical_data.combined_summary.pf }}</td>
+              </tr>
+              {% endif %}
+            {% endif %}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Money Management Details -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="glass-card p-5">
+          <h4 class="text-base font-bold text-white mb-2 flex items-center space-x-2">
+            <i data-lucide="shield-alert" class="w-4 h-4 text-sky-400"></i>
+            <span>Fixed Unit Sizing (₹1.60 Lakh Account)</span>
+          </h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            By dedicating ₹1,60,000 capital and assigning fixed ₹10,000 blocks per trade, the trader achieves <strong>100% execution of all 325 historical trades without ever running out of cash</strong> (as all-time maximum concurrency never exceeded 16 simultaneous positions).
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-2 text-center text-xs">
+            <div>
+              <span class="text-slate-500 block">Total Profit</span>
+              <span class="text-emerald-400 font-bold">+₹1,43,239</span>
+            </div>
+            <div>
+              <span class="text-slate-500 block">Net Gain</span>
+              <span class="text-white font-bold">+89.5%</span>
+            </div>
+            <div>
+              <span class="text-slate-500 block">Max Drawdown</span>
+              <span class="text-amber-400 font-bold">-3.75%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card p-5">
+          <h4 class="text-base font-bold text-white mb-2 flex items-center space-x-2">
+            <i data-lucide="layers" class="w-4 h-4 text-emerald-400"></i>
+            <span>Capital Utilization Distribution</span>
+          </h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Over the 2,279 trading day history, the portfolio holds an average of only <strong>2.8 concurrent positions (₹28,500 deployed)</strong>. Over 82% of capital sits safely idle in cash on a typical day, acting as an automatic hedge during broader market crashes like March 2020.
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-2 text-center text-xs">
+            <div>
+              <span class="text-slate-500 block">Avg Positions</span>
+              <span class="text-slate-200 font-bold">2.8 Trades</span>
+            </div>
+            <div>
+              <span class="text-slate-500 block">Cash Days</span>
+              <span class="text-slate-200 font-bold">19.5% (445d)</span>
+            </div>
+            <div>
+              <span class="text-slate-500 block">Peak Slots</span>
+              <span class="text-sky-400 font-bold">16 (Sept 2025)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============================================== -->
+    <!-- TAB 4: STRATEGY BLUEPRINT & MECHANICS          -->
+    <!-- ============================================== -->
+    <div id="tab-blueprint" class="tab-content hidden space-y-8">
+      
+      <!-- Overview Banner -->
+      <div class="glass-card p-6">
+        <h3 class="text-xl font-bold text-white mb-2">The Architectural Specification</h3>
+        <p class="text-sm text-slate-300 max-w-3xl leading-relaxed">
+          The strategy filters out the noise of Day-1 listing speculation by anchoring to institutional price discovery established by the end of the first trading week.
+        </p>
+      </div>
+
+      <!-- Core Steps Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Step 1 -->
+        <div class="glass-card p-5 border-t-2 border-t-sky-400">
+          <div class="w-8 h-8 rounded-full bg-sky-500/10 text-sky-400 flex items-center justify-center font-bold text-sm mb-3">1</div>
+          <h4 class="text-base font-bold text-white">The Opening Friday Anchor</h4>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            When a Mainboard IPO lists on the NSE/BSE, Day 1 highs and lows are dominated by retail flippers. We ignore all intraday noise and record the <strong class="text-slate-200">official closing price on the first Friday of trading</strong>:
+          </p>
+          <div class="mt-3 p-2.5 bg-slate-800/80 rounded-lg text-xs font-mono text-sky-300 text-center">
+            P_ref = Close(Friday, Week 1)
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="glass-card p-5 border-t-2 border-t-emerald-400">
+          <div class="w-8 h-8 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-bold text-sm mb-3">2</div>
+          <h4 class="text-base font-bold text-white">The Breakout Trigger</h4>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            Starting the following Monday (Week 2 onwards), we monitor daily closing sessions. A signal triggers when a daily session finishes strictly above the reference level:
+          </p>
+          <div class="mt-3 p-2.5 bg-slate-800/80 rounded-lg text-xs font-mono text-emerald-300 text-center">
+            Signal: Daily Close > P_ref<br>
+            Execute: Buy at Open (9:15 AM, t+1)
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="glass-card p-5 border-t-2 border-t-rose-400">
+          <div class="w-8 h-8 rounded-full bg-rose-500/10 text-rose-400 flex items-center justify-center font-bold text-sm mb-3">3</div>
+          <h4 class="text-base font-bold text-white">Two-Tier Risk Architecture</h4>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            No curve-fitted percentage targets. Capital is governed by a strict disaster floor and an adaptive trend ride:
+          </p>
+          <div class="mt-3 p-2.5 bg-slate-800/80 rounded-lg text-xs font-mono text-rose-300 text-center">
+            Floor: Hard Stop Loss at -7.0%<br>
+            Ride: Daily Close < Supertrend (10, 2.0)
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Detailed Exit Rules Table -->
+      <div class="glass-card p-6">
+        <h4 class="text-base font-bold text-white mb-4">Complete Execution Rules</h4>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-800/60 text-slate-400 uppercase font-semibold border-b border-slate-700/60">
+              <tr>
+                <th class="py-2.5 px-3">Rule Element</th>
+                <th class="py-2.5 px-3">Specification</th>
+                <th class="py-2.5 px-3">Operational Mechanics</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800">
+              <tr>
+                <td class="py-3 px-3 font-semibold text-white">Eligible Universe</td>
+                <td class="py-3 px-3 text-slate-300">Indian Mainboard IPOs (NSE/BSE)</td>
+                <td class="py-3 px-3 text-slate-400">SME platforms excluded due to circuit lockouts and wide spreads.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 font-semibold text-white">Entry Execution</td>
+                <td class="py-3 px-3 text-slate-300">Market Open (t+1)</td>
+                <td class="py-3 px-3 text-slate-400">Order queued after the 3:30 PM signal close; executes at 9:15 AM opening auction.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 font-semibold text-white">Disaster Floor</td>
+                <td class="py-3 px-3 text-rose-400 font-mono">-7.0% Intraday Stop Loss</td>
+                <td class="py-3 px-3 text-slate-400">Place GTT stop loss immediately at `Entry * 0.93`. Never move downwards.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 font-semibold text-white">Trend Following Exit</td>
+                <td class="py-3 px-3 text-sky-400 font-mono">Daily Supertrend (10, 2.0)</td>
+                <td class="py-3 px-3 text-slate-400">Starting on holding day 2, exit at market close (3:30 PM) if daily close is below Supertrend.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 font-semibold text-white">Position Sizing</td>
+                <td class="py-3 px-3 text-slate-300">Fixed ₹10,000 per Trade</td>
+                <td class="py-3 px-3 text-slate-400">Enables taking 100% of signals with ₹1.60 Lakhs total capital across all market cycles.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 bg-slate-900/40 py-6 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4">
+      Quantitative IPO Breakout Strategy Engine • Backed by 325 Historical Indian Mainboard Breakouts (2018–2026)
+    </div>
+  </footer>
+
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Tab switcher
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.tab-button').forEach(btn => {
+        btn.classList.remove('tab-active');
+        btn.classList.add('text-slate-400');
+      });
+
+      const activeContent = document.getElementById(tabId);
+      if (activeContent) {
+        activeContent.classList.remove('hidden');
+      }
+
+      const activeBtn = document.getElementById('btn-' + tabId);
+      if (activeBtn) {
+        activeBtn.classList.add('tab-active');
+        activeBtn.classList.remove('text-slate-400');
+      }
+      lucide.createIcons();
+    }
+
+    // Filter History Table
+    function filterHistoryTable() {
+      const input = document.getElementById('history-search');
+      const filter = input.value.toUpperCase();
+      const table = document.getElementById('history-table');
+      const tr = table.getElementsByTagName('tr');
+
+      for (let i = 1; i < tr.length; i++) {
+        const text = tr[i].innerText.toUpperCase();
+        if (text.indexOf(filter) > -1) {
+          tr[i].style.display = "";
+        } else {
+          tr[i].style.display = "none";
+        }
+      }
+    }
+  </script>
+</body>
+</html>
+

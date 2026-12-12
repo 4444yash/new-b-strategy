@@ -1,0 +1,30 @@
+=== BOOK AT CLOSE 2026-12-10 | equity Rs 318.53 L | invested Rs 174.63 L (55%) | cash Rs 143.90 L | open 3 of 6 slots -> 3 free ===
+
+      symbol     listed      entry  sessions_after_listing  entry_px  shares    last  unreal_pct  value_L  pct_equity  highest_close  hard_stop  trail_exit_below  room_to_exit_pct exit_rule_now
+ LENSKART.NS 2025-11-10 2025-11-13                       3    425.25    7306  714.55       68.03    52.21       16.39         744.35     361.46            632.70             12.94         trail
+      NSE.BO 2026-09-24 2026-11-05                      28   1878.00    4440 2441.65       30.01   108.42       34.04        2441.65    1596.30           2075.40             17.65         trail
+VEEGALAND.NS 2026-09-18 2026-12-01                      48    154.00    9039  154.80        0.52    13.99        4.39         166.13     130.90            141.21              9.62         trail
+
+exit rules: hard stop = intraday, 15% below entry | trail = sell at the close if the close is below 85% of the highest close
+
+=== WATCHLIST: IPOs still inside the 180-session window with no breakout yet ===
+       symbol     listed  sessions  sessions_left  level   last  below_level_pct  atr_pct  size_pct_if_triggered  size_L
+PERNIASPOP.NS 2026-09-07        64            117 588.90 544.05            -7.62     5.70                   1.88    5.98
+  TEMPSENS.BO 2026-08-28        70            111 635.00 573.00            -9.76     3.79                   2.73    8.70
+  SBIFUNDS.NS 2026-07-21        98             83 624.95 512.05           -18.07     2.48                  23.70   75.49
+HORIZONIND.NS 2026-08-24        74            107  60.25  47.59           -21.01     3.16                  17.47   55.66
+SHIPROCKET.NS 2026-08-19        77            104 156.90 119.09           -24.10     5.41                  10.87   34.63
+    LUMINO.NS 2026-09-03        66            115 122.00  88.53           -27.43     3.52                  16.68   53.14
+  SSRETAIL.NS 2026-09-23        53            128 888.00 641.80           -27.73     2.33                  25.27   80.48
+  CMRGREEN.NS 2026-06-10       126             55 268.96 193.17           -28.18     2.74                   4.88   15.55
+      BLEL.NS 2026-08-19        77            104 548.00 388.60           -29.09     4.50                  11.18   35.62
+   OMPOWER.NS 2026-04-17       161             20 206.00 145.07           -29.58     5.20                   3.12    9.93
+      GAJA.BO 2026-08-26        72            109 191.35 127.50           -33.37     4.72                   0.42    1.34
+LCCPROJECT.NS 2026-09-17        57            124 189.00 119.08           -36.99     4.40                   0.98    3.11
+     ARDEE.NS 2026-08-12        82             99  73.19  38.90           -46.85     4.09                   6.72   21.40
+      ANNU.NS 2026-09-02        67            114  75.60  39.16           -48.20     4.24                   0.99    3.16
+    PRANAV.NS 2026-09-15        59            122 165.10  82.10           -50.27     3.50                   4.13   13.16
+INNOVISION.NS 2026-03-23       176              5 470.00 222.26           -52.71     4.40                   0.12    0.40
+ ALPINETEX.NS 2026-07-21        98             83 105.00  38.91           -62.94     3.12                   0.17    0.53
+
+17 IPOs on the watchlist | within 5% of their level: 0 | within 10%: 2

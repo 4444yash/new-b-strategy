@@ -1,0 +1,675 @@
+{
+  "resolved": [
+    {
+      "num": 1,
+      "name": "Krystal Integrated Services Limited",
+      "ticker": "KRYSTAL.NS",
+      "bars": 138
+    },
+    {
+      "num": 2,
+      "name": "KP Green Engineering Limited",
+      "ticker": "KPGEL.BO",
+      "bars": 138
+    },
+    {
+      "num": 3,
+      "name": "Chatha Foods Limited",
+      "ticker": "CHATHA.BO",
+      "bars": 137
+    },
+    {
+      "num": 4,
+      "name": "SRM Contractors Limited",
+      "ticker": "SRM.NS",
+      "bars": 136
+    },
+    {
+      "num": 5,
+      "name": "Trust Fintech Limited",
+      "ticker": "TRUST.NS",
+      "bars": 135
+    },
+    {
+      "num": 6,
+      "name": "TAC Infosec Limited",
+      "ticker": "TAC.NS",
+      "bars": 135
+    },
+    {
+      "num": 7,
+      "name": "K2 Infragen Limited",
+      "ticker": "K2INFRA.NS",
+      "bars": 134
+    },
+    {
+      "num": 8,
+      "name": "Yash Optics & Lens Limited",
+      "ticker": "YASHOPTICS.NS",
+      "bars": 134
+    },
+    {
+      "num": 9,
+      "name": "Creative Graphics Solutions India Limited",
+      "ticker": "CGRAPHICS.NS",
+      "bars": 134
+    },
+    {
+      "num": 10,
+      "name": "Aluwind Architectural Limited",
+      "ticker": "ALUWIND.NS",
+      "bars": 134
+    },
+    {
+      "num": 11,
+      "name": "Bharti Hexacom Limited",
+      "ticker": "BHARTIHEXA.NS",
+      "bars": 135
+    },
+    {
+      "num": 12,
+      "name": "Teerth Gopicon Limited",
+      "ticker": "TGL.NS",
+      "bars": 133
+    },
+    {
+      "num": 13,
+      "name": "DCG Cables & Wires Limited",
+      "ticker": "DCG.NS",
+      "bars": 133
+    },
+    {
+      "num": 14,
+      "name": "Ramdevbaba Solvent Limited",
+      "ticker": "RBS.NS",
+      "bars": 132
+    },
+    {
+      "num": 16,
+      "name": "JNK India Limited",
+      "ticker": "JNKINDIA.NS",
+      "bars": 132
+    },
+    {
+      "num": 17,
+      "name": "Emmforce Autotech Limited",
+      "ticker": "EMMFORCE.BO",
+      "bars": 132
+    },
+    {
+      "num": 18,
+      "name": "Storage Technologies & Automation Limited",
+      "ticker": "STAL.BO",
+      "bars": 131
+    },
+    {
+      "num": 19,
+      "name": "Indegene Limited",
+      "ticker": "INDGN.NS",
+      "bars": 130
+    },
+    {
+      "num": 20,
+      "name": "TBO Tek Limited",
+      "ticker": "TBOTEK.NS",
+      "bars": 130
+    },
+    {
+      "num": 21,
+      "name": "Aadhar Housing Finance Limited",
+      "ticker": "AADHARHFC.NS",
+      "bars": 130
+    },
+    {
+      "num": 22,
+      "name": "Energy-Mission Machineries (India) Limited",
+      "ticker": "EMMIL.NS",
+      "bars": 129
+    },
+    {
+      "num": 23,
+      "name": "Premier Roadlines Limited",
+      "ticker": "PRLIND.NS",
+      "bars": 129
+    },
+    {
+      "num": 24,
+      "name": "ABS Marine Services Limited",
+      "ticker": "ABSMARINE.NS",
+      "bars": 128
+    },
+    {
+      "num": 25,
+      "name": "Indian Emulsifiers Limited",
+      "ticker": "IEML.NS",
+      "bars": 128
+    },
+    {
+      "num": 26,
+      "name": "Go Digit General Insurance Limited",
+      "ticker": "GODIGIT.NS",
+      "bars": 129
+    },
+    {
+      "num": 27,
+      "name": "Quest Laboratories Limited",
+      "ticker": "QUESTLAB.NS",
+      "bars": 128
+    },
+    {
+      "num": 28,
+      "name": "Rulka Electricals Limited",
+      "ticker": "RULKA.NS",
+      "bars": 128
+    },
+    {
+      "num": 29,
+      "name": "AWFIS Space Solutions Limited",
+      "ticker": "AWFIS.NS",
+      "bars": 128
+    },
+    {
+      "num": 30,
+      "name": "Vilas Transcore Limited",
+      "ticker": "VILAS.NS",
+      "bars": 126
+    },
+    {
+      "num": 31,
+      "name": "Beacon Trusteeship Limited",
+      "ticker": "BEACON.NS",
+      "bars": 126
+    },
+    {
+      "num": 32,
+      "name": "Z-Tech (India) Limited",
+      "ticker": "ZTECH.NS",
+      "bars": 126
+    },
+    {
+      "num": 33,
+      "name": "Aimtron Electronics Limited",
+      "ticker": "AIMTRON.NS",
+      "bars": 126
+    },
+    {
+      "num": 34,
+      "name": "TBI Corn Limited",
+      "ticker": "TBI.NS",
+      "bars": 126
+    },
+    {
+      "num": 35,
+      "name": "Kronox Lab Sciences Limited",
+      "ticker": "KRONOX.NS",
+      "bars": 126
+    },
+    {
+      "num": 36,
+      "name": "Le Travenues Technology Limited",
+      "ticker": "IXIGO.NS",
+      "bars": 125
+    },
+    {
+      "num": 37,
+      "name": "United Cotfab Limited",
+      "ticker": "COTFAB.BO",
+      "bars": 124
+    },
+    {
+      "num": 38,
+      "name": "GP Eco Solutions India Limited",
+      "ticker": "GPECO.NS",
+      "bars": 123
+    },
+    {
+      "num": 39,
+      "name": "DEE Development Engineers Limited",
+      "ticker": "DEEDEV.NS",
+      "bars": 124
+    },
+    {
+      "num": 40,
+      "name": "Akme Fintrade (India) Limited",
+      "ticker": "AFIL.NS",
+      "bars": 124
+    },
+    {
+      "num": 41,
+      "name": "Durlax Top Surface Limited",
+      "ticker": "DURLAX.NS",
+      "bars": 123
+    },
+    {
+      "num": 42,
+      "name": "Gem Enviro Management Limited",
+      "ticker": "GEMENVIRO.BO",
+      "bars": 124
+    },
+    {
+      "num": 43,
+      "name": "Dindigul Farm Product Limited",
+      "ticker": "DFPL.BO",
+      "bars": 124
+    },
+    {
+      "num": 44,
+      "name": "Stanley Lifestyles Limited",
+      "ticker": "STANLEY.NS",
+      "bars": 124
+    },
+    {
+      "num": 45,
+      "name": "Shivalic Power Control Limited",
+      "ticker": "SPCL.NS",
+      "bars": 122
+    },
+    {
+      "num": 46,
+      "name": "Mason Infratech Limited",
+      "ticker": "MASON.NS",
+      "bars": 122
+    },
+    {
+      "num": 47,
+      "name": "Sylvan Plyboard (India) Limited",
+      "ticker": "SYLVANPLY.NS",
+      "bars": 122
+    },
+    {
+      "num": 48,
+      "name": "Allied Blenders and Distillers Limited",
+      "ticker": "ABDL.NS",
+      "bars": 123
+    },
+    {
+      "num": 49,
+      "name": "Petro Carbon and Chemicals Limited",
+      "ticker": "PCCL.NS",
+      "bars": 122
+    },
+    {
+      "num": 50,
+      "name": "Vraj Iron and Steel Limited",
+      "ticker": "VRAJ.NS",
+      "bars": 123
+    },
+    {
+      "num": 51,
+      "name": "Nephro Care India Limited",
+      "ticker": "NEPHROCARE.NS",
+      "bars": 122
+    },
+    {
+      "num": 52,
+      "name": "Emcure Pharmaceuticals Limited",
+      "ticker": "EMCURE.NS",
+      "bars": 122
+    },
+    {
+      "num": 53,
+      "name": "Bansal Wire Industries Limited",
+      "ticker": "BANSALWIRE.NS",
+      "bars": 122
+    },
+    {
+      "num": 55,
+      "name": "Effwa Infra & Research Limited",
+      "ticker": "EFFWA.NS",
+      "bars": 121
+    },
+    {
+      "num": 56,
+      "name": "Ganesh Green Bharat Limited",
+      "ticker": "GGBL.NS",
+      "bars": 121
+    },
+    {
+      "num": 57,
+      "name": "Sahaj Solar Limited",
+      "ticker": "SAHAJSOLAR.NS",
+      "bars": 120
+    },
+    {
+      "num": 58,
+      "name": "Aelea Commodities Limited",
+      "ticker": "ACLD.BO",
+      "bars": 120
+    },
+    {
+      "num": 59,
+      "name": "Three M Paper Boards Limited",
+      "ticker": "THREEMPAPE.BO",
+      "bars": 119
+    },
+    {
+      "num": 60,
+      "name": "Tunwal E-Motors Limited",
+      "ticker": "TUNWAL.NS",
+      "bars": 119
+    },
+    {
+      "num": 62,
+      "name": "Sanstar Limited",
+      "ticker": "SANSTAR.NS",
+      "bars": 120
+    },
+    {
+      "num": 65,
+      "name": "VVIP Infratech Limited",
+      "ticker": "VVIPIL.BO",
+      "bars": 119
+    },
+    {
+      "num": 70,
+      "name": "Akums Drugs and Pharmaceuticals Limited",
+      "ticker": "AKUMS.NS",
+      "bars": 118
+    },
+    {
+      "num": 74,
+      "name": "Ceigall India Limited",
+      "ticker": "CEIGALL.NS",
+      "bars": 118
+    },
+    {
+      "num": 75,
+      "name": "Afcom Holdings Limited",
+      "ticker": "AFCOM.BO",
+      "bars": 118
+    },
+    {
+      "num": 76,
+      "name": "Ola Electric Mobility Limited",
+      "ticker": "OLAELEC.NS",
+      "bars": 118
+    },
+    {
+      "num": 77,
+      "name": "Unicommerce eSolutions Limited",
+      "ticker": "UNIECOM.NS",
+      "bars": 117
+    },
+    {
+      "num": 78,
+      "name": "Brainbees Solutions Limited",
+      "ticker": "FIRSTCRY.NS",
+      "bars": 117
+    },
+    {
+      "num": 80,
+      "name": "Saraswati Saree Depot Limited",
+      "ticker": "SSDL.BO",
+      "bars": 116
+    },
+    {
+      "num": 84,
+      "name": "Interarch Building Products Limited",
+      "ticker": "INTERARCH.NS",
+      "bars": 115
+    },
+    {
+      "num": 85,
+      "name": "Orient Technologies Limited",
+      "ticker": "ORIENTTECH.NS",
+      "bars": 115
+    },
+    {
+      "num": 86,
+      "name": "Premier Energies Limited",
+      "ticker": "PREMIERENE.NS",
+      "bars": 114
+    },
+    {
+      "num": 90,
+      "name": "Ecos (India) Mobility & Hospitality Limited",
+      "ticker": "ECOSMOBLTY.NS",
+      "bars": 114
+    },
+    {
+      "num": 92,
+      "name": "Baazar Style Retail Limited",
+      "ticker": "STYLEBAAZA.NS",
+      "bars": 114
+    },
+    {
+      "num": 93,
+      "name": "Gala Precision Engineering Limited",
+      "ticker": "GALAPREC.NS",
+      "bars": 113
+    },
+    {
+      "num": 97,
+      "name": "Shree Tirupati Balajee FIBC Limited",
+      "ticker": "BALAJEE.NS",
+      "bars": 113
+    },
+    {
+      "num": 100,
+      "name": "Kross Limited",
+      "ticker": "KROSS.NS",
+      "bars": 112
+    },
+    {
+      "num": 101,
+      "name": "Bajaj Housing Finance Limited",
+      "ticker": "BAJAJHFL.NS",
+      "bars": 112
+    },
+    {
+      "num": 103,
+      "name": "Tolins Tyres Limited",
+      "ticker": "TOLINS.NS",
+      "bars": 112
+    },
+    {
+      "num": 104,
+      "name": "P N Gadgil Jewellers Limited",
+      "ticker": "PNGJL.NS",
+      "bars": 112
+    },
+    {
+      "num": 106,
+      "name": "Northern Arc Capital Limited",
+      "ticker": "NORTHARC.NS",
+      "bars": 111
+    },
+    {
+      "num": 107,
+      "name": "Western Carriers (India) Limited",
+      "ticker": "WCIL.NS",
+      "bars": 111
+    },
+    {
+      "num": 108,
+      "name": "Arkade Developers Limited",
+      "ticker": "ARKADE.NS",
+      "bars": 111
+    },
+    {
+      "num": 117,
+      "name": "Manba Finance Limited",
+      "ticker": "MANBA.NS",
+      "bars": 110
+    },
+    {
+      "num": 118,
+      "name": "KRN Heat Exchanger and Refrigeration Limited",
+      "ticker": "KRN.NS",
+      "bars": 110
+    },
+    {
+      "num": 121,
+      "name": "Diffusion Engineers Limited",
+      "ticker": "DIFFNKG.BO",
+      "bars": 110
+    }
+  ],
+  "failed": [
+    {
+      "num": 54,
+      "name": "Dhansa Labs Limited",
+      "candidate": "DHANSA.NS"
+    },
+    {
+      "num": 61,
+      "name": "Kataria Industries Limited",
+      "candidate": "KATARIA.NS"
+    },
+    {
+      "num": 64,
+      "name": "RNFI Services Limited",
+      "candidate": "RNFI.NS"
+    },
+    {
+      "num": 66,
+      "name": "Chetana Education Limited",
+      "candidate": "CHETANA.NS"
+    },
+    {
+      "num": 67,
+      "name": "Aprameya Engineering Limited",
+      "candidate": "APRAMEYA.NS"
+    },
+    {
+      "num": 68,
+      "name": "Trom Industries Limited",
+      "candidate": "TROM.NS"
+    },
+    {
+      "num": 69,
+      "name": "Esprit Stones Limited",
+      "candidate": "ESPRIT.NS"
+    },
+    {
+      "num": 71,
+      "name": "Sathlokhar Synergys E&C Global Limited",
+      "candidate": "SSEGL.NS"
+    },
+    {
+      "num": 72,
+      "name": "Ashapura Logistics Limited",
+      "candidate": "ASHALOG.NS"
+    },
+    {
+      "num": 73,
+      "name": "Utssav CZ Gold Jewels Limited",
+      "candidate": "UTSSAV.NS"
+    },
+    {
+      "num": 79,
+      "name": "Aesthetik Engineers Limited",
+      "candidate": "AESTHETIK.NS"
+    },
+    {
+      "num": 81,
+      "name": "Positron Energy Limited",
+      "candidate": "POSITRON.NS"
+    },
+    {
+      "num": 82,
+      "name": "Sunlite Recycling Industries Limited",
+      "candidate": "SUNLITE.NS"
+    },
+    {
+      "num": 83,
+      "name": "Forcas Studio Limited",
+      "candidate": "FORCAS.NS"
+    },
+    {
+      "num": 87,
+      "name": "Jay Bee Laminations Limited",
+      "candidate": "JAYBEE.NS"
+    },
+    {
+      "num": 88,
+      "name": "Indian Phosphate Limited",
+      "candidate": "IPHL.NS"
+    },
+    {
+      "num": 89,
+      "name": "Aeron Composite Limited",
+      "candidate": "AERON.NS"
+    },
+    {
+      "num": 91,
+      "name": "Paramatrix Technologies Limited",
+      "candidate": "PARAMATRIX.NS"
+    },
+    {
+      "num": 94,
+      "name": "Jeyyam Global Foods Limited",
+      "candidate": "JEYYAM.NS"
+    },
+    {
+      "num": 95,
+      "name": "Namo eWaste Management Limited",
+      "candidate": "NAMOEWASTE.NS"
+    },
+    {
+      "num": 98,
+      "name": "My Mudra Fincorp Limited",
+      "candidate": "MYMUDRA.NS"
+    },
+    {
+      "num": 99,
+      "name": "Vision Infra Equipment Solutions Limited",
+      "candidate": "VIESL.NS"
+    },
+    {
+      "num": 105,
+      "name": "Innomet Advanced Materials Limited",
+      "candidate": "INNOMET.NS"
+    },
+    {
+      "num": 110,
+      "name": "Envirotech Systems Limited",
+      "candidate": "ENVIRO.NS"
+    },
+    {
+      "num": 111,
+      "name": "Pelatro Limited",
+      "candidate": "PELATRO.NS"
+    },
+    {
+      "num": 112,
+      "name": "OSEL Devices Limited",
+      "candidate": "OSELDEVICE.NS"
+    },
+    {
+      "num": 113,
+      "name": "Paramount Speciality Forgings Limited",
+      "candidate": "PSFL.NS"
+    },
+    {
+      "num": 114,
+      "name": "Phoenix Overseas Limited",
+      "candidate": "PHOGLOBAL.NS"
+    },
+    {
+      "num": 115,
+      "name": "S D Retail Limited",
+      "candidate": "SDREAMS.NS"
+    },
+    {
+      "num": 116,
+      "name": "Rappid Valves (India) Limited",
+      "candidate": "RAPPID.NS"
+    },
+    {
+      "num": 119,
+      "name": "Unilex Colours and Chemicals Limited",
+      "candidate": "UNILEX.NS"
+    },
+    {
+      "num": 120,
+      "name": "TechEra Engineering (India) Limited",
+      "candidate": "TECHERA.NS"
+    },
+    {
+      "num": 122,
+      "name": "Sahasra Electronic Solutions Limited",
+      "candidate": "SAHASRA.NS"
+    }
+  ]
+}

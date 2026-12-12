@@ -1,0 +1,63 @@
+universe 381 mainboard IPOs | signals 326 | portfolio trades 127
+{'final_lakh': 244.93, 'CAGR': 43.9, 'maxDD': -14.42, 'Calmar': 3.04, 'Sharpe': 1.83, 'vol': 17.89, 'CAGR_2018_23': 46.66, 'DD_2018_23': -14.42, 'CAGR_2024_26': 38.31, 'DD_2024_26': -14.32, 'worst_year': 4.51, 'avg_invested': 66.89}
+
+=== YEAR BY YEAR ===
+      start_L  end_L  return%  max_DD_in_year%  DD_from_all_time_peak%  avg_invested%  trades_closed  win%  realised_pnl_L
+date                                                                                                                      
+2018     10.0   12.0     20.0            -14.4                   -14.4           50.7              9  55.6             0.9
+2019     12.0   17.8     48.3             -7.5                   -11.4           70.1             13  61.5             2.0
+2020     17.7   18.6      4.5            -13.2                   -13.2           34.7              9  55.6             3.6
+2021     18.9   36.3     95.3             -8.2                    -8.2           82.6             15  60.0            16.7
+2022     37.5   47.2     29.9            -12.7                   -13.3           65.4             14  57.1             3.0
+2023     47.0   97.0    105.6             -8.9                    -8.9           82.4             10  70.0            33.9
+2024     98.1  166.4     71.5            -10.9                   -10.9           83.2             21  52.4            80.3
+2025    165.4  181.1      8.8            -14.0                   -14.3           52.7             20  40.0            12.9
+2026    179.7  244.9     35.3             -9.5                   -10.3           82.3             16  56.2            81.6
+
+overall max drawdown -14.4%
+worst 5 drawdowns (peak, trough, recovered, depth%, days):
+   (datetime.date(2018, 4, 20), datetime.date(2018, 6, 28), datetime.date(2018, 8, 23), -14.4, 125)
+   (datetime.date(2024, 6, 20), datetime.date(2025, 6, 5), datetime.date(2025, 8, 19), -14.3, 425)
+   (datetime.date(2021, 11, 9), datetime.date(2022, 6, 28), datetime.date(2022, 9, 1), -13.3, 296)
+   (datetime.date(2020, 2, 24), datetime.date(2020, 8, 14), datetime.date(2021, 1, 5), -13.2, 316)
+   (datetime.date(2018, 9, 4), datetime.date(2019, 2, 4), datetime.date(2019, 3, 8), -11.4, 185)
+
+=== HOLD DURATION (trading days, trades in the portfolio) ===
+median hold all 39 | winners 82 | losers 19 | mean 70 | longest 643 (ANANDRATHI.NS)
+         trades  win_pct  avg_ret  median_ret  pnl_L  share_of_total_pnl%  share_of_trades%
+hold                                                                                       
+0-5          12      8.3    -12.7       -15.5  -11.9                 -5.1               9.4
+6-10         12     25.0     -7.2       -13.8   -7.1                 -3.0               9.4
+11-20        20     45.0      9.9        -1.8    6.2                  2.6              15.7
+21-40        21     38.1     -0.2        -6.3   -1.1                 -0.5              16.5
+41-60        13     53.8      2.6         2.8    4.1                  1.8              10.2
+61-120       31     77.4     21.9        10.1   70.7                 30.1              24.4
+121-250      13    100.0     79.9        66.3   86.2                 36.7              10.2
+250+          5    100.0    232.3       186.7   87.9                 37.4               3.9
+
+by exit reason:
+          trades  median_hold  avg_ret  pnl_L
+reason                                       
+open           2        135.0     32.1   17.2
+stop          29         16.0    -15.5  -38.6
+stop-gap       3          2.0    -17.0   -3.1
+trail         93         56.0     35.5  259.5
+
+losers: how fast do they die?
+  losers 57 | stopped (15% stop) 32 | trail exits at a loss 25 | within 10 days 35% | within 20 days 54% | avg loss -12.1%
+winners 70 | held >60 days 60% | those make 109% of total profit | avg win 50.8%
+
+signal-to-entry and hold by listing year (median days):
+            n  days_listing_to_entry   hold  avg_ret
+list_date                                           
+2018       16                   26.0   42.0     10.0
+2019       14                   11.5   31.5     18.9
+2020        9                   16.0  103.0     55.8
+2021       22                   25.0   23.5     34.8
+2022       14                   12.0   56.5     41.3
+2023        5                    7.0   15.0     49.6
+2024       22                    9.5   33.5      0.1
+2025       18                    5.5   57.0     20.4
+2026        7                    9.0   25.0     -3.0
+
+position size % of equity at entry: median 12.3 | p10 5.3 | p90 20.2 | max 30.0

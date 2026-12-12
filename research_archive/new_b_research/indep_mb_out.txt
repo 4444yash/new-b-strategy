@@ -1,0 +1,102 @@
+=== 1. INDEPENDENT RE-IMPLEMENTATION vs earlier grid engine ===
+trades generated 301  (earlier engine: 361)   sum of net trade returns 3755.7%
+{'final_L': 129.73, 'CAGR': 33.87, 'maxDD': -17.25, 'CAGR_18_23': 31.85, 'CAGR_24_26': 38.18}
+
+=== 2. DATA INTEGRITY inside traded windows ===
+bars with |open gap|>25% or |close change|>30% (possible split/bonus/bad print): 0
+
+Top 12 trades (check by eye that these are real runs):
+       symbol  list_date      entry    px       exit     xp  hold   ret   why
+VENUSPIPES.NS 2022-05-24 2022-06-28 357.7 2023-05-25 1006.4   224 180.8  open
+  LIKHITHA.NS 2020-10-15 2020-10-26  70.2 2021-08-11  186.7   197 165.6 trail
+   KSHINTL.NS 2025-12-23 2026-01-02 370.2 2026-09-28  984.5   181 165.4 trail
+    LXCHEM.NS 2021-03-25 2021-04-07 191.9 2021-10-20  494.0   133 156.9 trail
+      OMNI.NS 2026-03-05 2026-03-16 225.0 2026-08-07  578.3    97 156.5 trail
+ SHADOWFAX.NS 2026-01-28 2026-02-10 119.7 2026-11-05  291.4   181 143.0  open
+  JYOTICNC.NS 2024-01-16 2024-01-31 484.0 2024-07-19 1146.3   113 136.3 trail
+      AZAD.NS 2023-12-28 2024-01-29 727.0 2024-07-16 1681.8   113 130.8 trail
+      CAMS.NS 2020-10-05 2020-11-25 270.5 2021-09-27  600.5   206 121.4 trail
+   BELRISE.NS 2025-05-28 2025-06-05 101.8 2026-10-21  219.4   341 115.1 trail
+     AAVAS.NS 2018-10-08 2018-12-05 798.0 2019-10-17 1693.3   210 111.7  open
+     IRCTC.NS 2019-10-14 2019-10-18 141.6 2020-03-04  298.2    94 110.0 trail
+
+=== 3. EXECUTION REALISM (10%x10) ===
+position size as % of median daily traded value (20d): median 0.16%  p90 1.15%  max 181.01%
+largest single position: Rs 13.7 lakh
+                                              final_L   CAGR  maxDD  CAGR_18_23  CAGR_24_26
+as tested                                      129.73  33.87 -17.25       31.85       38.18
+exit at NEXT OPEN after the trail close        132.44  34.19 -17.01       31.24       40.52
+size capped at 2% of 20d median traded value   113.92  31.90 -17.50       29.85       36.27
+size capped at Rs 25 lakh per trade            129.73  33.87 -17.25       31.85       38.18
+all costs doubled (1% round trip)              118.05  32.44 -17.76       30.70       36.13
+trail 15% but stop 12%                         137.40  34.75 -16.83       29.89       45.45
+trail 20%                                      154.50  36.56 -16.92       31.88       46.82
+
+=== 4. PORTFOLIO ANALYSIS: Rs 10 lakh, 10% per trade, max 10 positions ===
+final Rs 129.7 lakh | CAGR 33.9% | vol 16.3% | Sharpe(6%) 1.54 | Sortino 2.14 | Calmar 1.96
+invested: avg 60% of equity | days fully idle (0 positions) 6% | avg open positions 5.7 | days at 10/10 16%
+signals 301 | taken 194 | skipped because full 107
+
+Year by year:
+      return%  intra-year maxDD%  avg invested%  start_L  end_L  trades  win_pct  pnl_L  best_trade_L
+date                                                                                                 
+2018      4.6              -11.8           34.4     10.0   10.5      13     38.5   -0.1           0.6
+2019     27.5               -5.4           41.5     10.5   13.3      14     64.3    2.2           1.2
+2020     13.7               -8.1           20.9     13.3   15.2       7     42.9    1.7           1.4
+2021     99.5              -10.5           85.9     15.5   30.2      26     50.0   14.3           2.9
+2022     18.0              -13.8           58.9     31.0   35.7      26     50.0    4.3           1.7
+2023     44.6               -5.0           61.2     35.6   51.6      20     60.0   18.3           5.2
+2024     89.7              -10.3           88.2     51.8   97.8      35     42.9   28.4           7.9
+2025      2.8              -17.2           61.6     97.6  100.6      33     42.4   10.2           7.6
+2026     28.9              -11.9           89.7    100.1  129.7      20     65.0   40.3          16.5
+
+months: 107 | positive 65% | best 17.1% | worst -11.3% | median 1.3%
+rolling 12-month return: min -3.3% | p10 8.8% | median 32.5% | max 131.0% | share of 12m windows < 0: 1.1%
+
+worst drawdowns:
+      peak     trough  recovered  depth%  days
+2025-01-08 2025-06-05 2025-08-19   -17.2   223
+2021-10-25 2022-03-07 2022-09-01   -16.1   311
+2025-11-19 2026-01-27 2026-04-10   -13.0   142
+2026-09-11 2026-10-23    not yet   -11.9    55
+2018-04-23 2018-06-28 2019-09-06   -11.8   501
+2024-01-16 2024-03-13 2024-04-24   -10.3    99
+longest time under water: 501 days
+
+Trades inside the portfolio:
+win rate 50% | avg win 42.8% | avg loss -11.4% | payoff 3.75 | median hold win 80 / loss 22 days
+total P&L Rs 119.7 lakh | top 5 trades 41% | top 10 64% | top 20 95% of P&L | open at end 0 (Rs 0.0 lakh unrealised)
+exit reasons: {'trail': 138, 'stop': 41, 'open': 12, 'gap-stop': 3}
+max consecutive losing trades (by exit date): 9
+
+P&L by trade size bucket (net %):
+ret
+(-100, -10]    62
+(-10, -5]      23
+(-5, 0]        12
+(0, 10]        22
+(10, 25]       27
+(25, 50]       13
+(50, 100]      23
+(100, 1000]    12
+
+10 biggest rupee winners:
+       symbol      entry       exit  hold   ret  alloc  pnl
+   KSHINTL.NS 2026-01-02 2026-09-28   181 165.4   10.0 16.5
+   BELRISE.NS 2025-06-05 2026-10-21   341 115.1    8.4  9.6
+  JYOTICNC.NS 2024-01-31 2024-07-19   113 136.3    5.8  7.9
+ATHERENERG.NS 2025-05-21 2025-11-06   116  89.8    8.5  7.6
+      AZAD.NS 2024-01-29 2024-07-16   113 130.8    5.7  7.4
+  LENSKART.NS 2025-11-13 2026-11-03   240  57.3   10.4  6.0
+   DIFFNKG.BO 2024-10-09 2024-10-24    11  73.0    7.6  5.5
+ INNOVACAP.NS 2024-07-22 2025-01-13   120  72.2    7.4  5.3
+    CORONA.NS 2026-01-05 2026-11-03   204  52.0   10.1  5.2
+VENUSPIPES.NS 2022-06-28 2023-05-25   224 180.8    2.9  5.2
+
+=== 5. SAME PERIOD vs INDICES ===
+                final_L   CAGR  maxDD  CAGR_18_23  CAGR_24_26
+NEW-B strategy   129.73  33.87 -17.25       31.85       38.18
+nifty50           22.37   9.60 -38.44       12.22        4.35
+nifty500          23.73  10.34 -38.30       12.25        6.45
+midcap50          31.63  14.01 -47.87       15.78       10.40
+smallcap250       23.75  10.35 -59.97       11.44        8.10

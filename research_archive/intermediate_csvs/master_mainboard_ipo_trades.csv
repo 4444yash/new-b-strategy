@@ -1,0 +1,87 @@
+symbol,name,dataset,listing_date,signal_date,entry_date,entry_price,peak_price,peak_gain_pct,exit_date,exit_price,exit_reason,hold_weeks,pnl_pct,is_winner
+HONASA.NS,Honasa Consumer,IS (Dev),07 Nov 2023,2023-11-20,2023-11-27,472.16,472.16,0.0,2023-12-01,401.34,SL Hit (Daily at Cap),0,-15.0,False
+IREDA.NS,Indian Renewable Energy Development Agency,IS (Dev),29 Nov 2023,2023-12-04,2023-12-11,73.12,212.25,190.28,2024-02-19,157.56,TSL Hit (Weekly Close),10,115.48,True
+RBZJEWEL.NS,RBZ Jewellers,IS (Dev),27 Dec 2023,2024-01-01,2024-01-08,146.75,249.3,69.88,2024-01-22,199.2,TSL Hit (Weekly Close),2,35.74,True
+CELLO.NS,Cello World,IS (Dev),06 Nov 2023,2024-01-01,2024-01-08,850.5,912.17,7.25,2024-03-13,722.92,SL Hit (Daily at Cap),9,-15.0,False
+MOTISONS.NS,Motisons Jewellers,IS (Dev),26 Dec 2023,2024-01-01,2024-01-08,13.14,23.5,78.84,2024-01-29,18.65,TSL Hit (Weekly Close),3,41.93,True
+SURAJEST.NS,Suraj Estate Developers,IS (Dev),26 Dec 2023,2024-01-08,2024-01-15,355.1,366.54,3.22,2024-03-12,301.84,SL Hit (Daily at Cap),8,-15.0,False
+DOMS.NS,DOMS Industries,IS (Dev),20 Dec 2023,2024-01-08,2024-01-15,1515.59,3106.07,104.94,2025-01-20,2253.07,TSL Hit (Weekly Close),53,48.66,True
+INDIASHLTR.NS,India Shelter Finance,IS (Dev),20 Dec 2023,2024-01-29,2024-02-05,704.31,704.31,0.0,2024-02-08,598.66,SL Hit (Daily at Cap),0,-15.0,False
+JYOTICNC.NS,Jyoti CNC Automation,IS (Dev),16 Jan 2024,2024-01-29,2024-02-05,599.0,1449.95,142.06,2024-07-15,1146.35,TSL Hit (Weekly Close),23,91.38,True
+AZAD.NS,Azad Engineering,IS (Dev),28 Dec 2023,2024-01-29,2024-02-05,945.7,2080.0,119.94,2024-07-15,1618.55,TSL Hit (Weekly Close),23,71.15,True
+INOXINDIA.NS,Inox India,IS (Dev),21 Dec 2023,2024-02-05,2024-02-12,1019.61,1502.63,47.37,2025-01-20,956.48,TSL Hit (Weekly Close),49,-6.19,False
+NOVAAGRI.NS,Nova Agritech,IS (Dev),31 Jan 2024,2024-02-12,2024-02-19,65.0,73.0,12.31,2024-03-12,55.25,SL Hit (Daily at Cap),3,-15.0,False
+JSFB.NS,Jana Small Finance Bank,IS (Dev),14 Feb 2024,2024-02-19,2024-02-26,458.45,466.0,1.65,2024-03-13,389.68,SL Hit (Daily at Cap),2,-15.0,False
+JUNIPER.NS,Juniper Hotels,IS (Dev),28 Feb 2024,2024-03-18,2024-03-25,505.45,538.25,6.49,2024-05-27,429.63,SL Hit (Daily at Cap),9,-15.0,False
+INDUSINVIT.BO,Indus Infra Trust,IS (Dev),12 Mar 2024,2024-03-18,2024-03-25,87.04,136.99,57.39,2026-11-03,131.73,Still Open,136,51.34,True
+JGCHEM.NS,J.G. Chemicals,IS (Dev),13 Mar 2024,2024-04-01,2024-04-08,234.99,273.45,16.36,2024-06-04,199.74,SL Hit (Daily at Cap),8,-15.0,False
+RKSWAMY.NS,R K Swamy,IS (Dev),12 Mar 2024,2024-04-01,2024-04-08,291.69,294.82,1.07,2024-06-04,247.94,SL Hit (Daily at Cap),8,-15.0,False
+KRYSTAL.NS,Krystal Integrated Services Limited,OOS 1,2024-03-18,2024-04-01,2024-04-08,859.33,1015.26,18.14,2024-05-02,730.43,SL Hit (Daily at Cap),3,-15.0,False
+MEDIASSIST.NS,Medi Assist Healthcare Services,IS (Dev),23 Jan 2024,2024-04-01,2024-04-08,547.18,547.18,0.0,2024-06-03,465.1,SL Hit (Daily at Cap),8,-15.0,False
+EXICOM.NS,Exicom Tele-Systems,IS (Dev),05 Mar 2024,2024-04-15,2024-04-22,289.05,530.0,83.36,2024-08-05,423.85,TSL Hit (Weekly Close),15,46.64,True
+BHARTIHEXA.NS,Bharti Hexacom Limited,OOS 1,2024-04-08,2024-04-15,2024-04-22,936.0,2019.43,115.75,2026-01-12,1596.93,TSL Hit (Weekly Close),90,70.61,True
+HAPPYFORGE.NS,Happy Forgings,IS (Dev),27 Dec 2023,2024-05-27,2024-06-03,1128.7,1288.3,14.14,2024-12-23,979.82,TSL Hit (Weekly Close),29,-13.19,False
+GODIGIT.NS,Go Digit General Insurance Limited,OOS 1,2024-05-20,2024-06-03,2024-06-10,339.5,407.4,20.0,2025-01-09,288.57,SL Hit (Daily at Cap),30,-15.0,False
+TBOTEK.NS,TBO Tek Limited,OOS 1,2024-05-13,2024-06-03,2024-06-10,1533.35,2001.0,30.5,2025-02-28,1303.35,SL Hit (Daily at Cap),37,-15.0,False
+AWFIS.NS,AWFIS Space Solutions Limited,OOS 1,2024-05-27,2024-06-10,2024-06-17,483.35,946.0,95.72,2024-08-26,749.65,TSL Hit (Weekly Close),10,55.09,True
+AADHARHFC.NS,Aadhar Housing Finance Limited,OOS 1,2024-05-13,2024-06-10,2024-06-17,420.15,516.8,23.0,2025-01-28,357.13,SL Hit (Daily at Cap),32,-15.0,False
+ASKAUTOLTD.NS,ASK Automotive,IS (Dev),15 Nov 2023,2024-06-10,2024-06-17,346.09,505.68,46.11,2025-02-24,360.97,TSL Hit (Weekly Close),36,4.3,True
+JNKINDIA.NS,JNK India Limited,OOS 1,2024-04-29,2024-06-17,2024-06-24,859.56,895.34,4.16,2024-07-22,721.46,SL Hit (Daily Open Gap),4,-16.07,False
+EPACK.NS,Epack Durable,IS (Dev),30 Jan 2024,2024-06-24,2024-07-01,247.4,515.0,108.16,2024-11-18,391.95,TSL Hit (Weekly Close),20,58.43,True
+RPTECH.NS,Rashi Peripherals,IS (Dev),14 Feb 2024,2024-07-01,2024-07-08,403.87,469.34,16.21,2024-10-25,343.29,SL Hit (Daily at Cap),15,-15.0,False
+STANLEY.NS,Stanley Lifestyles Limited,OOS 1,2024-06-24,2024-07-08,2024-07-15,598.0,624.3,4.4,2024-08-29,508.3,SL Hit (Daily at Cap),6,-15.0,False
+DEEDEV.NS,DEE Development Engineers Limited,OOS 1,2024-06-24,2024-07-08,2024-07-15,382.32,397.15,3.88,2024-09-09,324.97,SL Hit (Daily at Cap),8,-15.0,False
+MUKKA.NS,Mukka Proteins,IS (Dev),07 Mar 2024,2024-07-15,2024-07-22,48.47,56.3,16.15,2024-09-26,41.2,SL Hit (Daily at Cap),9,-15.0,False
+INNOVACAP.NS,Innova Captab,IS (Dev),29 Dec 2023,2024-07-15,2024-07-22,563.13,1256.28,123.09,2025-01-20,1000.04,TSL Hit (Weekly Close),26,77.59,True
+PLATIND.NS,Platinum Industries,IS (Dev),05 Mar 2024,2024-07-15,2024-07-22,248.0,502.05,102.44,2025-01-06,375.75,TSL Hit (Weekly Close),24,51.51,True
+SRM.NS,SRM Contractors Limited,OOS 1,2024-04-01,2024-07-22,2024-07-29,252.0,430.9,70.99,2025-02-03,342.6,TSL Hit (Weekly Close),27,35.95,True
+BANSALWIRE.NS,Bansal Wire Industries Limited,OOS 1,2024-07-08,2024-07-29,2024-08-05,365.55,503.95,37.86,2025-02-10,352.4,TSL Hit (Weekly Close),27,-3.6,False
+AKUMS.NS,Akums Drugs and Pharmaceuticals Limited,OOS 1,2024-08-05,2024-08-12,2024-08-19,1084.87,1170.37,7.88,2024-08-23,922.14,SL Hit (Daily at Cap),0,-15.0,False
+OLAELEC.NS,Ola Electric Mobility Limited,OOS 1,2024-08-05,2024-08-12,2024-08-19,139.39,157.4,12.92,2024-08-30,118.48,SL Hit (Daily at Cap),1,-15.0,False
+SANSTAR.NS,Sanstar Limited,OOS 1,2024-07-22,2024-08-19,2024-08-26,134.62,158.8,17.96,2024-11-13,114.43,SL Hit (Daily at Cap),11,-15.0,False
+ENTERO.NS,Entero Healthcare Solutions,IS (Dev),16 Feb 2024,2024-08-19,2024-08-26,1290.0,1584.25,22.81,2025-03-24,1137.0,TSL Hit (Weekly Close),30,-11.86,False
+KRONOX.NS,Kronox Lab Sciences Limited,OOS 1,2024-06-10,2024-08-26,2024-09-02,179.97,199.35,10.77,2024-10-07,152.97,SL Hit (Daily at Cap),5,-15.0,False
+ABDL.NS,Allied Blenders and Distillers Limited,OOS 1,2024-07-01,2024-08-26,2024-09-02,364.77,366.15,0.38,2024-10-07,310.05,SL Hit (Daily at Cap),5,-15.0,False
+EMCURE.NS,Emcure Pharmaceuticals Limited,OOS 1,2024-07-08,2024-09-23,2024-09-30,1450.42,1526.82,5.27,2025-01-27,1232.86,SL Hit (Daily at Cap),17,-15.0,False
+GALAPREC.NS,Gala Precision Engineering Limited,OOS 1,2024-09-09,2024-09-23,2024-09-30,826.0,1342.55,62.54,2024-11-11,1073.9,TSL Hit (Weekly Close),6,30.01,True
+INTERARCH.NS,Interarch Building Products Limited,OOS 1,2024-08-26,2024-09-23,2024-09-30,1381.27,2742.14,98.52,2026-01-05,2012.98,TSL Hit (Weekly Close),66,45.73,True
+GOPAL.NS,Gopal Snacks,IS (Dev),14 Mar 2024,2024-09-23,2024-09-30,416.76,518.31,24.37,2025-01-06,354.25,SL Hit (Daily at Cap),14,-15.0,False
+DIFFNKG.BO,Diffusion Engineers Limited,OOS 1,2024-09-30,2024-10-07,2024-10-14,237.17,485.14,104.55,2024-10-21,353.62,TSL Hit (Weekly Close),1,49.1,True
+INDGN.NS,Indegene Limited,OOS 1,2024-05-13,2024-10-07,2024-10-14,678.29,729.34,7.53,2025-02-12,576.55,SL Hit (Daily at Cap),17,-15.0,False
+MANBA.NS,Manba Finance Limited,OOS 1,2024-09-30,2024-10-14,2024-10-21,160.64,165.96,3.31,2024-10-28,136.54,SL Hit (Daily at Cap),1,-15.0,False
+KRN.NS,KRN Heat Exchanger and Refrigeration Limited,OOS 1,2024-09-30,2024-11-04,2024-11-11,586.75,1012.0,72.48,2025-04-07,779.35,TSL Hit (Weekly Close),21,32.82,True
+WAAREEENER.NS,Waaree Energies Limited,OOS 2 (New),2024-10-28,2024-11-04,2024-11-11,3066.87,3181.71,3.74,2024-11-21,2708.35,SL Hit (Daily at Hard Cap),1,-11.69,False
+ORIENTTECH.NS,Orient Technologies Limited,OOS 1,2024-08-26,2024-11-04,2024-11-11,364.39,613.5,68.36,2025-01-20,490.27,TSL Hit (Weekly Close),10,34.55,True
+SAGILITY.NS,Sagility India Limited,OOS 2 (New),2024-11-12,2024-11-25,2024-12-02,37.05,56.03,51.21,2025-01-23,44.82,SL Hit (Daily at Hard Cap),7,20.97,True
+PREMIERENE.NS,Premier Energies Limited,OOS 1,2024-09-02,2024-11-25,2024-12-02,1232.56,1385.26,12.39,2025-01-22,1047.68,SL Hit (Daily at Cap),7,-15.0,False
+TOLINS.NS,Tolins Tyres Limited,OOS 1,2024-09-16,2024-12-02,2024-12-09,248.8,257.58,3.53,2024-12-19,211.48,SL Hit (Daily at Cap),1,-15.0,False
+EIEL.NS,Enviro Infra Engineers Limited,OOS 2 (New),2024-11-29,2024-12-02,2024-12-09,252.75,391.6,54.94,2024-12-23,313.28,SL Hit (Daily at Hard Cap),2,23.95,True
+NTPCGREEN.NS,NTPC Green Energy Limited,OOS 2 (New),2024-11-27,2024-12-02,2024-12-09,145.0,154.4,6.48,2025-01-06,124.0,SL Hit (Daily at Hard Cap),4,-14.48,False
+BLACKBUCK.NS,Zinka Logistics Solutions Limited (BlackBuck),OOS 2 (New),2024-11-22,2024-12-02,2024-12-09,341.95,550.7,61.05,2025-01-02,440.56,SL Hit (Daily at Hard Cap),3,28.84,True
+NIVABUPA.NS,Niva Bupa Health Insurance Company Limited,OOS 2 (New),2024-11-14,2024-12-02,2024-12-09,95.01,95.02,0.01,2024-12-19,79.0,SL Hit (Daily Open Gap),1,-16.85,False
+SWIGGY.NS,Swiggy Limited,OOS 2 (New),2024-11-13,2024-12-02,2024-12-09,545.65,617.3,13.13,2025-01-13,464.35,SL Hit (Daily at Hard Cap),5,-14.9,False
+GODAVARIB.NS,Godavari Biorefineries Limited,OOS 2 (New),2024-10-30,2024-12-02,2024-12-09,390.0,408.6,4.77,2024-12-18,341.5,SL Hit (Daily at Hard Cap),1,-12.44,False
+AFCONS.NS,Afcons Infrastructure Limited,OOS 2 (New),2024-11-04,2024-12-02,2024-12-09,536.61,562.67,4.86,2025-01-13,481.87,SL Hit (Daily at Hard Cap),5,-10.2,False
+MOBIKWIK.NS,One MobiKwik Systems Limited,OOS 2 (New),2024-12-18,2024-12-23,2024-12-30,629.9,658.0,4.46,2025-01-13,535.42,SL Hit (Daily at Hard Cap),2,-15.0,False
+GARUDA.NS,Garuda Construction and Engineering Limited,OOS 2 (New),2024-10-15,2024-12-23,2024-12-30,129.33,153.63,18.79,2025-02-12,109.93,SL Hit (Daily at Hard Cap),6,-15.0,False
+DBEIL.NS,Deepak Builders & Engineers India Limited,OOS 2 (New),2024-10-28,2024-12-23,2024-12-30,20.08,20.18,0.5,2025-01-10,18.04,SL Hit (Daily at Hard Cap),1,-10.12,False
+TRANSRAILL.NS,Transrail Lighting Limited,OOS 2 (New),2024-12-27,2024-12-30,2025-01-06,636.45,710.47,11.63,2025-01-24,540.98,SL Hit (Daily at Hard Cap),2,-15.0,False
+QUADFUTURE.NS,Quadrant Future Tek Limited,OOS 2 (New),2025-01-14,2025-02-03,2025-02-10,677.0,677.0,0.0,2025-02-10,575.45,SL Hit (Daily at Hard Cap),0,-15.0,False
+VENTIVE.NS,Ventive Hospitality Limited,OOS 2 (New),2024-12-30,2025-03-17,2025-03-24,806.15,806.15,0.0,2025-03-26,710.5,SL Hit (Daily at Hard Cap),0,-11.87,False
+SENORES.NS,Senores Pharmaceuticals Limited,OOS 2 (New),2024-12-30,2025-03-17,2025-03-24,639.15,648.0,1.38,2025-03-26,563.0,SL Hit (Daily at Hard Cap),0,-11.91,False
+SANATHAN.NS,Sanathan Textiles Limited,OOS 2 (New),2024-12-27,2025-04-15,2025-04-21,435.05,560.2,28.77,2025-12-30,416.4,SL Hit (Daily at Hard Cap),36,-4.29,False
+ARKADE.NS,Arkade Developers Limited,OOS 1,2024-09-23,2025-06-02,2025-06-09,198.83,212.57,6.91,2025-09-26,169.01,SL Hit (Daily at Cap),15,-15.0,False
+SCODATUBES.NS,Scoda Tubes Limited,OOS 2 (New),2025-06-04,2025-06-09,2025-06-16,177.55,230.85,30.02,2026-01-12,150.92,SL Hit (Daily at Hard Cap),30,-15.0,False
+HYUNDAI.NS,Hyundai Motor India Limited,OOS 2 (New),2024-10-22,2025-06-16,2025-06-23,1944.42,2862.66,47.22,2026-01-27,2148.38,SL Hit (Daily at Hard Cap),31,10.49,True
+PROSTARM.NS,Prostarm Info Systems Limited,OOS 2 (New),2025-06-03,2025-06-16,2025-06-23,133.0,253.49,90.59,2025-08-06,202.79,SL Hit (Daily at Hard Cap),6,52.48,True
+BELRISE.NS,Belrise Industries Limited,OOS 2 (New),2025-05-28,2025-06-23,2025-06-30,107.03,267.55,149.98,2026-10-21,214.04,SL Hit (Daily at Hard Cap),68,99.98,True
+OSWALPUMPS.NS,Oswal Pumps Limited,OOS 2 (New),2025-06-20,2025-06-23,2025-06-30,693.5,888.4,28.1,2025-11-12,633.84,SL Hit (Daily at Hard Cap),19,-8.6,False
+ACMESOLAR.NS,ACME Solar Holdings Limited,OOS 2 (New),2024-11-13,2025-07-07,2025-07-14,295.52,324.01,9.64,2025-11-11,251.19,SL Hit (Daily at Hard Cap),17,-15.0,False
+SAILIFE.NS,Sai Life Sciences Limited,OOS 2 (New),2024-12-18,2025-07-14,2025-07-21,820.0,853.5,4.09,2025-08-01,783.0,SL Hit (Daily at Hard Cap),1,-4.51,False
+ATHERENERG.NS,Ather Energy Limited,OOS 2 (New),2025-05-06,2025-07-14,2025-07-21,342.0,343.1,0.32,2025-07-24,330.1,SL Hit (Daily at Hard Cap),0,-3.48,False
+AEGISVOPAK.NS,Aegis Vopak Terminals Limited,OOS 2 (New),2025-06-02,2025-07-14,2025-07-21,290.78,294.69,1.34,2025-07-25,255.81,SL Hit (Daily at Hard Cap),0,-12.02,False
+IXIGO.NS,Le Travenues Technology Limited,OOS 1,2024-06-17,2025-07-14,2025-07-21,210.65,339.15,61.0,2025-10-27,269.65,TSL Hit (Weekly Close),14,28.01,True
+STALLION.NS,Stallion India Fluorochemicals Limited,OOS 2 (New),2025-01-23,2025-07-28,2025-08-04,131.85,142.35,7.96,2025-08-11,112.81,SL Hit (Daily at Hard Cap),1,-14.44,False
+DENTA.NS,Denta Water and Infra Solutions Limited,OOS 2 (New),2025-01-29,2025-08-18,2025-08-25,418.18,475.26,13.65,2025-11-24,355.45,SL Hit (Daily at Hard Cap),13,-15.0,False
+FEDFINA.NS,Fedbank Financial Services,IS (Dev),30 Nov 2023,2025-09-29,2025-10-06,156.6,166.8,6.51,2025-11-07,133.11,SL Hit (Daily at Cap),4,-15.0,False
+UNIMECH.NS,Unimech Aerospace and Manufacturing Limited,OOS 2 (New),2024-12-31,2026-09-07,2026-09-15,1625.0,1631.4,0.39,2026-09-16,1489.0,SL Hit (Daily at Hard Cap),0,-8.37,False

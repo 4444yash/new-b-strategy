@@ -1,0 +1,80 @@
+=== 1. TRADE LEVEL (every signal, one trade per IPO) ===
+                                              n  mean%  median%   win%    PF  PFx10  avg_loss%  worst%  hold  pre_move%  top10share%
+CURRENT  W1C close / ST2 / SL10      IS   159.0   6.50    -3.32  43.40  2.50   1.28      -7.68  -12.23  14.0       3.03        81.37
+                                     OOS  226.0   8.69    -3.90  41.15  2.79   1.49      -8.27  -15.34  14.0       5.94        72.46
+NEW-A    D3H buy-stop / PCT20 / SL15 IS   144.0  21.47     2.19  52.78  4.50   2.74     -12.99  -18.83  54.5       7.37        50.29
+                                     OOS  217.0  15.37    -3.50  45.62  3.21   1.85     -12.79  -19.55  34.0       7.88        61.39
+NEW-B    D3H buy-stop / PCT15 / SL15 IS   144.0  17.69     0.53  50.69  4.22   2.54     -11.15  -18.83  38.0       7.37        52.31
+                                     OOS  217.0  16.52     0.17  50.23  3.77   2.17     -11.97  -19.55  25.0       7.88        57.96
+NEW-C    D3H buy-stop / ST2 / SL15   IS   144.0  11.77     1.19  53.47  4.35   2.51      -7.54  -18.83  18.5       7.37        55.08
+                                     OOS  217.0  13.03     0.16  50.23  3.64   2.09      -9.92  -16.25  18.0       7.88        58.53
+
+=== 2. YEARLY TRADE RESULTS by listing year: mean net % / n ===
+          CURRENT  W1C close / ST2 / SL10 NEW-A    D3H buy-stop / PCT20 / SL15 NEW-B    D3H buy-stop / PCT15 / SL15 NEW-C    D3H buy-stop / ST2 / SL15
+list_date                                                                                                                                             
+2018                             6.7 / 19                            17.1 / 18                             6.6 / 18                           7.9 / 18
+2019                            10.0 / 16                            10.6 / 16                            15.6 / 16                          13.2 / 16
+2020                             6.3 / 13                            56.0 / 13                            42.8 / 13                          10.6 / 13
+2021                             3.5 / 53                            10.5 / 42                             8.7 / 42                           7.2 / 42
+2022                             1.3 / 35                            19.9 / 32                            17.0 / 32                          10.0 / 32
+2023                            18.8 / 23                            35.1 / 23                            31.0 / 23                          25.3 / 23
+2024                           10.2 / 117                           18.9 / 118                           22.0 / 118                         18.5 / 118
+2025                             6.1 / 81                             8.2 / 74                             7.2 / 74                           5.9 / 74
+2026                             9.9 / 28                            20.0 / 25                            18.3 / 25                           8.3 / 25
+
+=== 3. PORTFOLIO 10%x10: base, random same-day order, miss 20% of signals (50 runs each) ===
+CURRENT  W1C close / ST2 / SL10
+   as-run       : CAGR 28.3  maxDD -13.7  IS CAGR 10.7  OOS CAGR 74.4
+   random order : CAGR p10/med/p90 28.6/30.2/31.5   maxDD med -13.0 worst -13.7   IS CAGR med 10.7 p10 10.7   OOS CAGR med 82.7
+   miss 20%     : CAGR p10/med/p90 20.4/25.3/28.7   maxDD med -13.8 worst -18.1   IS CAGR med 8.3 p10 5.5   OOS CAGR med 71.3
+NEW-A    D3H buy-stop / PCT20 / SL15
+   as-run       : CAGR 53.1  maxDD -18.4  IS CAGR 33.2  OOS CAGR 104.6
+   random order : CAGR p10/med/p90 51.6/53.0/54.5   maxDD med -18.3 worst -18.4   IS CAGR med 33.2 p10 33.2   OOS CAGR med 104.1
+   miss 20%     : CAGR p10/med/p90 39.8/45.1/51.6   maxDD med -19.4 worst -22.5   IS CAGR med 29.3 p10 24.8   OOS CAGR med 87.1
+NEW-B    D3H buy-stop / PCT15 / SL15
+   as-run       : CAGR 55.3  maxDD -17.8  IS CAGR 33.3  OOS CAGR 113.2
+   random order : CAGR p10/med/p90 54.4/55.7/57.6   maxDD med -17.7 worst -18.3   IS CAGR med 33.3 p10 32.6   OOS CAGR med 115.2
+   miss 20%     : CAGR p10/med/p90 38.6/46.0/50.7   maxDD med -17.8 worst -21.3   IS CAGR med 26.1 p10 22.6   OOS CAGR med 94.9
+NEW-C    D3H buy-stop / ST2 / SL15
+   as-run       : CAGR 47.1  maxDD -16.5  IS CAGR 21.3  OOS CAGR 119.5
+   random order : CAGR p10/med/p90 45.7/46.3/46.9   maxDD med -16.9 worst -17.3   IS CAGR med 21.3 p10 21.3   OOS CAGR med 115.9
+   miss 20%     : CAGR p10/med/p90 33.4/38.5/43.1   maxDD med -16.5 worst -19.2   IS CAGR med 17.4 p10 15.0   OOS CAGR med 95.3
+
+=== 4. NO SELECTION: take EVERY signal, size = 1/(max concurrent positions) ===
+CURRENT  W1C close / ST2 / SL10: max concurrent  21 -> size 4.8%  CAGR 16.2  maxDD -7.8  Calmar 2.06  IS CAGR 5.1  OOS CAGR 42.9
+NEW-A    D3H buy-stop / PCT20 / SL15: max concurrent  39 -> size 2.6%  CAGR 18.6  maxDD -12.2  Calmar 1.53  IS CAGR 10.5  OOS CAGR 37.5
+NEW-B    D3H buy-stop / PCT15 / SL15: max concurrent  30 -> size 3.3%  CAGR 23.0  maxDD -9.7  Calmar 2.36  IS CAGR 11.1  OOS CAGR 52.1
+NEW-C    D3H buy-stop / ST2 / SL15: max concurrent  24 -> size 4.2%  CAGR 21.6  maxDD -9.1  Calmar 2.37  IS CAGR 8.8  OOS CAGR 53.3
+
+=== 5. EXTRA SLIPPAGE: +0.5% worse entry, -0.25% worse exit (on top of 0.5% round trip) 10%x10 ===
+CURRENT  W1C close / ST2 / SL10: CAGR 24.7  maxDD -14.2  IS CAGR 8.7  OOS CAGR 65.9
+NEW-A    D3H buy-stop / PCT20 / SL15: CAGR 50.9  maxDD -18.8  IS CAGR 31.7  OOS CAGR 100.0
+NEW-B    D3H buy-stop / PCT15 / SL15: CAGR 52.5  maxDD -18.3  IS CAGR 31.4  OOS CAGR 108.0
+NEW-C    D3H buy-stop / ST2 / SL15: CAGR 43.5  maxDD -17.0  IS CAGR 19.3  OOS CAGR 110.6
+
+=== 6. REMOVE THE 10 BEST TRADES (from the signal list), 10%x10 ===
+CURRENT  W1C close / ST2 / SL10: CAGR 15.2  maxDD -15.1  IS CAGR 7.7  OOS CAGR 32.4
+NEW-A    D3H buy-stop / PCT20 / SL15: CAGR 35.5  maxDD -18.4  IS CAGR 25.1  OOS CAGR 59.9
+NEW-B    D3H buy-stop / PCT15 / SL15: CAGR 34.4  maxDD -17.9  IS CAGR 24.5  OOS CAGR 57.6
+NEW-C    D3H buy-stop / ST2 / SL15: CAGR 27.4  maxDD -16.5  IS CAGR 16.4  OOS CAGR 53.6
+
+=== 7. CALENDAR-YEAR RETURNS %, 10%x10 ===
+                                      2018  2019  2020  2021  2022  2023   2024  2025  2026
+CURRENT  W1C close / ST2 / SL10       10.7  15.4   5.5  16.5   4.5  11.3  201.5  17.7  37.7
+NEW-A    D3H buy-stop / PCT20 / SL15  -0.6  51.0   7.5  89.8  17.0  53.0  264.9  71.1  23.5
+NEW-B    D3H buy-stop / PCT15 / SL15   4.6  27.5  13.7  99.5  18.0  54.2  302.8  66.5  29.3
+NEW-C    D3H buy-stop / ST2 / SL15    11.3  28.1   0.7  44.7  22.1  24.2  354.3  60.7  29.1
+
+=== 8. MOMENTUM CAPTURE: IPOs with >=50% / >=100% max run-up within 6 months of listing open ===
+CURRENT  W1C close / ST2 / SL10 >= 50%: traded 150/150  median trade 3.4%  mean 19.6%  median kept of run-up 4%  already up at entry 12.5%  stopped 30%
+CURRENT  W1C close / ST2 / SL10 >= 100%: traded 75/75  median trade 8.0%  mean 31.1%  median kept of run-up 6%  already up at entry 23.4%  stopped 27%
+   IPOs that never ran 30%: n 139  mean -0.80%  worst -10.5%
+NEW-A    D3H buy-stop / PCT20 / SL15 >= 50%: traded 150/150  median trade 27.2%  mean 39.2%  median kept of run-up 25%  already up at entry 12.5%  stopped 19%
+NEW-A    D3H buy-stop / PCT20 / SL15 >= 100%: traded 75/75  median trade 45.7%  mean 58.0%  median kept of run-up 34%  already up at entry 18.1%  stopped 15%
+   IPOs that never ran 30%: n 116  mean -0.33%  worst -16.3%
+NEW-B    D3H buy-stop / PCT15 / SL15 >= 50%: traded 150/150  median trade 22.3%  mean 36.4%  median kept of run-up 26%  already up at entry 12.5%  stopped 13%
+NEW-B    D3H buy-stop / PCT15 / SL15 >= 100%: traded 75/75  median trade 48.2%  mean 56.8%  median kept of run-up 33%  already up at entry 18.1%  stopped 9%
+   IPOs that never ran 30%: n 116  mean -0.13%  worst -16.3%
+NEW-C    D3H buy-stop / ST2 / SL15 >= 50%: traded 150/150  median trade 20.1%  mean 27.4%  median kept of run-up 18%  already up at entry 12.5%  stopped 12%
+NEW-C    D3H buy-stop / ST2 / SL15 >= 100%: traded 75/75  median trade 41.4%  mean 41.1%  median kept of run-up 18%  already up at entry 18.1%  stopped 12%
+   IPOs that never ran 30%: n 116  mean 1.92%  worst -16.3%

@@ -1,0 +1,42 @@
+=== TRADE STATS (0.5% cost, one trade per IPO, setups day 6-40) ===
+                                                                                        n   win%  mean%  median%   avgW  avgL  payoff    PF  hold  entry_day_med
+variant                                                           exit                                                                                          
+V0 control: 5-bar box breakout, no squeeze                        E1 ST(10,2) trail   395  37.47   5.33    -4.15  28.23 -8.39    3.37  2.02  13.0           15.0
+V1 volume squeeze (<=30% of listing vol) + vol-confirmed close BO E1 ST(10,2) trail   366  36.89   4.62    -4.81  27.51 -8.75    3.14  1.84  13.5           19.0
+V1b volume squeeze, close BO without vol confirm                  E1 ST(10,2) trail   381  37.27   5.36    -4.26  28.33 -8.29    3.42  2.03  13.0           17.0
+V2 ATR squeeze (<=40% of listing TR), buy-stop BO                 E1 ST(10,2) trail   231  28.14   2.60    -5.20  25.65 -6.42    4.00  1.56   9.0           20.0
+V2b ATR squeeze, close BO                                         E1 ST(10,2) trail   211  32.23   3.54    -4.78  26.02 -7.15    3.64  1.73  12.0           24.0
+V3 volume + ATR squeeze, vol-confirmed close BO                   E1 ST(10,2) trail   201  31.34   3.41    -5.09  26.59 -7.18    3.71  1.69  13.0           27.0
+V3b volume + ATR squeeze, buy-stop BO                             E1 ST(10,2) trail   230  28.26   2.65    -5.19  25.65 -6.41    4.00  1.58   9.0           20.0
+V4 TTM squeeze (BB in KC) release                                 E1 ST(10,2) trail   288  39.24   4.82    -3.83  25.01 -8.21    3.05  1.97  15.0           33.0
+V0 control: 5-bar box breakout, no squeeze                        E2 chandelier 3ATR  395  35.70   2.84    -4.26  23.16 -8.44    2.74  1.52  13.0           15.0
+V1 volume squeeze (<=30% of listing vol) + vol-confirmed close BO E2 chandelier 3ATR  366  35.52   2.40    -5.05  22.75 -8.82    2.58  1.42  14.0           19.0
+V1b volume squeeze, close BO without vol confirm                  E2 chandelier 3ATR  381  36.22   3.10    -4.33  23.54 -8.50    2.77  1.57  14.0           17.0
+V2 ATR squeeze (<=40% of listing TR), buy-stop BO                 E2 chandelier 3ATR  231  26.84   0.66    -5.17  19.59 -6.28    3.12  1.14  11.0           20.0
+V2b ATR squeeze, close BO                                         E2 chandelier 3ATR  211  31.75   1.09    -4.85  18.98 -7.23    2.63  1.22  14.0           24.0
+V3 volume + ATR squeeze, vol-confirmed close BO                   E2 chandelier 3ATR  201  30.85   0.91    -4.86  19.10 -7.20    2.65  1.18  14.0           27.0
+V3b volume + ATR squeeze, buy-stop BO                             E2 chandelier 3ATR  230  26.96   0.70    -5.15  19.59 -6.27    3.12  1.15  11.0           20.0
+V4 TTM squeeze (BB in KC) release                                 E2 chandelier 3ATR  288  37.15   3.13    -3.88  22.10 -8.08    2.74  1.62  15.0           33.0
+R1 current strategy                                               7% SL + ST2         385  36.36   5.39    -5.69  26.39 -6.61    3.99  2.28  10.0            7.0
+
+=== ROBUSTNESS ===
+                                                                                      PF_ex10  top10%  loss<-10%  IS_n  IS_PF  OOS_n  OOS_PF cohorts+
+variant                                                           exit                                                                               
+V0 control: 5-bar box breakout, no squeeze                        E1 ST(10,2) trail      1.43   58.18      21.52   162   2.61    233    1.70     8/10
+V1 volume squeeze (<=30% of listing vol) + vol-confirmed close BO E1 ST(10,2) trail      1.25   69.86      24.04   151   2.46    215    1.52     8/10
+V1b volume squeeze, close BO without vol confirm                  E1 ST(10,2) trail      1.42   59.13      21.52   158   2.48    223    1.78     8/10
+V2 ATR squeeze (<=40% of listing TR), buy-stop BO                 E1 ST(10,2) trail      0.70  152.55       6.93   121   2.06    110    1.08     7/10
+V2b ATR squeeze, close BO                                         E1 ST(10,2) trail      0.86  119.75      14.69   117   2.21     94    1.19     7/10
+V3 volume + ATR squeeze, vol-confirmed close BO                   E1 ST(10,2) trail      0.80  128.56      16.92   112   2.25     89    1.07     7/10
+V3b volume + ATR squeeze, buy-stop BO                             E1 ST(10,2) trail      0.71  150.55       6.96   120   2.08    110    1.09     7/10
+V4 TTM squeeze (BB in KC) release                                 E1 ST(10,2) trail      1.26   73.07      18.06   119   2.92    169    1.53     7/10
+V0 control: 5-bar box breakout, no squeeze                        E2 chandelier 3ATR     1.10   81.66      21.27   162   1.79    233    1.38     8/10
+V1 volume squeeze (<=30% of listing vol) + vol-confirmed close BO E2 chandelier 3ATR     0.96  108.97      24.59   151   1.79    215    1.23     8/10
+V1b volume squeeze, close BO without vol confirm                  E2 chandelier 3ATR     1.10   81.68      20.73   158   1.78    223    1.46     8/10
+V2 ATR squeeze (<=40% of listing TR), buy-stop BO                 E2 chandelier 3ATR     0.53  423.61       6.49   121   1.33    110    0.97     6/10
+V2b ATR squeeze, close BO                                         E2 chandelier 3ATR     0.62  270.11      14.69   117   1.43     94    0.99     6/10
+V3 volume + ATR squeeze, vol-confirmed close BO                   E2 chandelier 3ATR     0.56  338.89      15.92   112   1.47     89    0.86     6/10
+V3b volume + ATR squeeze, buy-stop BO                             E2 chandelier 3ATR     0.54  404.53       6.52   120   1.34    110    0.97     6/10
+V4 TTM squeeze (BB in KC) release                                 E2 chandelier 3ATR     1.02   95.96      19.79   119   2.12    169    1.39     7/10
+R1 current strategy                                               7% SL + ST2            1.57   55.69       1.56   159   2.41    226    2.20     9/10
+

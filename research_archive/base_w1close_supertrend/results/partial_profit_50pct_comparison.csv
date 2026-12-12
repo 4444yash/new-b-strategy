@@ -1,0 +1,7 @@
+Config,Trail Mode,Partial 50%,Move BE,All_Trades,All_Partial_Hits,All_WR,All_PF,All_NetSum,All_5Slot,IS_WR,IS_PF,IS_NetSum,IS_5Slot,OOS_WR,OOS_PF,OOS_NetSum,OOS_5Slot
+"Baseline (ST 3.0, No Partial)",baseline,False,False,118,0,31.4,3.22,2223.0,302.8,35.1,5.28,1721.3,294.4,27.9,1.84,501.6,12.3
+Baseline + Book 50% at +50% Gain,baseline,True,False,118,45,39.8,3.15,1855.9,190.4,40.4,4.39,1254.1,175.3,39.3,2.21,601.8,33.7
+Baseline + Book 50% at +50% + Move Stop to BE,baseline,True,True,118,45,39.8,3.11,1828.3,190.5,40.4,4.21,1185.6,176.1,39.3,2.3,642.7,33.1
+"Ladder ST (Frozen Standard, No Partial)",ladder,False,False,118,0,33.9,3.49,2293.0,398.8,38.6,5.88,1877.1,435.0,29.5,1.78,415.9,32.3
+Ladder ST + Book 50% at +50% Gain,ladder,True,False,118,45,39.8,3.19,1890.9,251.3,40.4,4.6,1332.0,254.7,39.3,2.13,558.9,44.4
+Ladder ST + Book 50% at +50% + Move Stop to BE,ladder,True,True,118,45,39.8,3.21,1910.5,251.3,40.4,4.6,1331.6,254.7,39.3,2.17,578.9,42.1

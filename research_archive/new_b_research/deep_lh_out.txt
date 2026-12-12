@@ -1,0 +1,139 @@
+=== 1. TRADE STATISTICS (0.5% round-trip cost included) ===
+IPOs scanned 414 | trades 287 | win rate 35.9% | mean 8.56% | median -9.94%
+avg win 40.88% | avg loss -9.52% | payoff 4.29 | PF 2.40 | PF ex top10 1.39 | PF ex top20 0.93 | top10 share of net 72.0%
+return percentiles: {5: -10.5, 10: -10.5, 25: -10.5, 50: -9.94, 75: 9.58, 90: 43.21, 95: 81.42, 99: 166.31}
+return buckets:
+ ret
+(-100.0, -10.6]      6
+(-10.6, -5.0]      163
+(-5.0, 0.0]         15
+(0.0, 10.0]         33
+(10.0, 25.0]        22
+(25.0, 50.0]        20
+(50.0, 100.0]       17
+(100.0, 1000.0]     11
+
+hold (trading days): median 19, winners 49, losers 10, max 189
+exit reasons:
+           count   mean
+reason                
+exit        144  27.60
+stop        136 -10.50
+stop-gap      7 -12.63
+winners: median peak gain 53.5%, median share of peak kept 42%
+losers: share that were up >=10% at some point 32%
+
+=== 2. ENTRY TIMING (trading days after listing) ===
+count    287.0
+mean      17.1
+std       13.2
+min        7.0
+25%        8.0
+50%       11.0
+75%       20.5
+max       61.0
+              count   mean  median    PF
+entry_bucket                            
+(0, 10]         133  11.18  -10.50  2.84
+(10, 20]         82   0.18  -10.50  1.03
+(20, 30]         23  12.67   -4.98  3.43
+(30, 45]         33  21.71   -5.91  5.35
+(45, 62]         16  -3.23  -10.50  0.56
+
+=== 3. BY COHORT and BY ENTRY YEAR ===
+                                                n   win%  mean%    PF    sum%
+cohort                                                                       
+0. Bear Market 2018                          13.0  46.15   8.47  2.94  110.13
+0.2. Pre-COVID & COVID Recovery (2019-2020)  21.0  61.90  18.83  6.18  395.33
+0.5. Mega Frenzy 2021                        36.0  33.33  13.10  3.08  471.65
+0.7. Inflation Shock 2022                    21.0  33.33   9.80  2.53  205.89
+1. IS Dev 2023                               46.0  28.26  20.05  3.76  922.39
+2. OOS 1 2024 H1                             56.0  33.93   1.80  1.27  100.59
+3. OOS 2 2024 H2                             23.0  30.43   2.30  1.36   52.91
+4. OOS 3 2025 H2                             28.0  32.14  -2.42  0.64  -67.76
+5. OOS 4 Late 2025                           20.0  35.00   1.28  1.24   25.66
+6. OOS 5 Mid 2026                            23.0  43.48  10.49  3.11  241.17
+                n   win%  mean%     PF    sum%
+entry_date                                    
+2018         13.0  46.15   8.47   2.94  110.13
+2019         10.0  80.00  18.26   8.94  182.60
+2020         11.0  45.45  19.34   4.99  212.73
+2021         28.0  42.86  19.47   4.55  545.03
+2022         25.0  20.00  -2.09   0.72  -52.35
+2023         11.0  54.55  47.41  13.49  521.56
+2024        107.0  28.04   5.82   1.81  622.88
+2025         52.0  32.69   0.25   1.04   12.91
+2026         30.0  46.67  10.08   3.08  302.48
+
+IS (listed 2018-23): n 112 mean 14.25 PF 3.54 PF_ex10 1.45
+OOS (listed 2024-26): n 175 mean 4.93 PF 1.77 PF_ex10 0.69
+
+=== 4. TOP 10 and WORST 10 TRADES ===
+       symbol                                      cohort  entry_idx entry_date  entry_px  exit_date  exit_px reason  hold   peak    ret
+     OWAIS.NS                              1. IS Dev 2023          9 2024-03-19    277.55 2024-07-02  1327.78   exit    68 464.49 377.90
+    KAYNES.NS                   0.7. Inflation Shock 2022         42 2023-01-19    798.00 2023-10-23  2341.10   exit   186 271.63 192.87
+  LIKHITHA.NS 0.2. Pre-COVID & COVID Recovery (2019-2020)          7 2020-10-26     68.57 2021-07-30   193.48   exit   189 242.86 181.68
+    LXCHEM.NS                       0.5. Mega Frenzy 2021          7 2021-04-07    191.91 2021-09-20   507.24   exit   112 223.65 163.81
+   PRATHAM.NS                              1. IS Dev 2023         17 2024-04-15    158.00 2024-05-30   405.70   exit    30 214.43 156.27
+  JYOTICNC.NS                              1. IS Dev 2023          7 2024-01-29    448.20 2024-07-22  1140.95   exit   116 223.51 154.06
+     IREDA.NS                              1. IS Dev 2023          7 2023-12-08     63.44 2024-02-13   160.23   exit    44 234.58 152.07
+    NURECA.NS                       0.5. Mega Frenzy 2021         25 2021-04-06    678.61 2021-08-09  1636.09   exit    85 193.27 140.59
+      OMNI.NS                           6. OOS 5 Mid 2026         10 2026-03-19    235.00 2026-08-31   540.50   exit   110 225.47 129.50
+EASEMYTRIP.NS                       0.5. Mega Frenzy 2021         41 2021-05-24      7.58 2021-10-20    16.85   exit   103 194.42 121.67
+       symbol                                      cohort  entry_idx entry_date  entry_px  exit_date  exit_px   reason  hold  peak    ret
+SUPREMEPWR.NS                              1. IS Dev 2023         14 2024-01-18    167.05 2024-02-13   140.00 stop-gap    16 20.77 -16.69
+ GEMENVIRO.BO                            2. OOS 1 2024 H1         12 2024-07-12    300.47 2024-07-22   260.33 stop-gap     5  6.47 -13.86
+       AWL.NS                   0.7. Inflation Shock 2022          9 2022-02-21    350.07 2022-02-22   307.00 stop-gap     1  1.34 -12.80
+      RVNL.NS 0.2. Pre-COVID & COVID Recovery (2019-2020)         12 2019-05-03     19.89 2019-05-14    17.51 stop-gap     7  0.62 -12.48
+ SYLVANPLY.NS                            2. OOS 1 2024 H1         11 2024-07-16    119.75 2024-07-22   107.00 stop-gap     3 16.08 -11.15
+ NTPCGREEN.NS                            3. OOS 2 2024 H2          8 2024-12-09    145.00 2024-12-26   130.00 stop-gap    12  6.48 -10.84
+      ACLD.BO                            2. OOS 1 2024 H1          7 2024-07-31    193.00 2024-08-02   173.55 stop-gap     2  4.15 -10.58
+  MANYAVAR.NS                   0.7. Inflation Shock 2022         31 2022-04-04    986.29 2022-05-12   887.66     stop    25 11.06 -10.50
+     EMMIL.NS                            2. OOS 1 2024 H1         21 2024-06-18    420.05 2024-06-26   378.04     stop     6 11.37 -10.50
+     APTUS.NS                       0.5. Mega Frenzy 2021          7 2021-09-02    355.87 2021-09-20   320.29     stop    11  0.98 -10.50
+
+=== 5. STREAKS (trades in entry order) ===
+longest losing streak 15 | longest winning streak 7
+
+=== 6. PORTFOLIO (Rs 10L, daily mark-to-market) ===
+                            CAGR%  maxDD%  CAGR/|DD|  ex2024 yr%  neg_years  worst_yr%  longest_underwater_days  exposure%  skipped  2018  2019  2020  2021  2022  2023   2024  2025  2026
+book          cost% size                                                                                                                                                                  
+THIS strategy 0.5   10%x10  26.17  -22.33       1.17       18.05          1      -5.37                      711      36.14       49   5.5  18.8   8.9  84.0  -5.4  25.4  104.3   0.1  26.6
+                    15%x6   35.51  -25.39       1.40       23.56          1      -3.73                      686      42.72      104   8.3  28.9  15.3  86.4  -3.7  39.2  165.7   6.2  27.2
+                    20%x5   40.70  -29.78       1.37       25.13          1      -1.39                      669      50.54      128  16.7  37.0  10.5  76.7  -1.4  50.9  234.0   5.5  22.8
+              1.0   10%x10  24.47  -24.11       1.02       16.85          2      -6.59                      715      36.14       49   NaN   NaN   NaN   NaN   NaN   NaN    NaN   NaN   NaN
+                    15%x6   33.43  -26.32       1.27       22.05          1      -5.31                      704      42.72      104   NaN   NaN   NaN   NaN   NaN   NaN    NaN   NaN   NaN
+                    20%x5   38.25  -30.82       1.24       23.38          1      -3.26                      686      50.54      128   NaN   NaN   NaN   NaN   NaN   NaN    NaN   NaN   NaN
+R1 current    0.5   10%x10  20.76  -12.76       1.63        9.62          0       1.26                      522      27.78       23  10.0  13.3   1.3   4.6   6.5  10.9  151.5  12.3  19.0
+                    15%x6   26.56  -14.73       1.80       12.25          0       1.87                      522      34.87       90   5.4  20.0   1.9   9.8  11.5  16.6  214.2  12.2  22.3
+                    20%x5   31.03  -17.36       1.79       15.48          0       2.46                      522      42.57      118   5.6  25.4   2.5  14.0  14.9  21.8  239.7  19.4  22.4
+              1.0   10%x10  18.33  -13.50       1.36        7.89          0       0.69                      747      27.78       23   NaN   NaN   NaN   NaN   NaN   NaN    NaN   NaN   NaN
+                    15%x6   23.44  -16.27       1.44        9.96          0       1.01                      544      34.87       90   NaN   NaN   NaN   NaN   NaN   NaN    NaN   NaN   NaN
+                    20%x5   27.23  -18.74       1.45       12.65          0       1.31                      544      42.57      118   NaN   NaN   NaN   NaN   NaN   NaN    NaN   NaN   NaN
+
+=== 7. ONE-AT-A-TIME SENSITIVITY (from the 64-combo grid) ===
+squeeze   n  mean%   PF  PF_ex10  IS_PF  OOS_PF cohorts+
+   none 291   8.02 2.31     1.32   3.32    1.75     9/10
+  <=50% 287   8.56 2.40     1.39   3.54    1.77     9/10
+  <=30% 286   8.65 2.43     1.41   3.52    1.81     9/10
+  <=20% 283   7.79 2.28     1.31   3.22    1.73     9/10
+
+   trail   n  mean%   PF  PF_ex10  IS_PF  OOS_PF cohorts+
+   SMA21 287   4.67 2.11     1.16   2.24    2.04     7/10
+   EMA21 287   4.67 2.00     1.07   2.31    1.82     7/10
+ST(10,2) 287   6.44 2.25     1.43   2.76    1.97    10/10
+ST(10,3) 287   8.56 2.40     1.39   3.54    1.77     9/10
+
+init_stop   n  mean%   PF  PF_ex10  IS_PF  OOS_PF cohorts+
+   candle 282   5.91 2.16     1.02   3.28    1.63     7/10
+      10% 287   8.56 2.40     1.39   3.54    1.77     9/10
+
+   candle   n  mean%   PF  PF_ex10  IS_PF  OOS_PF cohorts+
+any green 287   8.56 2.40     1.39   3.54    1.77     9/10
+   strong 257   7.99 2.23     1.21   3.31    1.62     7/10
+
+=== 8. OVERLAP WITH CURRENT STRATEGY (R1) ===
+IPOs traded by both: 285 of 287 (this) / 385 (R1)
+same entry date: 61 | this enters later than R1: 205 | earlier: 19
+correlation of per-IPO returns: 0.60 | both win 72 | both lose 126 | only this wins 31 | only R1 wins 56
+IPOs only this strategy trades: 2, mean -10.50%, PF 0.00

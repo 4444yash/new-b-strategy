@@ -1,0 +1,18 @@
+{
+  "starting_capital": 1000000.0,
+  "final_equity_5slot": 4592701.738618071,
+  "max_dd_5slot": -8.779900439908705,
+  "mult_5slot": 4.5927017386180715,
+  "cagr_5slot": 19.070938313018758,
+  "executed_trades": 138,
+  "missed_trades": 69,
+  "mc_median_equity": 6151151.0543277245,
+  "mc_p5_equity": 2479984.2946227132,
+  "mc_p95_equity": 16238834.852088718,
+  "mc_prob_profit": 99.98,
+  "mc_prob_2x": 98.2,
+  "mc_prob_3x": 89.75999999999999,
+  "mc_median_dd": -16.75269409814694,
+  "mc_p95_dd": -27.233515227385503,
+  "mc_worst_dd": -48.94696856148555
+}

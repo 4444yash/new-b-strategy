@@ -1,0 +1,44 @@
+=== PART 1: DOES THE STRATEGY CATCH THE BIG POST-LISTING MOVES? ===
+                    IPOs with such a move  traded  traded %  median max run-up %  median already-moved before entry %  median trade return %  mean trade return %  trade win %  stopped out %  median capture (trade gain / max run-up)
+window   run-up >=                                                                                                                                                                                                                     
+3 months 30%                          190     189      99.5                 58.0                                 12.7                    4.0                 16.3         57.1           28.0                                       7.0
+         50%                          114     114     100.0                 87.0                                 19.2                   10.9                 24.9         60.5           28.1                                      12.6
+         100%                          48      48     100.0                130.0                                 33.5                   29.8                 38.7         64.6           25.0                                      17.1
+6 months 30%                          236     235      99.6                 63.4                                  9.0                    2.3                 13.2         52.8           29.4                                       3.4
+         50%                          150     150     100.0                100.0                                 12.5                    3.4                 19.6         54.0           30.0                                       3.8
+         100%                          75      75     100.0                146.1                                 23.4                    8.0                 31.1         60.0           26.7                                       5.6
+
+share of the strategy's total net profit coming from IPOs that ran >=50% within 6 months: 98%
+IPOs that never ran 30% in 6 months: strategy traded 139, mean -0.80%, worst -10.5% (the stop keeps these small)
+
+=== PART 2: Rs 10,00,000 from 2018-01-22 to 2026-11-05 (PRE-TAX; strategy after 0.5% round-trip costs; indices = price index, no dividends, no fund fees) ===
+                                                   final Rs lakh  CAGR%  maxDD%   vol%  Sharpe(rf 6%)  worst_year%  neg_years  CAGR 2018-23%  CAGR 2024-26%
+STRATEGY 10%x10 (all signals)                              89.23  28.29  -13.67  14.57           1.41         4.45        0.0          10.68          75.11
+STRATEGY 15%x6 (all signals)                              188.50  39.69  -18.21  18.45           1.62         6.24        0.0          14.76         111.50
+STRATEGY 10%x10, miss 20% (median run)                     81.14  26.91  -12.82  13.52           1.42         4.08        0.0          10.48          69.99
+NAIVE: buy every IPO at listing, hold 3m (10%x10)          76.39  26.11  -34.56  20.61           0.96       -18.83        2.0          15.34          51.92
+INDEX Nifty 50                                             22.37   9.60  -38.44  16.91           0.28        -6.10        2.0          12.22           4.34
+INDEX Nifty 500                                            23.73  10.34  -38.30  16.82           0.33        -6.31        2.0          12.25           6.47
+INDEX Nifty Midcap 50                                      31.63  14.01  -47.87  21.05           0.46       -10.52        2.0          15.78          10.43
+INDEX Nifty Smallcap 250                                   23.75  10.35  -59.97  19.65           0.31       -28.27        4.0          11.44           7.89
+
+=== CALENDAR-YEAR RETURNS % (2018 from 22 Jan, 2026 to 5 Nov) ===
+                                                   2018  2019  2020  2021  2022  2023   2024  2025  2026
+STRATEGY 10%x10 (all signals)                      10.7  15.4   5.5  16.5   4.5  11.3  201.5  17.7  37.7
+STRATEGY 15%x6 (all signals)                        6.3  23.3   8.2  27.9   6.2  17.3  322.0  33.1  48.3
+STRATEGY 10%x10, miss 20% (median run)              9.4  17.9   5.7  20.3   5.8   4.1  171.2  21.2  36.7
+NAIVE: buy every IPO at listing, hold 3m (10%x10)  -5.4  33.0   9.8  16.4  13.0  28.4  261.5 -18.8  12.2
+INDEX Nifty 50                                     -0.9  12.0  14.9  24.1   4.3  20.0    8.8  10.5  -6.1
+INDEX Nifty 500                                    -6.3   7.7  16.7  30.2   3.0  25.8   15.2   6.7  -2.7
+INDEX Nifty Midcap 50                             -10.5  -4.7  24.9  43.2   4.1  50.2   21.5   8.0   1.0
+INDEX Nifty Smallcap 250                          -28.3  -8.3  25.1  61.9  -3.6  48.1   26.4  -6.0   5.1
+
+=== APPROX. POST-TAX final value (Rs lakh) ===
+                          post-tax final Rs lakh  tax paid Rs lakh  post-tax CAGR%
+STRATEGY 10%x10                            70.66             13.22           24.93
+STRATEGY 15%x6                            141.54             28.57           35.21
+INDEX Nifty 50                             20.98              1.39            8.80
+INDEX Nifty 500                            22.17              1.56            9.48
+INDEX Nifty Midcap 50                      29.09              2.55           12.92
+INDEX Nifty Smallcap 250                   22.19              1.56            9.50
+Strategy: STCG 15% (to 2023) / 20% (2024+) on each year's net realized gains, paid yearly out of the portfolio. Indices: LTCG 12.5% on gains above Rs 1.25 lakh, paid once at the end. Ignores surcharge/cess, loss carry-forward details, dividends and fund expense ratios (~0.1-0.3%/yr).

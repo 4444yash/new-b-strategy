@@ -1,0 +1,113 @@
+signals 332 | 2018-23 129 (mean 22.5%, big 21%) | 2024+ 203 (mean 8.0%, big 10%)
+
+=== 1. EVERY NUMERIC FACT: Spearman rho with trade return, and big-winner rate low half vs high half ===
+feature                rho 18-23  rho 24+ |  big% lo/hi 18-23 |  big% lo/hi 24+ | verdict
+log_qib                    +0.07    -0.02 |     18 / 24       |    14 / 8       | 
+sub_nii                    +0.02    -0.04 |     18 / 24       |    12 / 9       | 
+sub_retail                 +0.05    -0.06 |     14 / 27       |    10 / 10      | 
+qib_to_retail              +0.01    +0.11 |     21 / 20       |    13 / 6       | 
+qib_bid_share_mf           -0.07    +0.10 |     26 / 17       |     9 / 12      | 
+qib_bid_share_fii          +0.12    -0.03 |     20 / 22       |     9 / 11      | 
+qib_bid_share_dfi          -0.11    -0.08 |     20 / 22       |    13 / 6       | 
+anchor_mutual_pct          +0.08    +0.03 |     21 / 21       |     7 / 12      | 
+anchor_fpi_pct             +0.02    +0.06 |     21 / 21       |     9 / 11      | 
+anchor_insurance_pct       -0.10    -0.05 |     17 / 24       |    13 / 4       | 
+anchor_to_issue            -0.05    -0.16 |     23 / 18       |     9 / 10      | 
+listing_gain               +0.04    -0.03 |     18 / 23       |    14 / 6       | 
+entry_vs_issue             -0.11    -0.05 |     23 / 19       |    16 / 7       | 
+log_issue                  -0.05    +0.02 |     25 / 17       |    11 / 9       | 
+log_mcap                   -0.09    +0.06 |     27 / 14       |    11 / 9       | 
+fresh_share                +0.03    +0.06 |     18 / 23       |     7 / 11      | 
+pe_post                    +0.00    -0.05 |     24 / 18       |    11 / 8       | 
+kpi_ronw                   +0.07    +0.10 |     22 / 23       |     9 / 10      | 
+promoter_post              -0.09    +0.11 |     24 / 17       |    14 / 8       | 
+rev_growth                 +0.00    +0.04 |     25 / 16       |     6 / 13      | 
+pat_margin                 +0.12    +0.01 |     19 / 23       |    10 / 10      | 
+roe                        +0.11    +0.09 |     11 / 28       |    11 / 10      | 
+debt_to_nw                 +0.07    -0.05 |     20 / 20       |    11 / 12      | 
+n_lead_managers            -0.06    -0.01 |     20 / 22       |    11 / 7       | 
+band_width                 -0.08    -0.05 |     22 / 20       |   nan / 10      | 
+log_apps                   -0.04    -0.04 |     20 / 22       |    14 / 8       | 
+days_close_to_list         +0.08    +0.03 |     22 / 19       |    10 / nan     | 
+brokers_subscribe          +0.00    +0.06 |     21 / 22       |    13 / 7       | 
+brokers_avoid              -0.04    +0.06 |     18 / 26       |    10 / 9       | 
+members_avoid              +0.12    -0.05 |     21 / 19       |     8 / 13      | 
+cm_rating                  +0.03    +0.02 |     22 / 21       |     9 / 13      | 
+sm_rate                    -0.06    -0.00 |     20 / 22       |    10 / nan     | 
+starrating_count           +0.10    -0.03 |     18 / 23       |    11 / 0       | 
+atr_pct                    -0.04    -0.22 |     18 / 23       |    11 / 10      | 
+consistent (same sign, |rho| >= 0.10 in both): none
+
+=== 2. CATEGORIES (mean ret % / big% / n) ===
+-- recommendation
+   sub_long                               18-23:   23.4 /  20% / n84  | 24+:    4.5 /  13% / n47 
+   none                                   18-23:                        | 24+:   13.3 /  12% / n88 
+   subscribe                              18-23:   21.3 /  22% / n41  | 24+:    5.0 /   7% / n44 
+   avoid                                  18-23:   15.4 /  25% / n4   | 24+:  -10.0 /   0% / n3  
+-- offer_type
+   Fresh capital cum OFS                  18-23:   15.9 /  16% / n74  | 24+:    7.2 /   9% / n124
+   OFS only                               18-23:   25.4 /  20% / n41  | 24+:    4.7 /   6% / n31 
+   Fresh capital only                     18-23:   48.8 /  50% / n14  | 24+:   12.1 /  15% / n48 
+-- comp_name
+   Axis Capital Ltd.                      18-23:   14.2 /  14% / n35  | 24+:   14.8 /  21% / n19 
+   ICICI Securities Ltd.                  18-23:   16.6 /  24% / n17  | 24+:   14.9 /  14% / n22 
+   Kotak Mahindra Capital Co.Ltd.         18-23:   23.2 /  11% / n9   | 24+:    1.1 /   5% / n20 
+   JM Financial Ltd.                      18-23:   12.6 /  17% / n6   | 24+:   -3.0 /   5% / n21 
+   IIFL Capital Services Ltd.             18-23:   -1.3 /   0% / n6   | 24+:   -6.5 /   0% / n9  
+   Nuvama Wealth Management Ltd.          18-23:   14.2 /  14% / n7   | 24+:   36.9 /  14% / n7  
+   Equirus Capital Ltd.                   18-23:   -2.4 /   0% / n4   | 24+:   26.2 /  20% / n10 
+   Dam Capital Advisors Ltd.              18-23:   18.5 /  50% / n2   | 24+:   -1.0 /   0% / n8  
+   Unistone Capital Pvt.Ltd.              18-23:   87.6 /  50% / n2   | 24+:   21.8 /  40% / n5  
+   IDBI Capital Markets \u0026 Securities 18-23:   39.2 /  40% / n5   | 24+:   16.8 /   0% / n2  
+-- registrar_name
+   MUFG Intime India Pvt.Ltd.             18-23:   18.9 /  16% / n69  | 24+:    8.6 /   9% / n99 
+   Kfin Technologies Ltd.                 18-23:   24.7 /  23% / n47  | 24+:    7.4 /   9% / n69 
+   Bigshare Services Pvt.Ltd.             18-23:   53.7 /  50% / n6   | 24+:    8.6 /  16% / n32 
+   Alankit Assignments Ltd.               18-23:   16.3 /  29% / n7   | 24+: 
+-- industry
+   Specialty Chemicals                    18-23:   26.3 /  18% / n11  | 24+:   19.1 /  25% / n4  
+   Auto Components & Equipments           18-23:    6.9 /  12% / n8   | 24+:   22.4 /  29% / n7  
+   Civil Construction                     18-23:   26.5 /  17% / n6   | 24+:    0.5 /   0% / n8  
+   Gems Jewellery And Watches             18-23:   28.8 /  50% / n4   | 24+:   -1.5 /   0% / n9  
+   Pharmaceuticals                        18-23:   18.3 /  33% / n3   | 24+:    8.9 /  20% / n10 
+   Industrial Products                    18-23:   18.5 /  50% / n2   | 24+:   42.6 /  22% / n9  
+   Diversified Commercial Services        18-23:   -1.7 /   0% / n2   | 24+:    2.1 /  12% / n8  
+   Other Electrical Equipment             18-23:    7.4 /   0% / n1   | 24+:   11.7 /  25% / n8  
+   IT Enabled Services                    18-23:   30.7 /   0% / n2   | 24+:   11.3 /  14% / n7  
+   Residential Commercial Projects        18-23:   12.0 /  25% / n4   | 24+:   -6.4 /   0% / n4  
+   Non Banking Financial Company (NBFC)   18-23:   -3.4 /   0% / n4   | 24+:  -11.7 /   0% / n4  
+   Iron & Steel Products                  18-23:   87.5 /  33% / n3   | 24+:   14.3 /   0% / n5  
+
+=== 3. QIB COMBINED WITH OTHER DEMAND / RECEPTION SIGNALS (2x2 at 2018-23 medians; mean ret / big% / n) ===
+-- log_qib (median 2.74) x listing_gain (median 0.10)
+   18-23: lo/lo:  17.4  18% n45 | lo/hi:   4.2  18% n11 | hi/lo:   4.4   9% n11 | hi/hi:  28.6  27% n44
+   24+: lo/lo:  15.4  16% n62 | lo/hi:  -4.3   0% n10 | hi/lo:   7.6  11% n35 | hi/hi:   4.7   7% n92
+-- log_qib (median 2.74) x anchor_mutual_pct (median 37.49)
+   18-23: lo/lo:  12.5  18% n28 | lo/hi:  22.4  19% n21 | hi/lo:  17.4  22% n23 | hi/hi:  22.1  21% n28
+   24+: lo/lo:   2.4   6% n36 | lo/hi:  23.3  22% n32 | hi/lo:   4.9   8% n60 | hi/hi:   6.0   7% n67
+-- log_qib (median 2.74) x qib_bid_share_mf (median 0.08)
+   18-23: lo/lo:  28.8  25% n16 | lo/hi:   9.3  16% n38 | hi/lo:  23.9  26% n38 | hi/hi:  25.8  19% n16
+   24+: lo/lo:   5.6  11% n28 | lo/hi:  17.2  16% n44 | hi/lo:   4.9   8% n98 | hi/hi:   7.3   7% n29
+-- log_qib (median 2.74) x sub_retail (median 4.77)
+   18-23: lo/lo:  12.4  16% n45 | lo/hi:  24.7  27% n11 | hi/lo:  17.2   9% n11 | hi/hi:  25.4  27% n44
+   24+: lo/lo:  13.8  12% n57 | lo/hi:   8.5  20% n15 | hi/lo:   4.0   5% n20 | hi/hi:   5.8   8% n107
+-- listing_gain (median 0.10) x entry_vs_issue (median 0.06)
+   18-23: lo/lo:  21.9  20% n50 | lo/hi:  22.6  13% n15 | hi/lo:  42.5  33% n15 | hi/hi:  16.9  20% n49
+   24+: lo/lo:  14.9  16% n55 | lo/hi:   9.4  11% n45 | hi/lo:   nan nan% n0 | hi/hi:   3.6   6% n103
+-- log_qib (median 2.74) x log_issue (median 2.92)
+   18-23: lo/lo:  16.6  15% n27 | lo/hi:  13.1  21% n29 | hi/lo:  30.2  31% n29 | hi/hi:  16.5  15% n26
+   24+: lo/lo:  12.6  15% n34 | lo/hi:  12.7  13% n38 | hi/lo:   5.4   9% n75 | hi/hi:   5.6   6% n52
+
+=== 4. LEAD MANAGER TRACK RECORD (only that bank's EARLIER signals count; >= 5 earlier) ===
+   18-23: rho -0.32 n46 | bank record below median: mean 25.4% | above: 3.8%
+   24+: rho +0.05 n117 | bank record below median: mean 4.3% | above: 12.2%
+
+=== 5. ALL FEATURES TOGETHER: logistic model for "big winner" trained on 2018-23, scored on 2024+ ===
+   C=0.03: AUC 2018-23 (fit) 0.72 | AUC 2024+ (unseen) 0.47 | 2024+ mean ret by score tercile: low 12.8%, mid 6.1%, high 4.9%
+   C=0.1: AUC 2018-23 (fit) 0.76 | AUC 2024+ (unseen) 0.46 | 2024+ mean ret by score tercile: low 12.0%, mid 7.5%, high 4.3%
+   strongest weights (C=0.1): rev_growth -0.22, entry_vs_issue -0.22, log_mcap -0.16, debt_to_nw -0.14, roe +0.14, sub_retail +0.17, fresh_share +0.17, listing_gain +0.23
+   C=1.0: AUC 2018-23 (fit) 0.80 | AUC 2024+ (unseen) 0.42 | 2024+ mean ret by score tercile: low 13.7%, mid 5.0%, high 5.1%
+
+=== 6. PORTFOLIO: skip the bottom third by model score (cut set on 2018-23 scores) ===
+   frozen (no filter)           signals 332 | CAGR 47.7 maxDD -14.9 | 2018-23 46.8 | 2024-26 49.3
+   skip bottom third by score   signals 160 | CAGR 40.3 maxDD -15.4 | 2018-23 42.0 | 2024-26 36.9

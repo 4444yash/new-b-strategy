@@ -1,0 +1,51 @@
+
+=== WINDOW 5 sessions before the breakout ===
+group        | 2018-23:  n   mean  median  win%  big%  stop%  | 2024+:  n   mean  median  win%  big%  stop% 
+too early    |   59   19.1     1.0    53    24    27          |  122    8.7    -3.0    43    10    29       
+neither      |   43   21.3     9.8    58    19     9          |   40    8.3     0.5    52    10    32       
+volume only  |    8    6.7    -3.6    25    12    38          |   11    3.0    -5.3    36     9     9       
+ATR only     |    8   70.5     5.2    62    25    25          |    7   -8.2   -10.3    14     0    29       
+both         |   11   22.1   -11.5    27    18    36          |   23   10.5     2.8    52    13    22       
+either (vol or ATR) |   27   31.9    -5.4    37    19    33          |   41    5.3    -5.3    41    10    20       
+no contraction |   43   21.3     9.8    58    19     9          |   40    8.3     0.5    52    10    32       
+
+=== WINDOW 3 sessions before the breakout ===
+group        | 2018-23:  n   mean  median  win%  big%  stop%  | 2024+:  n   mean  median  win%  big%  stop% 
+too early    |   43   16.7     1.9    56    23    26          |   92    3.0    -4.8    41     8    32       
+neither      |   54   29.5     7.8    56    22    11          |   56    8.5    -2.5    48    11    25       
+volume only  |    5  -10.8   -15.5     0     0    60          |   11    6.0     1.3    55     9    18       
+ATR only     |    9   12.4     7.9    67    11    22          |   11   24.3     7.6    55    18    27       
+both         |   18   29.7   -11.7    33    22    39          |   33   16.1    -3.5    42    12    24       
+either (vol or ATR) |   32   18.5    -8.2    38    16    38          |   55   15.7    -0.9    47    13    24       
+no contraction |   54   29.5     7.8    56    22    11          |   56    8.5    -2.5    48    11    25       
+
+=== WINDOW 10 sessions before the breakout ===
+group        | 2018-23:  n   mean  median  win%  big%  stop%  | 2024+:  n   mean  median  win%  big%  stop% 
+too early    |   75   23.4    -1.4    49    23    27          |  160    7.7    -3.8    43    10    28       
+neither      |   27   19.3    15.2    59    19     7          |   27   13.2     3.1    56    15    30       
+volume only  |    9   21.5    -1.8    44    22    22          |    7   -1.2    -2.6    43     0    14       
+ATR only     |    8   10.1     5.4    50    12    38          |    3   10.8     1.1    67     0     0       
+both         |   10   35.0    -0.3    50    20    20          |    6   -0.3   -11.6    33     0    50       
+either (vol or ATR) |   27   23.1    -1.8    48    19    26          |   16    1.4    -5.2    44     0    25       
+no contraction |   27   19.3    15.2    59    19     7          |   27   13.2     3.1    56    15    30       
+
+=== PORTFOLIO (window 5; "too early" signals are always kept: there is no contraction information for them) ===
+-- window 5
+frozen (no filter)                       signals 332 | CAGR  47.7 DD  -14.9 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9
+W5: skip if NO contraction               signals 249 | CAGR  36.8 DD  -18.7 | 18-23  36.4 DD  -18.7 | 24-26  37.7 DD  -12.4
+W5: keep only BOTH (+ too early)         signals 215 | CAGR  32.2 DD  -15.7 | 18-23  27.2 DD  -15.7 | 24-26  42.9 DD  -14.5
+W5: require volume contraction           signals 234 | CAGR  33.6 DD  -18.0 | 18-23  29.1 DD  -18.0 | 24-26  43.2 DD  -14.6
+W5: require ATR contraction              signals 230 | CAGR  34.5 DD  -16.5 | 18-23  33.8 DD  -16.5 | 24-26  35.7 DD  -12.4
+W5: skip all "too early" breakouts       signals 151 | CAGR  34.1 DD  -17.9 | 18-23  35.9 DD  -17.9 | 24-26  30.5 DD  -17.2
+-- window 3
+W3: skip if NO contraction               signals 222 | CAGR  26.4 DD  -18.7 | 18-23  24.2 DD  -18.7 | 24-26  30.8 DD  -14.6
+W3: keep only BOTH (+ too early)         signals 186 | CAGR  27.6 DD  -18.0 | 18-23  26.9 DD  -18.0 | 24-26  29.1 DD  -12.0
+W3: require volume contraction           signals 202 | CAGR  26.2 DD  -21.8 | 18-23  24.1 DD  -21.8 | 24-26  30.6 DD  -11.9
+W3: require ATR contraction              signals 206 | CAGR  27.3 DD  -15.0 | 18-23  27.5 DD  -15.0 | 24-26  26.8 DD  -12.5
+W3: skip all "too early" breakouts       signals 197 | CAGR  36.1 DD  -20.9 | 18-23  36.7 DD  -20.9 | 24-26  34.8 DD  -12.5
+-- window 10
+W10: skip if NO contraction              signals 278 | CAGR  42.3 DD  -15.0 | 18-23  42.8 DD  -15.0 | 24-26  41.2 DD  -13.7
+W10: keep only BOTH (+ too early)        signals 251 | CAGR  39.6 DD  -15.3 | 18-23  35.7 DD  -15.3 | 24-26  48.0 DD  -13.2
+W10: require volume contraction          signals 267 | CAGR  40.5 DD  -17.1 | 18-23  39.9 DD  -17.1 | 24-26  41.9 DD  -13.2
+W10: require ATR contraction             signals 262 | CAGR  41.9 DD  -15.0 | 18-23  39.4 DD  -15.0 | 24-26  47.0 DD  -13.6
+W10: skip all "too early" breakouts      signals  97 | CAGR  28.7 DD  -19.9 | 18-23  32.6 DD  -19.9 | 24-26  21.0 DD  -15.9

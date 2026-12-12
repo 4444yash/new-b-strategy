@@ -1,0 +1,102 @@
+=== 1. INDEPENDENT RE-IMPLEMENTATION vs earlier grid engine ===
+trades generated 361  (earlier engine: 361)   sum of net trade returns 6133.4%
+{'final_L': 477.08, 'CAGR': 55.26, 'maxDD': -17.84, 'CAGR_18_23': 33.29, 'CAGR_24_26': 113.23}    earlier engine: CAGR 55.26, maxDD -17.84, final 431 L
+
+=== 2. DATA INTEGRITY inside traded windows ===
+bars with |open gap|>25% or |close change|>30% (possible split/bonus/bad print): 0
+
+Top 12 trades (check by eye that these are real runs):
+       symbol  list_date      entry    px       exit     xp  hold   ret   why
+   MVKAGRO.NS 2024-03-07 2025-05-20  87.5 2026-01-07  681.5   160 678.3 trail
+     OWAIS.NS 2024-03-04 2024-03-11 278.6 2024-07-16 1238.0    83 343.9 trail
+VENUSPIPES.NS 2022-05-24 2022-06-28 357.7 2023-05-25 1006.4   224 180.8  open
+  LIKHITHA.NS 2020-10-15 2020-10-26  70.2 2021-08-11  186.7   197 165.6 trail
+   KSHINTL.NS 2025-12-23 2026-01-02 370.2 2026-09-28  984.5   181 165.4 trail
+    LXCHEM.NS 2021-03-25 2021-04-07 191.9 2021-10-20  494.0   133 156.9 trail
+      OMNI.NS 2026-03-05 2026-03-16 225.0 2026-08-07  578.3    97 156.5 trail
+      AMIC.BO 2023-12-06 2023-12-11 290.9 2024-03-05  729.8    58 150.4 trail
+ SHADOWFAX.NS 2026-01-28 2026-02-10 119.7 2026-11-05  291.4   181 143.0  open
+     KPGEL.BO 2024-03-22 2024-03-28 242.5 2024-05-24  580.2    36 138.8 trail
+  JYOTICNC.NS 2024-01-16 2024-01-31 484.0 2024-07-19 1146.3   113 136.3 trail
+      AZAD.NS 2023-12-28 2024-01-29 727.0 2024-07-16 1681.8   113 130.8 trail
+
+=== 3. EXECUTION REALISM (10%x10) ===
+position size as % of median daily traded value (20d): median 0.28%  p90 2.98%  max 674.07%
+largest single position: Rs 49.6 lakh
+                                              final_L   CAGR  maxDD  CAGR_18_23  CAGR_24_26
+as tested                                      477.08  55.26 -17.84       33.29      113.23
+exit at NEXT OPEN after the trail close        448.57  54.17 -17.01       32.67      110.70
+size capped at 2% of 20d median traded value   236.26  43.32 -17.85       31.27       72.06
+size capped at Rs 25 lakh per trade            424.79  53.22 -17.84       33.29      104.73
+all costs doubled (1% round trip)              431.20  53.48 -18.36       32.12      109.63
+trail 15% but stop 12%                         320.50  48.39 -16.45       31.33       91.29
+trail 20%                                      422.98  53.15 -18.40       33.23      104.61
+
+=== 4. PORTFOLIO ANALYSIS: Rs 10 lakh, 10% per trade, max 10 positions ===
+final Rs 477.1 lakh | CAGR 55.3% | vol 17.2% | Sharpe(6%) 2.35 | Sortino 3.31 | Calmar 3.10
+invested: avg 60% of equity | days fully idle (0 positions) 6% | avg open positions 5.8 | days at 10/10 19%
+signals 361 | taken 205 | skipped because full 156
+
+Year by year:
+      return%  intra-year maxDD%  avg invested%  start_L  end_L  trades  win_pct  pnl_L  best_trade_L
+date                                                                                                 
+2018      4.6              -11.8           34.4     10.0   10.5      13     38.5   -0.1           0.6
+2019     27.5               -5.4           41.5     10.5   13.3      14     64.3    2.2           1.2
+2020     13.7               -8.1           20.9     13.3   15.2       7     42.9    1.7           1.4
+2021     99.5              -10.5           85.9     15.5   30.2      26     50.0   14.3           2.9
+2022     18.0              -13.8           58.9     31.0   35.7      26     50.0    4.3           1.7
+2023     54.2               -5.0           64.0     35.6   55.0      22     59.1   17.6           5.2
+2024    302.8              -12.9           90.9     55.1  221.5      46     58.7  119.2          29.4
+2025     66.5              -17.5           64.4    219.3  368.9      30     43.3   28.8          16.9
+2026     29.3              -10.3           80.2    364.0  477.1      21     66.7  278.9         126.4
+
+months: 107 | positive 66% | best 35.3% | worst -13.0% | median 2.0%
+rolling 12-month return: min -3.3% | p10 11.1% | median 50.1% | max 321.1% | share of 12m windows < 0: 0.7%
+
+worst drawdowns:
+      peak     trough  recovered  depth%  days
+2024-12-30 2025-05-06 2025-07-08   -17.8   190
+2021-10-25 2022-03-07 2022-09-01   -16.1   311
+2024-02-28 2024-03-15 2024-03-28   -12.9    29
+2018-04-23 2018-06-28 2019-09-06   -11.8   501
+2026-09-09 2026-10-23    not yet   -10.3    57
+2025-12-04 2026-01-27 2026-04-10   -10.0   127
+longest time under water: 501 days
+
+Trades inside the portfolio:
+win rate 54% | avg win 53.9% | avg loss -11.7% | payoff 4.60 | median hold win 70 / loss 19 days
+total P&L Rs 467.1 lakh | top 5 trades 59% | top 10 76% | top 20 96% of P&L | open at end 0 (Rs 0.0 lakh unrealised)
+exit reasons: {'trail': 147, 'stop': 43, 'open': 12, 'gap-stop': 3}
+max consecutive losing trades (by exit date): 6
+
+P&L by trade size bucket (net %):
+ret
+(-100, -10]    64
+(-10, -5]      19
+(-5, 0]        12
+(0, 10]        21
+(10, 25]       28
+(25, 50]       19
+(50, 100]      26
+(100, 1000]    16
+
+10 biggest rupee winners:
+       symbol      entry       exit  hold   ret  alloc   pnl
+   MVKAGRO.NS 2025-05-20 2026-01-07   160 678.3   18.7 126.4
+ SHADOWFAX.NS 2026-02-10 2026-11-05   181 143.0   35.5  50.5
+   KSHINTL.NS 2026-01-02 2026-09-28   181 165.4   29.5  48.5
+     OWAIS.NS 2024-03-11 2024-07-16    83 343.9    8.6  29.4
+   BELRISE.NS 2025-06-05 2026-10-21   341 115.1   19.1  21.8
+  LENSKART.NS 2025-11-13 2026-11-03   240  57.3   35.7  20.4
+ATHERENERG.NS 2025-05-21 2025-11-06   116  89.8   18.9  16.9
+ PARKHOSPS.NS 2026-02-10 2026-10-13   165  41.5   35.5  14.6
+       RSL.NS 2026-04-06 2026-09-28   120  37.0   35.9  13.2
+   DIFFNKG.BO 2024-10-09 2024-10-24    11  73.0   16.9  12.3
+
+=== 5. SAME PERIOD vs INDICES ===
+                final_L   CAGR  maxDD  CAGR_18_23  CAGR_24_26
+NEW-B strategy   477.08  55.26 -17.84       33.29      113.23
+nifty50           22.37   9.60 -38.44       12.22        4.35
+nifty500          23.73  10.34 -38.30       12.25        6.45
+midcap50          31.63  14.01 -47.87       15.78       10.40
+smallcap250       23.75  10.35 -59.97       11.44        8.10

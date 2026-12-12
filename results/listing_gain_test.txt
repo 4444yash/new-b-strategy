@@ -1,0 +1,65 @@
+IPOs 431 | with issue price + listing close 430 | dropped as missing/implausible: ['AFIL.NS']
+median |our listing open - site-implied| check skipped; listing-day move taken from our own bars
+
+=== LISTING-DAY OPEN vs ISSUE PRICE ===
+bucket     | 2018-23: IPOs trig% n  mean  med  big%   | 2024+: IPOs trig% n  mean  med  big%    
+< -10%     |   13  100%  13    9.7 -10.6   15%        |   17   65%  11    6.4 -15.5    9%       
+-10..0%    |   36   69%  25   15.9   1.9   24%        |   53   83%  44   12.2  -5.5   14%       
+0..10%     |   40   82%  33   34.8   1.0   21%        |   60   82%  49    8.6   2.7    8%       
+10..25%    |   26   88%  23   33.0  15.2   26%        |   59   83%  49    8.3  -6.9   12%       
+25..50%    |   18   67%  12    8.7  -8.4    8%        |   51   75%  38    5.1  -2.7    8%       
+> 50%      |   34   68%  23   15.9  -3.1   22%        |   23   52%  12   -0.9  -4.7    0%       
+   Spearman rho with trade return, 2018-23: +0.03 (n 129)
+   Spearman rho with trade return, 2024+: +0.04 (n 203)
+
+=== LISTING-DAY CLOSE vs ISSUE PRICE ===
+bucket     | 2018-23: IPOs trig% n  mean  med  big%   | 2024+: IPOs trig% n  mean  med  big%    
+< -10%     |   11   82%   9   15.0  -8.7   22%        |   20   65%  13   15.1   5.3    8%       
+-10..0%    |   40   78%  31   13.7   1.9   19%        |   56   79%  44   14.6  -2.6   16%       
+0..10%     |   26   88%  23   38.8   4.1   17%        |   55   78%  43    9.4   0.0   14%       
+10..25%    |   35   83%  29   23.6  -1.8   24%        |   48   88%  42    1.5  -4.7    5%       
+25..50%    |   27   74%  20   20.4   8.5   15%        |   56   80%  45    6.1  -6.3    9%       
+> 50%      |   28   61%  17   20.9  -3.1   29%        |   28   57%  16    2.3   1.0    0%       
+   Spearman rho with trade return, 2018-23: +0.04 (n 129)
+   Spearman rho with trade return, 2024+: -0.03 (n 203)
+
+=== LISTING-DAY MOVE (close vs open): did the listing pop hold or fade? ===
+faded > 5%   | 18-23:   36 trig  72% n 26 mean   13.4 big  15% | 24+:   65 trig  69% n 45 mean   15.0 big  13%
+faded 0-5%   | 18-23:   40 trig  75% n 30 mean   31.2 big  17% | 24+:   63 trig  79% n 50 mean   10.6 big  14%
+held 0-5%    | 18-23:   39 trig  85% n 33 mean   16.3 big  15% | 24+:   47 trig  79% n 37 mean    8.8 big  11%
+ran > 5%     | 18-23:   52 trig  77% n 40 mean   27.0 big  32% | 24+:   88 trig  81% n 71 mean    1.2 big   4%
+
+=== COMBINED: listing open gain (premium / discount) x listing-day move ===
+2018-23
+                         n  mean  median  big%
+open_grp      move_grp                        
+discount open faded     12   3.6    -0.9   8.3
+              held/ran  26  18.5     3.6  26.9
+premium 0-25% faded     24  41.8     9.2  20.8
+              held/ran  32  28.2     6.0  25.0
+premium > 25% faded     20  11.9    -7.4  15.0
+              held/ran  15  15.5    -5.6  20.0
+2024+
+                         n  mean  median  big%
+open_grp      move_grp                        
+discount open faded     26  20.9     2.1  15.4
+              held/ran  29   2.2   -13.5  10.3
+premium 0-25% faded     45  11.1     2.5  15.6
+              held/ran  53   6.2    -3.2   5.7
+premium > 25% faded     24   6.8     2.2   8.3
+              held/ran  26   0.8    -6.3   3.8
+
+=== PORTFOLIO: skip rules based on the listing ===
+frozen (no filter)                           signals 332 | CAGR  47.7 DD  -14.9 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9
+skip listing CLOSE below issue -10%          signals 310 | CAGR  48.9 DD  -14.7 | 18-23  47.3 DD  -14.4 | 24-26  52.1 DD  -14.7
+skip listing OPEN below issue -10%           signals 308 | CAGR  50.1 DD  -14.6 | 18-23  48.9 DD  -14.4 | 24-26  52.6 DD  -14.6
+skip listing CLOSE below issue +0%           signals 239 | CAGR  45.0 DD  -13.6 | 18-23  45.2 DD  -13.6 | 24-26  44.5 DD  -13.5
+skip listing OPEN below issue +0%            signals 239 | CAGR  45.0 DD  -14.1 | 18-23  43.5 DD  -12.6 | 24-26  48.1 DD  -14.1
+skip listing CLOSE above issue +50%          signals 299 | CAGR  43.0 DD  -14.5 | 18-23  44.9 DD  -14.4 | 24-26  39.2 DD  -14.5
+skip listing OPEN above issue +50%           signals 297 | CAGR  43.4 DD  -14.4 | 18-23  45.2 DD  -14.4 | 24-26  39.7 DD  -13.9
+skip listing CLOSE above issue +75%          signals 314 | CAGR  43.0 DD  -15.0 | 18-23  44.3 DD  -14.4 | 24-26  40.5 DD  -15.0
+skip listing OPEN above issue +75%           signals 314 | CAGR  44.1 DD  -15.0 | 18-23  45.3 DD  -14.4 | 24-26  41.6 DD  -15.0
+skip listing CLOSE above issue +100%         signals 323 | CAGR  45.8 DD  -15.1 | 18-23  44.9 DD  -14.5 | 24-26  47.5 DD  -15.1
+skip listing OPEN above issue +100%          signals 324 | CAGR  46.3 DD  -15.2 | 18-23  45.2 DD  -15.2 | 24-26  48.7 DD  -15.1
+skip if listing day faded > 5%               signals 261 | CAGR  42.1 DD  -15.2 | 18-23  47.0 DD  -15.2 | 24-26  32.6 DD  -14.1
+skip if listing day closed below open        signals 181 | CAGR  29.8 DD  -18.1 | 18-23  37.8 DD  -15.6 | 24-26  15.1 DD  -18.1

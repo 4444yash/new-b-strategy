@@ -1,0 +1,47 @@
+=== 1. BASE+S2 with RANDOM same-day order (30 runs) ===
+      CAGR%  maxDD%  CAGR/|DD|  ex2024 yr%  neg_years
+mean  45.19  -19.65       2.30       30.75        0.0
+min   43.74  -21.12       2.17       29.67        0.0
+50%   45.13  -19.59       2.30       30.76        0.0
+max   47.37  -18.94       2.45       31.95        0.0
+
+IPOs listed in prior 60 days at BASE entries: median 14.0 | at S2 entries: median 11.0
+
+=== PORTFOLIOS (Rs 10L, 10% x 10 slots, daily MTM, 0.5% cost) ===
+                                                          trades_offered  CAGR%  maxDD%  CAGR/|DD|  ex2024 yr%  neg_years  skip_BASE  skip_S2
+book                                                                                                                                         
+BASE only                                                            385  28.29  -13.67       2.07       14.53          0         44        0
+S2 only                                                              527  22.65  -18.48       1.23       17.43          1          0       67
+BASE+S2, FCFS, alphabetical ties (as before)                         912  44.91  -19.22       2.34       30.31          0        140      173
+BASE+S2, BASE wins same-day ties                                     912  44.82  -20.21       2.22       29.61          0        126      188
+BASE+S2, BASE first, S2 capped at 2 slots                            912  34.21  -16.90       2.02       18.55          0         73      370
+BASE+S2, BASE first, S2 capped at 3 slots                            912  39.38  -19.76       1.99       23.74          0         96      315
+BASE+S2, BASE first, S2 capped at 5 slots                            912  45.18  -20.20       2.24       30.01          0        117      231
+SWITCH on IPO supply: BASE if >= 4 IPOs in 60d, else S2              441  33.57  -17.44       1.92       19.71          0         45        0
+  hybrid: BASE always + S2 only when < 4 IPOs in 60d                 481  37.47  -16.08       2.33       23.56          0         47        1
+SWITCH on IPO supply: BASE if >= 6 IPOs in 60d, else S2              465  37.76  -17.68       2.14       23.84          0         47        2
+  hybrid: BASE always + S2 only when < 6 IPOs in 60d                 529  40.30  -16.08       2.51       26.35          0         53        4
+SWITCH on IPO supply: BASE if >= 8 IPOs in 60d, else S2              478  37.25  -18.38       2.03       23.37          0         46        2
+  hybrid: BASE always + S2 only when < 8 IPOs in 60d                 564  41.68  -16.08       2.59       27.72          0         59        7
+SWITCH on IPO supply: BASE if >= 10 IPOs in 60d, else S2             489  34.07  -18.38       1.85       22.21          1         45        9
+  hybrid: BASE always + S2 only when < 10 IPOs in 60d                608  43.97  -16.08       2.73       29.99          0         65       21
+SWITCH on recent performance (last 10 closed trades)                 447  32.12  -15.46       2.08       20.17          0         28       29
+
+                                                          2018  2019  2020  2021  2022  2023   2024  2025  2026
+book                                                                                                           
+BASE only                                                 10.7  15.4   5.5  16.5   4.5  11.3  201.5  17.7  37.7
+S2 only                                                   -1.6  25.7   9.8  48.7  28.3  22.4   66.3   1.9  11.8
+BASE+S2, FCFS, alphabetical ties (as before)               4.0  38.2  15.0  57.6  25.9  36.4  213.0  49.1  24.7
+BASE+S2, BASE wins same-day ties                           4.4  38.2  15.0  56.9  25.8  36.4  225.1  45.5  22.6
+BASE+S2, BASE first, S2 capped at 2 slots                 11.2  25.0   5.1  20.2   4.6  23.1  240.0  39.4  23.8
+BASE+S2, BASE first, S2 capped at 3 slots                  8.5  29.6  11.5  29.5  16.6  26.7  236.3  44.3  26.9
+BASE+S2, BASE first, S2 capped at 5 slots                  1.1  38.0  15.5  58.6  23.3  35.3  224.1  45.7  31.4
+SWITCH on IPO supply: BASE if >= 4 IPOs in 60d, else S2   14.3  16.8  11.8  30.7  21.2  28.8  201.5   4.8  32.2
+  hybrid: BASE always + S2 only when < 4 IPOs in 60d      15.0  25.0  11.2  29.6  25.2  34.1  201.5  12.6  38.7
+SWITCH on IPO supply: BASE if >= 6 IPOs in 60d, else S2   12.3  25.7  11.4  34.0  24.0  28.1  201.5  27.9  29.2
+  hybrid: BASE always + S2 only when < 6 IPOs in 60d      13.8  38.2  10.9  31.4  26.0  33.3  201.5  20.5  40.0
+SWITCH on IPO supply: BASE if >= 8 IPOs in 60d, else S2    6.6  25.7  11.6  42.9  24.3  25.3  201.0  26.5  27.5
+  hybrid: BASE always + S2 only when < 8 IPOs in 60d      10.5  38.2  10.3  40.1  28.9  31.2  201.5  38.4  28.2
+SWITCH on IPO supply: BASE if >= 10 IPOs in 60d, else S2  -1.6  25.7   9.8  54.9  25.6  19.5  164.1  26.5  24.5
+  hybrid: BASE always + S2 only when < 10 IPOs in 60d      4.4  38.2  15.0  52.0  33.3  31.2  201.5  38.4  33.7
+SWITCH on recent performance (last 10 closed trades)       0.5  16.7  15.5  35.4  30.4  13.6  165.8  26.3  26.5

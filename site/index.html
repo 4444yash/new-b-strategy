@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEW-B · Post-IPO Breakout Strategy</title>
+<meta name="description" content="A rules-based strategy that buys fresh Indian mainboard IPOs when they break above their first three days' high. Updated every trading evening.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23257de0'/><path d='M6 22l7-7 5 4 8-10' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');</script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <a class="brand" href="#overview"><span class="logo"></span><span><b>NEW-B</b><small>Post-IPO breakout strategy</small></span></a>
+  <div class="top-right">
+    <span class="updated" id="updated">Loading…</span>
+    <button class="theme-btn" id="themeBtn" aria-label="Switch light/dark mode">◐ <span>Theme</span></button>
+  </div>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="Pages">
+  <div class="nav-group">Daily</div>
+  <a href="#overview">Overview</a>
+  <a href="#today">Today's orders</a>
+  <a href="#positions">Open positions</a>
+  <a href="#watchlist">Watchlist</a>
+  <a href="#pipeline">IPO pipeline</a>
+  <div class="nav-group">Results</div>
+  <a href="#performance">Performance</a>
+  <a href="#trades">Trade history</a>
+  <a href="#scorecard">Live scorecard</a>
+  <div class="nav-group">Understand</div>
+  <a href="#how">How it works</a>
+  <a href="#risk">Risk &amp; luck</a>
+  <a href="#research">Research log</a>
+  <a href="#glossary">Glossary</a>
+  <div class="nav-group">System</div>
+  <a href="#system">Data &amp; automation</a>
+  <p class="nav-note">Model portfolio of ₹10 lakh, simulated with fixed rules. Not investment advice.</p>
+</nav>
+<main id="app" tabindex="-1"><div class="loading">Loading the latest data…</div></main>
+</body>
+</html>

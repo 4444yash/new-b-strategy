@@ -1,0 +1,469 @@
+symbol,name,cohort,has_daily_data,daily_bars,first_date,last_date,has_weekly_data,triggered_breakout,entry_date,exit_date,pnl_pct,exit_reason,daily_file
+AADHARHFC.NS,Aadhar Housing Finance Limited,2. OOS 1 2024 H1,True,613,2024-05-15,2026-11-03,True,True,2024-06-10,2024-08-02,17.0274,Supertrend 2.0 Close,data/ohlcv_daily/AADHARHFC.NS.csv
+AASTHA.NS,Aastha Spintex Limited,6. OOS 5 Mid 2026,True,85,2026-07-06,2026-11-05,False,True,2026-07-22,2026-07-22,-7.0,Hard SL 7%,data/ohlcv_daily/AASTHA.NS.csv
+AAVAS.NS,Aavas Financiers Limited,0. Bear Market 2018,True,250,2018-10-08,2019-10-17,False,True,2018-12-13,2018-12-26,-7.0,Hard SL 7%,data/ohlcv_daily/AAVAS.NS.csv
+ABDL.NS,Allied Blenders and Distillers Limited,2. OOS 1 2024 H1,True,581,2024-07-02,2026-11-03,True,True,2024-08-30,2024-10-03,-4.5619,Supertrend 2.0 Close,data/ohlcv_daily/ABDL.NS.csv
+ABSLAMC.NS,Aditya Birla Sun Life AMC Limited,0.5. Mega Frenzy 2021,True,250,2021-10-11,2022-10-12,False,False,,,,,data/ohlcv_daily/ABSLAMC.NS.csv
+ABSMARINE.NS,ABS Marine Services Limited,2. OOS 1 2024 H1,True,608,2024-05-21,2026-11-02,True,False,,,,,data/ohlcv_daily/ABSMARINE.NS.csv
+ACCENTMIC.NS,Accent Microcell,1. IS Dev 2023,True,709,2023-12-15,2026-11-02,True,False,,,,,data/ohlcv_daily/ACCENTMIC.NS.csv
+ACI.NS,Archean Chemical Industries Limited,0.7. Inflation Shock 2022,True,250,2022-11-21,2023-11-22,False,True,2022-11-29,2022-11-30,-7.0,Hard SL 7%,data/ohlcv_daily/ACI.NS.csv
+ACLD.BO,Aelea Commodities Limited,2. OOS 1 2024 H1,True,566,2024-07-22,2026-11-03,True,False,,,,,data/ohlcv_daily/ACLD.BO.csv
+ACMESOLAR.NS,ACME Solar Holdings Limited,3. OOS 2 2024 H2,True,489,2024-11-13,2026-11-04,True,True,2024-11-19,2024-11-21,-7.0,Hard SL 7%,data/ohlcv_daily/ACMESOLAR.NS.csv
+ADVANCE.NS,Advance Agrolife Limited,5. OOS 4 Late 2025,True,265,2025-10-08,2026-11-03,False,True,2025-10-16,2025-11-24,15.465,Supertrend 2.0 Close,data/ohlcv_daily/ADVANCE.NS.csv
+AEGISVOPAK.NS,Aegis Vopak Terminals Limited,3. OOS 2 2024 H2,True,355,2025-06-02,2026-11-04,True,True,2025-06-10,2025-06-11,-7.0,Hard SL 7%,data/ohlcv_daily/AEGISVOPAK.NS.csv
+AEQUS.NS,Aequs Limited,5. OOS 4 Late 2025,True,222,2025-12-10,2026-11-03,False,True,2025-12-18,2025-12-18,-7.0,Hard SL 7%,data/ohlcv_daily/AEQUS.NS.csv
+AEROPLANE.NS,Amir Chand Jagdish Kumar (Exports) Limited,6. OOS 5 Mid 2026,True,147,2026-04-02,2026-11-05,False,True,2026-07-20,2026-08-18,-1.5807,Supertrend 2.0 Close,data/ohlcv_daily/AEROPLANE.NS.csv
+AETHER.NS,Aether Industries Limited,0.7. Inflation Shock 2022,True,250,2022-06-03,2023-06-06,False,True,2022-06-07,2022-07-28,9.2217,Supertrend 2.0 Close,data/ohlcv_daily/AETHER.NS.csv
+AFCOM.BO,Afcom Holdings Limited,2. OOS 1 2024 H1,True,552,2024-08-09,2026-11-03,True,False,,,,,data/ohlcv_daily/AFCOM.BO.csv
+AFCONS.NS,Afcons Infrastructure Limited,3. OOS 2 2024 H2,True,496,2024-11-04,2026-11-04,True,True,2024-11-12,2024-11-12,-7.0,Hard SL 7%,data/ohlcv_daily/AFCONS.NS.csv
+AFFLE.NS,Affle (India) Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1791,2019-08-08,2026-11-05,False,True,2019-09-11,2019-11-26,81.886,Supertrend 2.0 Close,data/ohlcv_daily/AFFLE.NS.csv
+AFIL.NS,Akme Fintrade (India) Limited,2. OOS 1 2024 H1,False,0,2024-06-24,2026-11-02,True,False,,,,,
+AHCL.NS,Anlon Healthcare Limited,4. OOS 3 2025 H2,True,290,2025-09-03,2026-11-04,False,True,2025-09-09,2025-12-03,50.3066,Supertrend 2.0 Close,data/ohlcv_daily/AHCL.NS.csv
+AIMTRON.NS,Aimtron Electronics Limited,2. OOS 1 2024 H1,True,596,2024-06-06,2026-11-02,True,False,,,,,data/ohlcv_daily/AIMTRON.NS.csv
+AKUMS.NS,Akums Drugs and Pharmaceuticals Limited,2. OOS 1 2024 H1,True,555,2024-08-06,2026-11-03,True,True,2024-08-13,2024-08-22,6.8131,Supertrend 2.0 Close,data/ohlcv_daily/AKUMS.NS.csv
+ALIVUS.NS,Alivus Life Sciences Limited,0.5. Mega Frenzy 2021,True,250,2021-08-06,2022-08-05,False,True,2021-08-11,2021-08-17,-7.0,Hard SL 7%,data/ohlcv_daily/ALIVUS.NS.csv
+ALLTIME.NS,All Time Plastics Limited,4. OOS 3 2025 H2,True,302,2025-08-14,2026-11-04,False,True,2025-08-19,2025-09-08,-7.0,Hard SL 7%,data/ohlcv_daily/ALLTIME.NS.csv
+ALPEXSOLAR.NS,Alpex Solar,1. IS Dev 2023,True,668,2024-02-15,2026-11-02,True,False,,,,,data/ohlcv_daily/ALPEXSOLAR.NS.csv
+ALUWIND.NS,Aluwind Architectural Limited,2. OOS 1 2024 H1,True,635,2024-04-09,2026-11-02,True,False,,,,,data/ohlcv_daily/ALUWIND.NS.csv
+AMAGI.NS,Amagi Media Labs Limited,6. OOS 5 Mid 2026,True,195,2026-01-21,2026-11-05,False,True,2026-02-04,2026-02-13,-0.4883,Supertrend 2.0 Close,data/ohlcv_daily/AMAGI.NS.csv
+AMANTA.NS,Amanta Healthcare Limited,4. OOS 3 2025 H2,True,283,2025-09-11,2026-11-04,False,True,2025-09-17,2025-09-30,-3.8906,Supertrend 2.0 Close,data/ohlcv_daily/AMANTA.NS.csv
+AMBER.NS,Amber Enterprises India Limited,0. Bear Market 2018,True,250,2018-01-30,2019-02-01,False,False,,,,,data/ohlcv_daily/AMBER.NS.csv
+AMIC.BO,Amic Forging,1. IS Dev 2023,True,716,2023-12-06,2026-11-03,True,False,,,,,data/ohlcv_daily/AMIC.BO.csv
+ANANDRATHI.NS,Anand Rathi Wealth Limited,0.5. Mega Frenzy 2021,True,250,2021-12-14,2022-12-14,False,True,2021-12-22,2022-01-24,2.5993,Supertrend 2.0 Close,data/ohlcv_daily/ANANDRATHI.NS.csv
+ANGELONE.NS,Angel One Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1507,2020-10-05,2026-11-05,False,True,2020-10-28,2020-10-28,-7.0,Hard SL 7%,data/ohlcv_daily/ANGELONE.NS.csv
+ANTHEM.NS,Anthem Biosciences Limited,4. OOS 3 2025 H2,True,320,2025-07-21,2026-11-04,False,True,2025-07-30,2025-08-06,-7.0,Hard SL 7%,data/ohlcv_daily/ANTHEM.NS.csv
+ANURAS.NS,Anupam Rasayan India Limited,0.5. Mega Frenzy 2021,True,250,2021-03-24,2022-03-28,False,True,2021-04-05,2021-06-21,37.9429,Supertrend 2.0 Close,data/ohlcv_daily/ANURAS.NS.csv
+APOLLO.NS,Apollo Micro Systems Limited,0. Bear Market 2018,True,250,2018-01-22,2019-01-25,False,False,,,,,data/ohlcv_daily/APOLLO.NS.csv
+APS.NS,Australian Premium Solar,1. IS Dev 2023,True,686,2024-01-18,2026-11-02,True,False,,,,,data/ohlcv_daily/APS.NS.csv
+APTUS.NS,Aptus Value Housing Finance India Limited,0.5. Mega Frenzy 2021,True,250,2021-08-24,2022-08-24,False,True,2021-08-31,2021-09-20,-5.3933,Supertrend 2.0 Close,data/ohlcv_daily/APTUS.NS.csv
+ARISINFRA.NS,Arisinfra Solutions Limited,3. OOS 2 2024 H2,False,0,,,False,False,,,,,
+ARKADE.NS,Arkade Developers Limited,2. OOS 1 2024 H1,True,523,2024-09-24,2026-11-03,True,True,2024-10-11,2024-10-14,-7.0,Hard SL 7%,data/ohlcv_daily/ARKADE.NS.csv
+ARSSBL.NS,Anand Rathi Share and Stock Brokers Limited,4. OOS 3 2025 H2,True,271,2025-09-30,2026-11-04,False,True,2025-10-15,2025-12-01,40.6659,Supertrend 2.0 Close,data/ohlcv_daily/ARSSBL.NS.csv
+ASKAUTOLTD.NS,ASK Automotive,1. IS Dev 2023,True,733,2023-11-15,2026-11-03,True,True,2024-02-02,2024-02-05,-7.0,Hard SL 7%,data/ohlcv_daily/ASKAUTOLTD.NS.csv
+ASTERDM.NS,Aster DM Healthcare Limited,0. Bear Market 2018,True,250,2018-02-26,2019-02-28,False,True,2018-03-22,2018-05-31,1.4821,Supertrend 2.0 Close,data/ohlcv_daily/ASTERDM.NS.csv
+ATHERENERG.NS,Ather Energy Limited,3. OOS 2 2024 H2,True,374,2025-05-06,2026-11-04,True,True,2025-05-16,2025-11-04,119.313,Supertrend 2.0 Close,data/ohlcv_daily/ATHERENERG.NS.csv
+ATMASTCO.NS,Atmastco,1. IS Dev 2023,True,662,2024-02-23,2026-11-02,True,False,,,,,data/ohlcv_daily/ATMASTCO.NS.csv
+AVPINFRA.NS,AVPINFRA,1. IS Dev 2023,True,646,2024-03-20,2026-11-02,True,False,,,,,data/ohlcv_daily/AVPINFRA.NS.csv
+AWFIS.NS,AWFIS Space Solutions Limited,2. OOS 1 2024 H1,True,603,2024-05-30,2026-11-03,True,True,2024-06-06,2024-08-27,87.9167,Supertrend 2.0 Close,data/ohlcv_daily/AWFIS.NS.csv
+AWHCL.NS,Antony Waste Handling Cell Limited,0.5. Mega Frenzy 2021,True,250,2021-01-01,2022-01-04,False,True,2021-09-13,2021-09-17,-4.1874,Supertrend 2.0 Close,data/ohlcv_daily/AWHCL.NS.csv
+AWL.NS,Adani Wilmar Limited,0.7. Inflation Shock 2022,True,250,2022-02-08,2023-02-08,False,True,2022-03-03,2022-03-04,-7.0,Hard SL 7%,data/ohlcv_daily/AWL.NS.csv
+AYE.NS,Aye Finance Limited,6. OOS 5 Mid 2026,True,177,2026-02-16,2026-11-05,False,True,2026-02-27,2026-03-02,-10.4,Hard SL 7% (Gap),data/ohlcv_daily/AYE.NS.csv
+AZAD.NS,Azad Engineering,1. IS Dev 2023,True,704,2023-12-28,2026-11-03,True,True,2024-01-30,2024-03-13,68.5262,Supertrend 2.0 Close,data/ohlcv_daily/AZAD.NS.csv
+BABA.BO,Baba Food Processing,1. IS Dev 2023,False,0,,,False,False,,,,,
+BAJAJHFL.NS,Bajaj Housing Finance Limited,2. OOS 1 2024 H1,False,0,2024-09-16,2026-11-02,True,False,,,,,
+BALAJEE.NS,Shree Tirupati Balajee FIBC Limited,2. OOS 1 2024 H1,False,0,2024-09-09,2026-11-02,True,False,,,,,
+BANDHANBNK.NS,Bandhan Bank Limited,0. Bear Market 2018,True,250,2018-03-27,2019-04-02,False,True,2018-04-03,2018-04-20,4.4409,Supertrend 2.0 Close,data/ohlcv_daily/BANDHANBNK.NS.csv
+BANSALWIRE.NS,Bansal Wire Industries Limited,2. OOS 1 2024 H1,True,573,2024-07-10,2026-11-03,True,True,2024-07-18,2024-07-23,-7.0,Hard SL 7%,data/ohlcv_daily/BANSALWIRE.NS.csv
+BAWEJA.NS,Baweja Studios,1. IS Dev 2023,False,0,2024-02-05,2026-10-26,True,False,,,,,
+BDL.NS,Bharat Dynamics Limited,0. Bear Market 2018,True,250,2018-03-23,2019-03-28,False,True,2018-03-27,2018-05-15,-4.5222,Supertrend 2.0 Close,data/ohlcv_daily/BDL.NS.csv
+BEACON.NS,Beacon Trusteeship Limited,2. OOS 1 2024 H1,True,598,2024-06-04,2026-11-02,True,False,,,,,data/ohlcv_daily/BEACON.NS.csv
+BECTORFOOD.NS,Mrs. Bectors Food Specialities Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1450,2020-12-24,2026-11-05,False,True,2023-02-13,2023-02-28,-3.0706,Supertrend 2.0 Close,data/ohlcv_daily/BECTORFOOD.NS.csv
+BELRISE.NS,Belrise Industries Limited,3. OOS 2 2024 H2,True,358,2025-05-28,2026-11-04,True,True,2025-06-05,2025-09-02,40.065,Supertrend 2.0 Close,data/ohlcv_daily/BELRISE.NS.csv
+BHARATCOAL.NS,Bharat Coking Coal Limited,6. OOS 5 Mid 2026,True,196,2026-01-19,2026-11-05,False,True,2026-01-28,2026-02-13,-7.0699,Hard SL 7% (Gap),data/ohlcv_daily/BHARATCOAL.NS.csv
+BHARTIHEXA.NS,Bharti Hexacom Limited,2. OOS 1 2024 H1,True,634,2024-04-12,2026-11-03,True,True,2024-04-18,2024-05-02,-7.0,Hard SL 7%,data/ohlcv_daily/BHARTIHEXA.NS.csv
+BIKAJI.NS,Bikaji Foods International Limited,0.7. Inflation Shock 2022,True,250,2022-11-16,2023-11-17,False,True,2022-11-24,2022-12-20,8.1342,Supertrend 2.0 Close,data/ohlcv_daily/BIKAJI.NS.csv
+BLACKBUCK.NS,Zinka Logistics Solutions Limited (BlackBuck),3. OOS 2 2024 H2,True,483,2024-11-22,2026-11-04,True,True,2024-11-26,2025-01-02,73.4102,Supertrend 2.0 Close,data/ohlcv_daily/BLACKBUCK.NS.csv
+BLSE.NS,BLS E-Services,1. IS Dev 2023,False,0,2024-02-05,2026-10-26,True,False,,,,,
+BLUESTONE.NS,BlueStone Jewellery and Lifestyle Limited,4. OOS 3 2025 H2,True,300,2025-08-19,2026-11-04,False,True,2025-08-26,2025-08-29,-7.0,Hard SL 7%,data/ohlcv_daily/BLUESTONE.NS.csv
+BMWVENTLTD.NS,BMW Ventures Limited,5. OOS 4 Late 2025,True,269,2025-10-01,2026-11-03,False,True,2025-11-18,2025-11-25,-7.0725,Hard SL 7% (Gap),data/ohlcv_daily/BMWVENTLTD.NS.csv
+BRIGHOTEL.NS,Brigade Hotel Ventures Limited,4. OOS 3 2025 H2,True,311,2025-07-31,2026-11-04,False,True,2025-08-12,2025-09-30,-6.1143,Supertrend 2.0 Close,data/ohlcv_daily/BRIGHOTEL.NS.csv
+CAMPUS.NS,Campus Activewear Limited,0.7. Inflation Shock 2022,True,250,2022-05-09,2023-05-10,False,True,2022-05-19,2022-06-07,-0.9697,Supertrend 2.0 Close,data/ohlcv_daily/CAMPUS.NS.csv
+CAMS.NS,Computer Age Management Services Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1507,2020-10-05,2026-11-05,False,True,2020-10-15,2021-02-22,28.6542,Supertrend 2.0 Close,data/ohlcv_daily/CAMS.NS.csv
+CANHLIFE.NS,Canara HSBC Life Insurance Company Limited,5. OOS 4 Late 2025,True,258,2025-10-17,2026-11-03,False,True,2025-10-24,2026-01-20,23.1947,Supertrend 2.0 Close,data/ohlcv_daily/CANHLIFE.NS.csv
+CAPILLARY.NS,Capillary Technologies India Limited,5. OOS 4 Late 2025,True,235,2025-11-21,2026-11-03,False,True,2025-11-25,2026-01-12,1.2765,Supertrend 2.0 Close,data/ohlcv_daily/CAPILLARY.NS.csv
+CAPITALSFB.NS,Capital Small Finance Bank,1. IS Dev 2023,False,0,2024-02-12,2026-10-26,True,False,,,,,
+CARRARO.NS,Carraro India Limited,3. OOS 2 2024 H2,True,458,2024-12-30,2026-11-04,True,False,,,,,data/ohlcv_daily/CARRARO.NS.csv
+CARTRADE.NS,CarTrade Tech Limited,0.5. Mega Frenzy 2021,True,250,2021-08-20,2022-08-22,False,True,2021-08-24,2021-08-25,-7.0,Hard SL 7%,data/ohlcv_daily/CARTRADE.NS.csv
+CEIGALL.NS,Ceigall India Limited,2. OOS 1 2024 H1,False,0,2024-08-05,2026-11-02,True,False,,,,,
+CELLO.NS,Cello World,1. IS Dev 2023,True,738,2023-11-06,2026-11-03,True,True,2023-11-17,2023-12-20,-3.3162,Supertrend 2.0 Close,data/ohlcv_daily/CELLO.NS.csv
+CEWATER.NS,Concord Enviro Systems Limited,3. OOS 2 2024 H2,True,460,2024-12-27,2026-11-04,True,False,,,,,data/ohlcv_daily/CEWATER.NS.csv
+CGRAPHICS.NS,Creative Graphics Solutions India Limited,2. OOS 1 2024 H1,True,634,2024-04-09,2026-11-02,True,False,,,,,data/ohlcv_daily/CGRAPHICS.NS.csv
+CHALET.NS,Chalet Hotels Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1912,2019-02-07,2026-11-05,False,True,2019-03-12,2019-06-20,3.3081,Supertrend 2.0 Close,data/ohlcv_daily/CHALET.NS.csv
+CHATHA.BO,Chatha Foods Limited,2. OOS 1 2024 H1,True,642,2024-03-27,2026-11-03,True,False,,,,,data/ohlcv_daily/CHATHA.BO.csv
+CHEMCON.NS,Chemcon Speciality Chemicals Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1507,2020-10-01,2026-11-05,False,True,2021-06-09,2021-06-14,-7.0,Hard SL 7%,data/ohlcv_daily/CHEMCON.NS.csv
+CHEMPLASTS.NS,Chemplast Sanmar Limited,0.5. Mega Frenzy 2021,True,250,2021-08-24,2022-08-24,False,True,2021-08-31,2021-09-17,-3.8918,Supertrend 2.0 Close,data/ohlcv_daily/CHEMPLASTS.NS.csv
+CLEAN.NS,Clean Science and Technology Limited,0.5. Mega Frenzy 2021,True,250,2021-07-19,2022-07-19,False,True,2021-07-27,2021-08-10,-7.0,Hard SL 7%,data/ohlcv_daily/CLEAN.NS.csv
+CLEANMAX.NS,Clean Max Enviro Energy Solutions Limited,6. OOS 5 Mid 2026,True,168,2026-03-02,2026-11-05,False,True,2026-03-11,2026-03-23,-7.0,Hard SL 7%,data/ohlcv_daily/CLEANMAX.NS.csv
+CMPDI.NS,Central Mine Planning & Design Institute Limited,6. OOS 5 Mid 2026,True,150,2026-03-30,2026-11-05,False,True,2026-04-09,2026-06-11,42.6561,Supertrend 2.0 Close,data/ohlcv_daily/CMPDI.NS.csv
+CMRGREEN.NS,CMR Green Technologies Limited,6. OOS 5 Mid 2026,True,103,2026-06-10,2026-11-05,False,True,2026-06-23,2026-07-01,-7.0,Hard SL 7%,data/ohlcv_daily/CMRGREEN.NS.csv
+CMSINFO.NS,CMS Info Systems Limited,0.5. Mega Frenzy 2021,True,250,2021-12-31,2023-01-02,False,True,2022-01-06,2022-01-24,8.569,Supertrend 2.0 Close,data/ohlcv_daily/CMSINFO.NS.csv
+CORDELIA.NS,Waterways Leisure Tourism Limited,6. OOS 5 Mid 2026,True,89,2026-07-01,2026-11-05,False,True,2026-07-09,2026-07-24,-2.4968,Supertrend 2.0 Close,data/ohlcv_daily/CORDELIA.NS.csv
+CORONA.NS,Corona Remedies Limited,5. OOS 4 Late 2025,True,219,2025-12-15,2026-11-03,False,True,2025-12-31,2026-01-21,0.231,Supertrend 2.0 Close,data/ohlcv_daily/CORONA.NS.csv
+COTFAB.BO,United Cotfab Limited,2. OOS 1 2024 H1,False,0,2024-06-24,2026-11-02,True,False,,,,,
+CPPLUS.NS,Aditya Infotech Limited,4. OOS 3 2025 H2,True,309,2025-08-05,2026-11-04,False,True,2025-08-20,2025-09-25,17.4008,Supertrend 2.0 Close,data/ohlcv_daily/CPPLUS.NS.csv
+CRAFTSMAN.NS,Craftsman Automation Limited,0.5. Mega Frenzy 2021,True,250,2021-03-25,2022-03-29,False,True,2021-05-11,2021-08-23,22.6432,Supertrend 2.0 Close,data/ohlcv_daily/CRAFTSMAN.NS.csv
+CRAMC.NS,Canara Robeco Asset Management Company Limited,5. OOS 4 Late 2025,True,259,2025-10-16,2026-11-03,False,True,2025-10-23,2025-11-13,-1.8399,Supertrend 2.0 Close,data/ohlcv_daily/CRAMC.NS.csv
+CREDITACC.NS,CreditAccess Grameen Limited,0. Bear Market 2018,True,250,2018-08-23,2019-09-03,False,True,2019-01-11,2019-01-24,-6.0723,Supertrend 2.0 Close,data/ohlcv_daily/CREDITACC.NS.csv
+CRIZAC.NS,Crizac Limited,4. OOS 3 2025 H2,True,328,2025-07-09,2026-11-04,False,True,2025-07-16,2025-07-28,-7.0,Hard SL 7%,data/ohlcv_daily/CRIZAC.NS.csv
+CSBBANK.NS,CSB Bank Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1715,2019-12-04,2026-11-05,False,True,2021-05-14,2021-07-22,15.3036,Supertrend 2.0 Close,data/ohlcv_daily/CSBBANK.NS.csv
+CSM.NS,CSM Technologies Limited,6. OOS 5 Mid 2026,True,88,2026-07-02,2026-11-05,False,True,2026-07-07,2026-07-08,-8.3558,Hard SL 7% (Gap),data/ohlcv_daily/CSM.NS.csv
+DAMCAPITAL.NS,DAM Capital Advisors Limited,3. OOS 2 2024 H2,True,460,2024-12-27,2026-11-04,True,False,,,,,data/ohlcv_daily/DAMCAPITAL.NS.csv
+DATAPATTNS.NS,Data Patterns (India) Limited,0.5. Mega Frenzy 2021,True,250,2021-12-24,2022-12-26,False,True,2021-12-30,2022-01-14,-7.0,Hard SL 7%,data/ohlcv_daily/DATAPATTNS.NS.csv
+DBEIL.NS,Deepak Builders & Engineers India Limited,3. OOS 2 2024 H2,True,501,2024-10-28,2026-11-04,True,True,2024-12-02,2025-01-10,4.7496,Supertrend 2.0 Close,data/ohlcv_daily/DBEIL.NS.csv
+DCG.NS,DCG Cables & Wires Limited,2. OOS 1 2024 H1,True,630,2024-04-16,2026-11-02,True,False,,,,,data/ohlcv_daily/DCG.NS.csv
+DCXINDIA.NS,DCX Systems Limited,0.7. Inflation Shock 2022,True,250,2022-11-11,2023-11-13,False,True,2023-08-30,2023-09-12,-7.0,Hard SL 7%,data/ohlcv_daily/DCXINDIA.NS.csv
+DEEDEV.NS,DEE Development Engineers Limited,2. OOS 1 2024 H1,True,584,2024-06-26,2026-11-03,True,True,2024-07-02,2024-08-29,5.6046,Supertrend 2.0 Close,data/ohlcv_daily/DEEDEV.NS.csv
+DEEM.NS,Deem Roll-Tech,1. IS Dev 2023,False,0,2024-02-26,2026-10-26,True,False,,,,,
+DELAPLEX.NS,Delaplex,1. IS Dev 2023,False,0,2024-01-29,2026-10-26,True,False,,,,,
+DELHIVERY.NS,Delhivery Limited,0.7. Inflation Shock 2022,True,250,2022-05-24,2023-05-25,False,True,2022-06-03,2022-06-03,-7.0,Hard SL 7%,data/ohlcv_daily/DELHIVERY.NS.csv
+DENTA.NS,Denta Water and Infra Solutions Limited,3. OOS 2 2024 H2,True,437,2025-01-29,2026-11-04,True,True,2025-02-21,2025-02-25,-7.0,Hard SL 7%,data/ohlcv_daily/DENTA.NS.csv
+DEVX.NS,Dev Accelerator Limited,4. OOS 3 2025 H2,True,280,2025-09-17,2026-11-04,False,True,2025-09-23,2025-09-24,-7.0,Hard SL 7%,data/ohlcv_daily/DEVX.NS.csv
+DEVYANI.NS,Devyani International Limited,0.5. Mega Frenzy 2021,True,250,2021-08-16,2022-08-17,False,True,2021-08-31,2021-09-13,-5.1895,Supertrend 2.0 Close,data/ohlcv_daily/DEVYANI.NS.csv
+DFPL.BO,Dindigul Farm Product Limited,2. OOS 1 2024 H1,True,582,2024-06-27,2026-11-03,True,False,,,,,data/ohlcv_daily/DFPL.BO.csv
+DHARMAJ.NS,Dharmaj Crop Guard Limited,0.7. Inflation Shock 2022,True,250,2022-12-08,2023-12-12,False,True,2023-10-20,2023-10-25,-7.0,Hard SL 7%,data/ohlcv_daily/DHARMAJ.NS.csv
+DIFFNKG.BO,Diffusion Engineers Limited,2. OOS 1 2024 H1,True,514,2024-10-04,2026-11-03,True,True,2024-10-15,2024-10-25,40.6903,Supertrend 2.0 Close,data/ohlcv_daily/DIFFNKG.BO.csv
+DODLA.NS,Dodla Dairy Limited,0.5. Mega Frenzy 2021,True,250,2021-06-28,2022-06-28,False,True,2021-07-08,2021-07-26,1.39,Supertrend 2.0 Close,data/ohlcv_daily/DODLA.NS.csv
+DOMS.NS,DOMS Industries,1. IS Dev 2023,True,709,2023-12-20,2026-11-03,True,True,2024-01-08,2024-01-18,7.5379,Supertrend 2.0 Close,data/ohlcv_daily/DOMS.NS.csv
+DREAMFOLKS.NS,Dreamfolks Services Limited,0.7. Inflation Shock 2022,True,250,2022-09-06,2023-09-06,False,True,2022-11-07,2022-11-09,-7.0,Hard SL 7%,data/ohlcv_daily/DREAMFOLKS.NS.csv
+DURLAX.NS,Durlax Top Surface Limited,2. OOS 1 2024 H1,False,0,2024-06-24,2026-10-26,True,False,,,,,
+EASEMYTRIP.NS,Easy Trip Planners Limited,0.5. Mega Frenzy 2021,True,250,2021-03-19,2022-03-23,False,True,2021-04-05,2021-04-06,-7.0,Hard SL 7%,data/ohlcv_daily/EASEMYTRIP.NS.csv
+EBGNG.NS,GNG Electronics Limited,4. OOS 3 2025 H2,True,312,2025-07-30,2026-11-04,False,True,2025-08-06,2025-09-25,11.3992,Supertrend 2.0 Close,data/ohlcv_daily/EBGNG.NS.csv
+ECOSMOBLTY.NS,Ecos (India) Mobility & Hospitality Limited,2. OOS 1 2024 H1,False,0,2024-09-02,2026-11-02,True,False,,,,,
+EFFWA.NS,Effwa Infra & Research Limited,2. OOS 1 2024 H1,True,571,2024-07-12,2026-11-02,True,False,,,,,data/ohlcv_daily/EFFWA.NS.csv
+EFORCE.NS,Electro Force,1. IS Dev 2023,True,703,2023-12-27,2026-11-02,True,False,,,,,data/ohlcv_daily/EFORCE.NS.csv
+EIEL.NS,Enviro Infra Engineers Limited,3. OOS 2 2024 H2,True,479,2024-11-29,2026-11-04,True,True,2024-12-03,2024-12-30,34.8415,Supertrend 2.0 Close,data/ohlcv_daily/EIEL.NS.csv
+ELIN.NS,Elin Electronics Limited,0.7. Inflation Shock 2022,True,250,2022-12-30,2024-01-04,False,True,2023-01-05,2023-01-12,-7.0,Hard SL 7%,data/ohlcv_daily/ELIN.NS.csv
+ELLEN.NS,Ellenbarrie Industrial Gases Limited,4. OOS 3 2025 H2,True,334,2025-07-01,2026-11-04,False,True,2025-07-08,2025-08-07,-7.0,Hard SL 7%,data/ohlcv_daily/ELLEN.NS.csv
+EMCURE.NS,Emcure Pharmaceuticals Limited,2. OOS 1 2024 H1,True,574,2024-07-10,2026-11-03,True,True,2024-07-16,2024-07-23,-7.0,Hard SL 7%,data/ohlcv_daily/EMCURE.NS.csv
+EMIL.NS,Electronics Mart India Limited,0.7. Inflation Shock 2022,True,250,2022-10-17,2023-10-18,False,True,2022-10-27,2022-11-14,-3.1198,Supertrend 2.0 Close,data/ohlcv_daily/EMIL.NS.csv
+EMMFORCE.BO,Emmforce Autotech Limited,2. OOS 1 2024 H1,False,0,2024-04-29,2026-11-02,True,False,,,,,
+EMMIL.NS,Energy-Mission Machineries (India) Limited,2. OOS 1 2024 H1,True,610,2024-05-16,2026-11-02,True,False,,,,,data/ohlcv_daily/EMMIL.NS.csv
+EMMVEE.NS,Emmvee Photovoltaic Power Limited,5. OOS 4 Late 2025,True,238,2025-11-18,2026-11-03,False,True,2025-12-03,2025-12-04,-7.0,Hard SL 7%,data/ohlcv_daily/EMMVEE.NS.csv
+EMUDHRA.NS,eMudhra Limited,0.7. Inflation Shock 2022,True,250,2022-06-01,2023-06-02,False,True,2022-06-07,2022-06-21,-3.8097,Supertrend 2.0 Close,data/ohlcv_daily/EMUDHRA.NS.csv
+ENTERO.NS,Entero Healthcare Solutions,1. IS Dev 2023,True,670,2024-02-16,2026-11-03,True,True,2024-02-20,2024-02-28,-7.0,Hard SL 7%,data/ohlcv_daily/ENTERO.NS.csv
+EPACK.NS,Epack Durable,1. IS Dev 2023,True,683,2024-01-30,2026-11-03,True,True,2024-04-26,2024-05-02,-7.0,Hard SL 7%,data/ohlcv_daily/EPACK.NS.csv
+EQUITASBNK.NS,Equitas Small Finance Bank Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1487,2020-11-02,2026-11-05,False,True,2020-11-11,2020-12-21,8.2212,Supertrend 2.0 Close,data/ohlcv_daily/EQUITASBNK.NS.csv
+ESAFSFB.NS,ESAF Small Finance Bank,1. IS Dev 2023,False,0,2023-11-06,2026-10-26,True,False,,,,,
+ESCONET.NS,Esconet Technologies,1. IS Dev 2023,True,663,2024-02-23,2026-11-02,True,False,,,,,data/ohlcv_daily/ESCONET.NS.csv
+ETHOSLTD.NS,Ethos Limited,0.7. Inflation Shock 2022,True,250,2022-05-30,2023-05-31,False,True,2022-06-07,2022-09-09,33.1399,Supertrend 2.0 Close,data/ohlcv_daily/ETHOSLTD.NS.csv
+EUROPRATIK.BO,Euro Pratik Sales Limited,4. OOS 3 2025 H2,True,275,2025-09-23,2026-11-04,False,True,2025-10-01,2025-12-01,37.4367,Supertrend 2.0 Close,data/ohlcv_daily/EUROPRATIK.BO.csv
+EXCELSOFT.NS,Excelsoft Technologies Limited,5. OOS 4 Late 2025,True,232,2025-11-26,2026-11-03,False,False,,,,,data/ohlcv_daily/EXCELSOFT.NS.csv
+EXICOM.NS,Exicom Tele-Systems,1. IS Dev 2023,True,658,2024-03-05,2026-11-03,True,True,2024-04-18,2024-06-04,3.8136,Supertrend 2.0 Close,data/ohlcv_daily/EXICOM.NS.csv
+EXXARO.NS,Exxaro Tiles Limited,0.5. Mega Frenzy 2021,True,250,2021-08-16,2022-08-17,False,True,2021-08-26,2021-10-25,18.8211,Supertrend 2.0 Close,data/ohlcv_daily/EXXARO.NS.csv
+FABTECH.NS,Fabtech Technologies Limited,5. OOS 4 Late 2025,True,266,2025-10-07,2026-11-03,False,True,2025-10-24,2025-12-18,6.7583,Supertrend 2.0 Close,data/ohlcv_daily/FABTECH.NS.csv
+FEDFINA.NS,Fedbank Financial Services,1. IS Dev 2023,True,723,2023-11-30,2026-11-03,True,True,2023-12-13,2023-12-21,-8.288,Hard SL 7% (Gap),data/ohlcv_daily/FEDFINA.NS.csv
+FINEORG.NS,Fine Organic Industries Limited,0. Bear Market 2018,True,250,2018-07-02,2019-07-10,False,True,2018-07-11,2018-07-19,-7.0,Hard SL 7%,data/ohlcv_daily/FINEORG.NS.csv
+FINOPB.NS,Fino Payments Bank Limited,0.5. Mega Frenzy 2021,True,250,2021-11-12,2022-11-15,False,False,,,,,data/ohlcv_daily/FINOPB.NS.csv
+FIRSTCRY.NS,Brainbees Solutions Limited,2. OOS 1 2024 H1,False,0,2024-08-12,2026-11-02,True,False,,,,,
+FIVESTAR.NS,Five-Star Business Finance Limited,0.7. Inflation Shock 2022,True,250,2022-11-21,2023-11-22,False,True,2022-12-02,2022-12-23,6.5326,Supertrend 2.0 Close,data/ohlcv_daily/FIVESTAR.NS.csv
+FLAIR.NS,Flair Writing Industries,1. IS Dev 2023,False,0,2023-11-27,2026-10-26,True,False,,,,,
+FRACTAL.NS,Fractal Analytics Limited,6. OOS 5 Mid 2026,True,177,2026-02-16,2026-11-05,False,True,2026-04-16,2026-05-13,5.892,Supertrend 2.0 Close,data/ohlcv_daily/FRACTAL.NS.csv
+FUSION.NS,Fusion Micro Finance Limited,0.7. Inflation Shock 2022,True,250,2022-11-15,2023-11-16,False,True,2022-11-22,2022-12-21,8.718,Supertrend 2.0 Close,data/ohlcv_daily/FUSION.NS.csv
+GALAPREC.NS,Gala Precision Engineering Limited,2. OOS 1 2024 H1,True,533,2024-09-09,2026-11-03,True,True,2024-09-24,2024-10-04,-7.0,Hard SL 7%,data/ohlcv_daily/GALAPREC.NS.csv
+GALAXYSURF.NS,Galaxy Surfactants Limited,0. Bear Market 2018,True,250,2018-02-08,2019-02-12,False,True,2018-02-14,2018-02-20,-7.0,Hard SL 7%,data/ohlcv_daily/GALAXYSURF.NS.csv
+GANDHAR.NS,Gandhar Oil Refinery,1. IS Dev 2023,False,0,2023-11-27,2026-10-26,True,False,,,,,
+GANESHCP.NS,Ganesh Consumer Products Limited,4. OOS 3 2025 H2,True,271,2025-09-29,2026-11-04,False,True,2025-10-07,2025-10-14,-7.0,Hard SL 7%,data/ohlcv_daily/GANESHCP.NS.csv
+GARUDA.NS,Garuda Construction and Engineering Limited,3. OOS 2 2024 H2,True,510,2024-10-15,2026-11-04,True,True,2024-12-20,2025-01-13,3.2356,Supertrend 2.0 Close,data/ohlcv_daily/GARUDA.NS.csv
+GAUDIUMIVF.NS,Gaudium IVF and Women Health Limited,6. OOS 5 Mid 2026,True,168,2026-02-27,2026-11-05,False,True,2026-03-04,2026-03-09,-10.2107,Hard SL 7% (Gap),data/ohlcv_daily/GAUDIUMIVF.NS.csv
+GEMAROMA.NS,Gem Aromatics Limited,4. OOS 3 2025 H2,True,295,2025-08-26,2026-11-04,False,True,2025-09-03,2025-09-05,-7.0,Hard SL 7%,data/ohlcv_daily/GEMAROMA.NS.csv
+GEMENVIRO.BO,Gem Enviro Management Limited,2. OOS 1 2024 H1,True,583,2024-06-26,2026-11-03,True,False,,,,,data/ohlcv_daily/GEMENVIRO.BO.csv
+GGBL.NS,Ganesh Green Bharat Limited,2. OOS 1 2024 H1,True,572,2024-07-12,2026-11-02,True,False,,,,,data/ohlcv_daily/GGBL.NS.csv
+GKENERGY.NS,GK Energy Limited,4. OOS 3 2025 H2,True,273,2025-09-26,2026-11-04,False,True,2025-10-03,2025-10-29,17.4089,Supertrend 2.0 Close,data/ohlcv_daily/GKENERGY.NS.csv
+GKSL.NS,Gujarat Kidney and Super Speciality Limited,5. OOS 4 Late 2025,True,209,2025-12-30,2026-11-03,False,True,2026-01-08,2026-03-11,2.4166,Supertrend 2.0 Close,data/ohlcv_daily/GKSL.NS.csv
+GLAND.NS,Gland Pharma Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1472,2020-11-20,2026-11-05,False,True,2020-11-24,2020-11-24,-7.0,Hard SL 7%,data/ohlcv_daily/GLAND.NS.csv
+GLOBECIVIL.NS,Globe Civil Projects Limited,4. OOS 3 2025 H2,True,334,2025-07-01,2026-11-04,False,True,2025-07-16,2025-08-01,-4.5841,Supertrend 2.0 Close,data/ohlcv_daily/GLOBECIVIL.NS.csv
+GLOTTIS.NS,Glottis Limited,5. OOS 4 Late 2025,True,266,2025-10-07,2026-11-03,False,False,,,,,data/ohlcv_daily/GLOTTIS.NS.csv
+GOCOLORS.NS,Go Fashion (India) Limited,0.5. Mega Frenzy 2021,True,250,2021-11-30,2022-11-30,False,True,2021-12-07,2021-12-08,-7.0,Hard SL 7%,data/ohlcv_daily/GOCOLORS.NS.csv
+GODAVARIB.NS,Godavari Biorefineries Limited,3. OOS 2 2024 H2,True,499,2024-10-30,2026-11-04,True,True,2024-12-05,2024-12-17,-7.0,Hard SL 7%,data/ohlcv_daily/GODAVARIB.NS.csv
+GODIGIT.NS,Go Digit General Insurance Limited,2. OOS 1 2024 H1,True,607,2024-05-23,2026-11-03,True,True,2024-05-30,2024-07-25,12.0067,Supertrend 2.0 Close,data/ohlcv_daily/GODIGIT.NS.csv
+GOPAL.NS,Gopal Snacks,1. IS Dev 2023,True,651,2024-03-14,2026-11-03,True,True,2024-09-23,2024-10-07,-0.8679,Supertrend 2.0 Close,data/ohlcv_daily/GOPAL.NS.csv
+GPECO.NS,GP Eco Solutions India Limited,2. OOS 1 2024 H1,True,585,2024-06-24,2026-11-02,True,False,,,,,data/ohlcv_daily/GPECO.NS.csv
+GPTHEALTH.NS,GPT Healthcare,1. IS Dev 2023,False,0,2024-02-26,2026-10-26,True,False,,,,,
+GRAPHISAD.NS,Graphisads,1. IS Dev 2023,False,0,2023-12-11,2026-10-26,True,False,,,,,
+GRINFRA.NS,G R Infraprojects Limited,0.5. Mega Frenzy 2021,True,250,2021-07-19,2022-07-19,False,True,2021-07-29,2021-08-09,-7.0,Hard SL 7%,data/ohlcv_daily/GRINFRA.NS.csv
+GROWW.NS,Billionbrains Garage Ventures Limited (Groww),5. OOS 4 Late 2025,True,242,2025-11-12,2026-11-03,False,True,2025-11-18,2025-11-19,-7.0,Hard SL 7%,data/ohlcv_daily/GROWW.NS.csv
+GRSE.NS,Garden Reach Shipbuilders & Engineers Limited,0. Bear Market 2018,True,250,2018-10-24,2019-11-04,False,True,2018-10-30,2018-12-06,12.1951,Supertrend 2.0 Close,data/ohlcv_daily/GRSE.NS.csv
+GSPCROP.NS,GSP Crop Science Limited,6. OOS 5 Mid 2026,True,152,2026-03-24,2026-11-05,False,True,2026-04-02,2026-06-24,10.9007,Supertrend 2.0 Close,data/ohlcv_daily/GSPCROP.NS.csv
+HAL.NS,Hindustan Aeronautics Limited,0. Bear Market 2018,True,250,2018-04-02,2019-04-04,False,True,2018-04-10,2018-05-03,-1.3336,Supertrend 2.0 Close,data/ohlcv_daily/HAL.NS.csv
+HAPPSTMNDS.NS,Happiest Minds Technologies Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1518,2020-09-17,2026-11-05,False,True,2020-09-28,2020-10-01,-7.0,Hard SL 7%,data/ohlcv_daily/HAPPSTMNDS.NS.csv
+HAPPYFORGE.NS,Happy Forgings,1. IS Dev 2023,True,705,2023-12-27,2026-11-03,True,True,2024-01-02,2024-01-11,-7.0,Hard SL 7%,data/ohlcv_daily/HAPPYFORGE.NS.csv
+HARIOMPIPE.NS,Hariom Pipe Industries Limited,0.7. Inflation Shock 2022,True,250,2022-04-13,2023-04-18,False,True,2022-08-16,2022-09-22,2.7734,Supertrend 2.0 Close,data/ohlcv_daily/HARIOMPIPE.NS.csv
+HARSHA.NS,Harsha Engineers International Limited,0.7. Inflation Shock 2022,True,250,2022-09-26,2023-09-27,False,True,2023-06-26,2023-07-13,-7.0,Hard SL 7%,data/ohlcv_daily/HARSHA.NS.csv
+HDBFS.NS,HDB Financial Services Limited,4. OOS 3 2025 H2,True,333,2025-07-02,2026-11-04,False,True,2025-07-09,2025-07-21,-6.3551,Supertrend 2.0 Close,data/ohlcv_daily/HDBFS.NS.csv
+HDFCAMC.NS,HDFC Asset Management Company Limited,0. Bear Market 2018,True,250,2018-08-06,2019-08-16,False,True,2018-08-23,2018-08-29,2.25,Supertrend 2.0 Close,data/ohlcv_daily/HDFCAMC.NS.csv
+HERANBA.NS,Heranba Industries Limited,0.5. Mega Frenzy 2021,True,250,2021-03-05,2022-03-09,False,True,2021-07-27,2021-08-10,-7.0,Hard SL 7%,data/ohlcv_daily/HERANBA.NS.csv
+HEXAGON.NS,Hexagon Nutrition Limited,6. OOS 5 Mid 2026,True,101,2026-06-12,2026-11-05,False,True,2026-06-17,2026-07-28,20.9855,Supertrend 2.0 Close,data/ohlcv_daily/HEXAGON.NS.csv
+HGINFRA.NS,H.G. Infra Engineering Limited,0. Bear Market 2018,True,250,2018-03-09,2019-03-13,False,True,2018-03-13,2018-05-21,22.5758,Supertrend 2.0 Close,data/ohlcv_daily/HGINFRA.NS.csv
+HILINFRA.NS,Highway Infrastructure Limited,4. OOS 3 2025 H2,True,303,2025-08-12,2026-11-04,False,False,,,,,data/ohlcv_daily/HILINFRA.NS.csv
+HOMEFIRST.NS,Home First Finance Company India Limited,0.5. Mega Frenzy 2021,True,250,2021-02-03,2022-02-04,False,True,2021-02-11,2021-02-15,-9.2415,Hard SL 7% (Gap),data/ohlcv_daily/HOMEFIRST.NS.csv
+HONASA.NS,Honasa Consumer,1. IS Dev 2023,True,737,2023-11-07,2026-11-03,True,True,2023-11-17,2023-12-04,16.9967,Supertrend 2.0 Close,data/ohlcv_daily/HONASA.NS.csv
+HPAL.NS,HP Adhesives Limited,0.5. Mega Frenzy 2021,True,250,2021-12-27,2022-12-27,False,True,2022-01-07,2022-01-13,-7.0,Hard SL 7%,data/ohlcv_daily/HPAL.NS.csv
+HYUNDAI.NS,Hyundai Motor India Limited,3. OOS 2 2024 H2,True,505,2024-10-22,2026-11-04,True,True,2024-11-07,2024-11-13,-5.5222,Supertrend 2.0 Close,data/ohlcv_daily/HYUNDAI.NS.csv
+IBLFL.NS,IBL Finance,1. IS Dev 2023,True,688,2024-01-16,2026-11-02,True,False,,,,,data/ohlcv_daily/IBLFL.NS.csv
+ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,5. OOS 4 Late 2025,True,215,2025-12-19,2026-11-03,False,True,2025-12-23,2026-01-27,4.1481,Supertrend 2.0 Close,data/ohlcv_daily/ICICIAMC.NS.csv
+IEML.NS,Indian Emulsifiers Limited,2. OOS 1 2024 H1,False,0,2024-05-20,2026-10-26,True,False,,,,,
+IGCL.NS,Indogulf Cropsciences Limited,4. OOS 3 2025 H2,True,332,2025-07-03,2026-11-04,False,True,2025-07-16,2025-07-25,-3.3438,Supertrend 2.0 Close,data/ohlcv_daily/IGCL.NS.csv
+IGIL.NS,International Gemmological Institute (India) Limited,3. OOS 2 2024 H2,True,458,2024-12-30,2026-11-04,True,True,2025-01-09,2025-01-10,-7.0,Hard SL 7%,data/ohlcv_daily/IGIL.NS.csv
+IKS.NS,Inventurus Knowledge Solutions Limited,3. OOS 2 2024 H2,True,464,2024-12-19,2026-11-04,True,True,2024-12-26,2025-01-24,-7.0,Hard SL 7%,data/ohlcv_daily/IKS.NS.csv
+INDGN.NS,Indegene Limited,2. OOS 1 2024 H1,True,615,2024-05-13,2026-11-03,True,True,2024-06-12,2024-07-04,-4.1208,Supertrend 2.0 Close,data/ohlcv_daily/INDGN.NS.csv
+INDIAMART.NS,IndiaMART InterMESH Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1816,2019-07-04,2026-11-05,False,True,2019-07-09,2019-07-12,-7.0,Hard SL 7%,data/ohlcv_daily/INDIAMART.NS.csv
+INDIASHLTR.NS,India Shelter Finance,1. IS Dev 2023,True,708,2023-12-20,2026-11-03,True,True,2024-01-01,2024-02-12,9.7775,Supertrend 2.0 Close,data/ohlcv_daily/INDIASHLTR.NS.csv
+INDIGOPNTS.NS,Indigo Paints Limited,0.5. Mega Frenzy 2021,True,250,2021-02-02,2022-02-03,False,True,2021-02-09,2021-02-24,-7.0,Hard SL 7%,data/ohlcv_daily/INDIGOPNTS.NS.csv
+INDIQUBE.NS,Indiqube Spaces Limited,4. OOS 3 2025 H2,True,312,2025-07-30,2026-11-04,False,True,2025-08-22,2025-10-29,-4.2793,Supertrend 2.0 Close,data/ohlcv_daily/INDIQUBE.NS.csv
+INDOFARM.NS,Indo Farm Equipment Limited,3. OOS 2 2024 H2,True,452,2025-01-07,2026-11-04,True,True,2025-09-09,2025-09-25,-7.0,Hard SL 7%,data/ohlcv_daily/INDOFARM.NS.csv
+INDOSTAR.NS,IndoStar Capital Finance Limited,0. Bear Market 2018,True,250,2018-05-21,2019-05-28,False,True,2018-06-01,2018-06-11,-4.2984,Supertrend 2.0 Close,data/ohlcv_daily/INDOSTAR.NS.csv
+INDUSINVIT.BO,Indus Infra Trust,1. IS Dev 2023,True,651,2024-03-12,2026-11-03,True,True,2024-03-19,2024-05-06,0.4766,Supertrend 2.0 Close,data/ohlcv_daily/INDUSINVIT.BO.csv
+INM.NS,Interiors & More,1. IS Dev 2023,True,662,2024-02-23,2026-11-02,True,False,,,,,data/ohlcv_daily/INM.NS.csv
+INNOVACAP.NS,Innova Captab,1. IS Dev 2023,True,703,2023-12-29,2026-11-03,True,True,2024-01-03,2024-01-08,-7.0,Hard SL 7%,data/ohlcv_daily/INNOVACAP.NS.csv
+INNOVISION.NS,Innovision Limited,6. OOS 5 Mid 2026,True,153,2026-03-23,2026-11-05,False,False,,,,,data/ohlcv_daily/INNOVISION.NS.csv
+INOXGREEN.NS,Inox Green Energy Services Limited,0.7. Inflation Shock 2022,True,250,2022-11-23,2023-11-24,False,True,2023-07-25,2023-08-17,1.2308,Supertrend 2.0 Close,data/ohlcv_daily/INOXGREEN.NS.csv
+INOXINDIA.NS,Inox India,1. IS Dev 2023,True,707,2023-12-21,2026-11-03,True,True,2023-12-27,2024-01-10,-7.0,Hard SL 7%,data/ohlcv_daily/INOXINDIA.NS.csv
+INTERARCH.NS,Interarch Building Products Limited,2. OOS 1 2024 H1,True,543,2024-08-26,2026-11-03,True,True,2024-09-06,2024-11-13,26.661,Supertrend 2.0 Close,data/ohlcv_daily/INTERARCH.NS.csv
+IPL.NS,India Pesticides Limited,0.5. Mega Frenzy 2021,True,250,2021-07-05,2022-07-05,False,True,2021-07-23,2021-07-28,-7.0,Hard SL 7%,data/ohlcv_daily/IPL.NS.csv
+IRCON.NS,IRCON International Limited,0. Bear Market 2018,True,250,2018-09-28,2019-10-10,False,True,2018-10-03,2018-10-05,-7.0,Hard SL 7%,data/ohlcv_daily/IRCON.NS.csv
+IRCTC.NS,Indian Railway Catering and Tourism Corporation Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1750,2019-10-14,2026-11-05,False,True,2019-10-23,2020-01-06,3.2852,Supertrend 2.0 Close,data/ohlcv_daily/IRCTC.NS.csv
+IREDA.NS,Indian Renewable Energy Development Agency,1. IS Dev 2023,True,724,2023-11-29,2026-11-03,True,True,2023-12-07,2023-12-26,58.9244,Supertrend 2.0 Close,data/ohlcv_daily/IREDA.NS.csv
+IRFC.NS,Indian Railway Finance Corporation Limited,0.5. Mega Frenzy 2021,True,250,2021-01-29,2022-02-01,False,True,2021-02-05,2021-03-16,-0.0495,Supertrend 2.0 Close,data/ohlcv_daily/IRFC.NS.csv
+ITALIANE.NS,Italian Edibles,1. IS Dev 2023,False,0,2024-02-12,2026-10-26,True,False,,,,,
+IVALUE.NS,Ivalue Infosolutions Limited,4. OOS 3 2025 H2,True,274,2025-09-25,2026-11-04,False,True,2025-09-30,2025-10-17,-7.0,Hard SL 7%,data/ohlcv_daily/IVALUE.NS.csv
+IXIGO.NS,Le Travenues Technology Limited,2. OOS 1 2024 H1,True,591,2024-06-18,2026-11-03,True,True,2024-07-08,2024-07-23,-7.0,Hard SL 7%,data/ohlcv_daily/IXIGO.NS.csv
+JARO.BO,Jaro Institute of Technology Management and Research Limited,4. OOS 3 2025 H2,True,267,2025-10-06,2026-11-04,False,False,,,,,data/ohlcv_daily/JARO.BO.csv
+JGCHEM.NS,J.G. Chemicals,1. IS Dev 2023,True,653,2024-03-13,2026-11-03,True,True,2024-04-04,2024-04-08,-7.0,Hard SL 7%,data/ohlcv_daily/JGCHEM.NS.csv
+JKIPL.NS,Jinkushal Industries Limited,5. OOS 4 Late 2025,True,268,2025-10-03,2026-11-03,False,True,2026-10-16,2026-10-16,-7.0,Hard SL 7%,data/ohlcv_daily/JKIPL.NS.csv
+JNKINDIA.NS,JNK India Limited,2. OOS 1 2024 H1,True,622,2024-04-30,2026-11-03,True,True,2024-05-21,2024-06-04,-7.0,Hard SL 7%,data/ohlcv_daily/JNKINDIA.NS.csv
+JSFB.NS,Jana Small Finance Bank,1. IS Dev 2023,True,672,2024-02-14,2026-11-03,True,True,2024-02-21,2024-03-12,-7.0,Hard SL 7%,data/ohlcv_daily/JSFB.NS.csv
+JSWCEMENT.NS,JSW Cement Limited,4. OOS 3 2025 H2,True,302,2025-08-14,2026-11-04,False,True,2025-08-19,2025-09-11,-2.8733,Supertrend 2.0 Close,data/ohlcv_daily/JSWCEMENT.NS.csv
+JUNIPER.NS,Juniper Hotels,1. IS Dev 2023,True,662,2024-02-28,2026-11-03,True,True,2024-03-22,2024-03-26,-7.0,Hard SL 7%,data/ohlcv_daily/JUNIPER.NS.csv
+JYOTICNC.NS,Jyoti CNC Automation,1. IS Dev 2023,True,691,2024-01-16,2026-11-03,True,True,2024-01-29,2024-04-16,58.5007,Supertrend 2.0 Close,data/ohlcv_daily/JYOTICNC.NS.csv
+K2INFRA.NS,K2 Infragen Limited,2. OOS 1 2024 H1,True,635,2024-04-08,2026-11-02,True,False,,,,,data/ohlcv_daily/K2INFRA.NS.csv
+KALYANI.BO,Kalyani Cast-Tech,1. IS Dev 2023,True,728,2023-11-17,2026-11-03,True,False,,,,,data/ohlcv_daily/KALYANI.BO.csv
+KALYANKJIL.NS,Kalyan Jewellers India Limited,0.5. Mega Frenzy 2021,True,250,2021-03-26,2022-03-30,False,True,2021-06-07,2021-06-18,-7.0,Hard SL 7%,data/ohlcv_daily/KALYANKJIL.NS.csv
+KAYNES.NS,Kaynes Technology India Limited,0.7. Inflation Shock 2022,True,250,2022-11-22,2023-11-23,False,True,2022-11-29,2022-12-16,-6.4283,Supertrend 2.0 Close,data/ohlcv_daily/KAYNES.NS.csv
+KFINTECH.NS,KFin Technologies Limited,0.7. Inflation Shock 2022,True,250,2022-12-29,2024-01-03,False,True,2023-01-03,2023-01-27,-7.0,Hard SL 7%,data/ohlcv_daily/KFINTECH.NS.csv
+KIMS.NS,Krishna Institute of Medical Sciences Limited,0.5. Mega Frenzy 2021,True,250,2021-06-28,2022-06-28,False,True,2021-07-06,2021-08-10,-7.0,Hard SL 7%,data/ohlcv_daily/KIMS.NS.csv
+KISSHT.NS,OnEMI Technology Solutions Limited,6. OOS 5 Mid 2026,True,124,2026-05-08,2026-11-05,False,True,2026-05-12,2026-05-15,-7.0,Hard SL 7%,data/ohlcv_daily/KISSHT.NS.csv
+KLL.NS,Kaushalya Logistics,1. IS Dev 2023,True,694,2024-01-08,2026-11-02,True,False,,,,,data/ohlcv_daily/KLL.NS.csv
+KNACK.NS,Knack Packaging Limited,6. OOS 5 Mid 2026,True,83,2026-07-08,2026-11-05,False,True,2026-08-06,2026-08-19,-7.0,Hard SL 7%,data/ohlcv_daily/KNACK.NS.csv
+KONSTELEC.NS,Konstelec Engineers,1. IS Dev 2023,True,681,2024-01-30,2026-11-02,True,False,,,,,data/ohlcv_daily/KONSTELEC.NS.csv
+KPGEL.BO,KP Green Engineering Limited,2. OOS 1 2024 H1,True,644,2024-03-22,2026-11-03,True,False,,,,,data/ohlcv_daily/KPGEL.BO.csv
+KPIL.NS,Kalpataru Limited,4. OOS 3 2025 H2,True,6043,2002-07-01,2026-11-04,False,False,,,,,data/ohlcv_daily/KPIL.NS.csv
+KRN.NS,KRN Heat Exchanger and Refrigeration Limited,2. OOS 1 2024 H1,True,517,2024-10-03,2026-11-03,True,True,2024-10-14,2024-10-18,-7.0,Hard SL 7%,data/ohlcv_daily/KRN.NS.csv
+KRONOX.NS,Kronox Lab Sciences Limited,2. OOS 1 2024 H1,True,595,2024-06-10,2026-11-03,True,True,2024-06-25,2024-06-27,-7.0,Hard SL 7%,data/ohlcv_daily/KRONOX.NS.csv
+KROSS.NS,Kross Limited,2. OOS 1 2024 H1,False,0,2024-09-16,2026-11-02,True,False,,,,,
+KRSNAA.NS,Krsnaa Diagnostics Limited,0.5. Mega Frenzy 2021,True,250,2021-08-16,2022-08-17,False,True,2021-08-31,2021-09-13,-7.0,Hard SL 7%,data/ohlcv_daily/KRSNAA.NS.csv
+KRYSTAL.NS,Krystal Integrated Services Limited,2. OOS 1 2024 H1,True,646,2024-03-21,2026-11-03,True,True,2024-04-01,2024-04-18,7.2398,Supertrend 2.0 Close,data/ohlcv_daily/KRYSTAL.NS.csv
+KSHINTL.NS,KSH International Limited,5. OOS 4 Late 2025,True,213,2025-12-23,2026-11-03,False,True,2025-12-30,2026-01-12,0.0438,Supertrend 2.0 Close,data/ohlcv_daily/KSHINTL.NS.csv
+KUSUMGAR.NS,Kusumgar Limited,6. OOS 5 Mid 2026,True,79,2026-07-15,2026-11-05,False,True,2026-07-24,2026-08-19,-5.9688,Supertrend 2.0 Close,data/ohlcv_daily/KUSUMGAR.NS.csv
+LANDMARK.NS,Landmark Cars Limited,0.7. Inflation Shock 2022,True,250,2022-12-23,2023-12-28,False,True,2022-12-28,2023-02-21,24.1209,Supertrend 2.0 Close,data/ohlcv_daily/LANDMARK.NS.csv
+LASERPOWER.NS,Laser Power & Infra Limited,6. OOS 5 Mid 2026,True,78,2026-07-16,2026-11-05,False,True,2026-07-27,2026-07-28,-7.0,Hard SL 7%,data/ohlcv_daily/LASERPOWER.NS.csv
+LATENTVIEW.NS,Latent View Analytics Limited,0.5. Mega Frenzy 2021,True,250,2021-11-23,2022-11-23,False,False,,,,,data/ohlcv_daily/LATENTVIEW.NS.csv
+LAXMIDENTL.NS,Laxmi Dental Limited,3. OOS 2 2024 H2,True,444,2025-01-20,2026-11-04,True,False,,,,,data/ohlcv_daily/LAXMIDENTL.NS.csv
+LAXMIINDIA.NS,Laxmi India Finance Limited,4. OOS 3 2025 H2,True,308,2025-08-05,2026-11-04,False,True,2025-09-05,2025-09-26,-7.0,Hard SL 7%,data/ohlcv_daily/LAXMIINDIA.NS.csv
+LEMONTREE.NS,Lemon Tree Hotels Limited,0. Bear Market 2018,True,250,2018-04-09,2019-04-11,False,True,2018-04-18,2018-04-26,5.942,Supertrend 2.0 Close,data/ohlcv_daily/LEMONTREE.NS.csv
+LENSKART.NS,Lenskart Solutions Limited,5. OOS 4 Late 2025,True,244,2025-11-10,2026-11-03,False,True,2025-11-18,2026-01-01,1.7401,Supertrend 2.0 Close,data/ohlcv_daily/LENSKART.NS.csv
+LGEINDIA.NS,LG Electronics India Limited,5. OOS 4 Late 2025,True,261,2025-10-14,2026-11-03,False,True,2025-11-14,2025-12-05,0.5472,Supertrend 2.0 Close,data/ohlcv_daily/LGEINDIA.NS.csv
+LGHL.NS,Laxmi Goldorna,1. IS Dev 2023,True,761,2023-10-03,2026-11-03,True,False,,,,,data/ohlcv_daily/LGHL.NS.csv
+LICI.NS,Life Insurance Corporation of India,0.7. Inflation Shock 2022,True,250,2022-05-17,2023-05-18,False,True,2022-05-31,2022-06-02,-0.5309,Supertrend 2.0 Close,data/ohlcv_daily/LICI.NS.csv
+LIKHITHA.NS,Likhitha Infrastructure Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1499,2020-10-15,2026-11-05,False,True,2020-10-26,2021-04-20,152.75,Supertrend 2.0 Close,data/ohlcv_daily/LIKHITHA.NS.csv
+LODHA.NS,Macrotech Developers Limited,0.5. Mega Frenzy 2021,True,250,2021-04-19,2022-04-20,False,True,2021-04-27,2021-08-10,39.6788,Supertrend 2.0 Close,data/ohlcv_daily/LODHA.NS.csv
+LOTUSDEV.NS,Sri Lotus Developers and Realty Limited,4. OOS 3 2025 H2,True,308,2025-08-06,2026-11-04,False,True,2026-09-17,2026-11-04,8.3858,End of Data,data/ohlcv_daily/LOTUSDEV.NS.csv
+LXCHEM.NS,Laxmi Organic Industries Limited,0.5. Mega Frenzy 2021,True,250,2021-03-25,2022-03-29,False,True,2021-04-07,2021-04-12,-7.0,Hard SL 7%,data/ohlcv_daily/LXCHEM.NS.csv
+MAMATA.NS,Mamata Machinery Limited,3. OOS 2 2024 H2,True,460,2024-12-27,2026-11-04,True,False,,,,,data/ohlcv_daily/MAMATA.NS.csv
+MANBA.NS,Manba Finance Limited,2. OOS 1 2024 H1,True,518,2024-09-30,2026-11-03,True,True,2024-10-14,2024-10-22,0.3711,Supertrend 2.0 Close,data/ohlcv_daily/MANBA.NS.csv
+MANYAVAR.NS,Vedant Fashions Limited,0.7. Inflation Shock 2022,True,250,2022-02-16,2023-02-16,False,True,2022-03-22,2022-05-10,9.029,Supertrend 2.0 Close,data/ohlcv_daily/MANYAVAR.NS.csv
+MAPMYINDIA.NS,C.E. Info Systems Limited,0.5. Mega Frenzy 2021,True,250,2021-12-21,2022-12-21,False,True,2021-12-28,2022-01-21,10.0514,Supertrend 2.0 Close,data/ohlcv_daily/MAPMYINDIA.NS.csv
+MASON.NS,Mason Infratech Limited,2. OOS 1 2024 H1,True,580,2024-07-01,2026-11-02,True,False,,,,,data/ohlcv_daily/MASON.NS.csv
+MAZDOCK.NS,Mazagon Dock Shipbuilders Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1502,2020-10-12,2026-11-05,False,True,2020-10-20,2021-01-27,21.7651,Supertrend 2.0 Close,data/ohlcv_daily/MAZDOCK.NS.csv
+MBEL.NS,M&B Engineering Limited,4. OOS 3 2025 H2,True,308,2025-08-06,2026-11-04,False,True,2025-08-13,2025-09-03,-7.0,Hard SL 7%,data/ohlcv_daily/MBEL.NS.csv
+MEDANTA.NS,Global Health Limited,0.7. Inflation Shock 2022,True,250,2022-11-18,2023-11-21,False,True,2022-11-22,2023-01-23,4.1939,Supertrend 2.0 Close,data/ohlcv_daily/MEDANTA.NS.csv
+MEDIASSIST.NS,Medi Assist Healthcare Services,1. IS Dev 2023,True,687,2024-01-23,2026-11-03,True,True,2024-02-02,2024-02-19,-1.3612,Supertrend 2.0 Close,data/ohlcv_daily/MEDIASSIST.NS.csv
+MEDPLUS.NS,MedPlus Health Services Limited,0.5. Mega Frenzy 2021,True,250,2021-12-23,2022-12-23,False,True,2022-01-13,2022-01-28,-2.5688,Supertrend 2.0 Close,data/ohlcv_daily/MEDPLUS.NS.csv
+MEESHO.NS,Meesho Limited,5. OOS 4 Late 2025,True,222,2025-12-10,2026-11-03,False,True,2025-12-16,2025-12-31,3.8313,Supertrend 2.0 Close,data/ohlcv_daily/MEESHO.NS.csv
+MEGATHERM.NS,Megatherm Induction,1. IS Dev 2023,True,676,2024-02-05,2026-11-02,True,False,,,,,data/ohlcv_daily/MEGATHERM.NS.csv
+MEIL.NS,Mangal Electrical Industries Limited,4. OOS 3 2025 H2,True,294,2025-08-28,2026-11-04,False,True,2025-09-04,2025-09-17,-7.0,Hard SL 7%,data/ohlcv_daily/MEIL.NS.csv
+METROBRAND.NS,Metro Brands Limited,0.5. Mega Frenzy 2021,True,250,2021-12-22,2022-12-22,False,True,2022-01-11,2022-02-14,15.4409,Supertrend 2.0 Close,data/ohlcv_daily/METROBRAND.NS.csv
+METROPOLIS.NS,Metropolis Healthcare Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1869,2019-04-15,2026-11-05,False,True,2019-04-24,2019-12-10,34.9685,Supertrend 2.0 Close,data/ohlcv_daily/METROPOLIS.NS.csv
+MICROPRO.NS,Micropro Software,1. IS Dev 2023,False,0,2023-11-06,2026-10-26,True,False,,,,,
+MIDHANI.NS,Mishra Dhatu Nigam Limited,0. Bear Market 2018,True,250,2018-04-04,2019-04-08,False,True,2018-04-12,2018-05-04,57.0261,Supertrend 2.0 Close,data/ohlcv_daily/MIDHANI.NS.csv
+MIDWESTLTD.NS,Midwest Limited,5. OOS 4 Late 2025,True,254,2025-10-24,2026-11-03,False,True,2025-11-03,2026-01-09,36.3652,Supertrend 2.0 Close,data/ohlcv_daily/MIDWESTLTD.NS.csv
+MOBIKWIK.NS,One MobiKwik Systems Limited,3. OOS 2 2024 H2,True,466,2024-12-18,2026-11-04,True,True,2024-12-24,2025-01-13,-7.0,Hard SL 7%,data/ohlcv_daily/MOBIKWIK.NS.csv
+MOTISONS.NS,Motisons Jewellers,1. IS Dev 2023,True,706,2023-12-26,2026-11-03,True,True,2024-01-02,2024-01-23,74.7813,Supertrend 2.0 Close,data/ohlcv_daily/MOTISONS.NS.csv
+MSTCLTD.NS,MSTC Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1879,2019-04-01,2026-11-05,False,True,2019-04-09,2019-04-22,-3.8426,Supertrend 2.0 Close,data/ohlcv_daily/MSTCLTD.NS.csv
+MTARTECH.NS,MTAR Technologies Limited,0.5. Mega Frenzy 2021,True,250,2021-03-15,2022-03-16,False,True,2021-03-23,2021-04-12,-7.0,Hard SL 7%,data/ohlcv_daily/MTARTECH.NS.csv
+MUFTI.NS,Credo Brands,1. IS Dev 2023,False,0,2023-12-25,2026-10-26,True,False,,,,,
+MUKKA.NS,Mukka Proteins,1. IS Dev 2023,True,656,2024-03-07,2026-11-03,True,True,2024-07-16,2024-07-19,-7.0,Hard SL 7%,data/ohlcv_daily/MUKKA.NS.csv
+MUTHOOTMF.NS,Muthoot Microfin,1. IS Dev 2023,False,0,2023-12-25,2026-10-26,True,False,,,,,
+MVKAGRO.NS,M.V.K. Agro Food Product,1. IS Dev 2023,True,653,2024-03-07,2026-11-02,True,False,,,,,data/ohlcv_daily/MVKAGRO.NS.csv
+NAZARA.NS,Nazara Technologies Limited,0.5. Mega Frenzy 2021,True,250,2021-03-30,2022-03-31,False,True,2021-04-29,2021-05-14,-7.0,Hard SL 7%,data/ohlcv_daily/NAZARA.NS.csv
+NEOGEN.NS,Neogen Chemicals Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1856,2019-05-08,2026-11-05,False,True,2019-05-23,2019-07-04,18.421,Supertrend 2.0 Close,data/ohlcv_daily/NEOGEN.NS.csv
+NEPHROCARE.NS,Nephro Care India Limited,2. OOS 1 2024 H1,True,576,2024-07-05,2026-11-02,True,False,,,,,data/ohlcv_daily/NEPHROCARE.NS.csv
+NEPHROPLUS.NS,Nephrocare Health Services Limited,5. OOS 4 Late 2025,True,217,2025-12-17,2026-11-03,False,True,2025-12-23,2026-03-13,15.7634,Supertrend 2.0 Close,data/ohlcv_daily/NEPHROPLUS.NS.csv
+NEWGEN.NS,Newgen Software Technologies Limited,0. Bear Market 2018,True,250,2018-01-29,2019-01-31,False,True,2018-02-09,2018-03-22,-2.5319,Supertrend 2.0 Close,data/ohlcv_daily/NEWGEN.NS.csv
+NIVABUPA.NS,Niva Bupa Health Insurance Company Limited,3. OOS 2 2024 H2,True,488,2024-11-14,2026-11-04,True,True,2024-11-26,2024-12-09,17.7075,Supertrend 2.0 Close,data/ohlcv_daily/NIVABUPA.NS.csv
+NORTHARC.NS,Northern Arc Capital Limited,2. OOS 1 2024 H1,False,0,2024-09-23,2026-11-02,True,False,,,,,
+NOVAAGRI.NS,Nova Agritech,1. IS Dev 2023,True,681,2024-01-31,2026-11-03,True,True,2024-02-13,2024-02-14,-7.0,Hard SL 7%,data/ohlcv_daily/NOVAAGRI.NS.csv
+NSDL.BO,National Securities Depository Limited (NSDL),4. OOS 3 2025 H2,True,307,2025-08-06,2026-11-04,False,True,2025-09-09,2025-09-22,-7.0,Hard SL 7%,data/ohlcv_daily/NSDL.BO.csv
+NTPCGREEN.NS,NTPC Green Energy Limited,3. OOS 2 2024 H2,True,481,2024-11-27,2026-11-04,True,True,2024-12-03,2024-12-20,1.3314,Supertrend 2.0 Close,data/ohlcv_daily/NTPCGREEN.NS.csv
+NURECA.NS,Nureca Limited,0.5. Mega Frenzy 2021,True,250,2021-02-25,2022-02-28,False,True,2021-04-07,2021-04-30,74.5455,Supertrend 2.0 Close,data/ohlcv_daily/NURECA.NS.csv
+NUVOCO.NS,Nuvoco Vistas Corporation Limited,0.5. Mega Frenzy 2021,True,250,2021-08-23,2022-08-23,False,True,2021-08-31,2021-10-13,-2.8182,Supertrend 2.0 Close,data/ohlcv_daily/NUVOCO.NS.csv
+NYKAA.NS,FSN E-Commerce Ventures Limited,0.5. Mega Frenzy 2021,True,250,2021-11-10,2022-11-11,False,True,2021-11-26,2021-12-06,-7.0,Hard SL 7%,data/ohlcv_daily/NYKAA.NS.csv
+OLAELEC.NS,Ola Electric Mobility Limited,2. OOS 1 2024 H1,True,554,2024-08-09,2026-11-03,True,True,2024-08-13,2024-08-13,-7.0,Hard SL 7%,data/ohlcv_daily/OLAELEC.NS.csv
+OMFREIGHT.NS,Om Freight Forwarders Limited,5. OOS 4 Late 2025,True,264,2025-10-08,2026-11-03,False,True,2025-10-15,2025-10-16,-7.0,Hard SL 7%,data/ohlcv_daily/OMFREIGHT.NS.csv
+OMNI.NS,Omnitech Engineering Limited,6. OOS 5 Mid 2026,True,165,2026-03-05,2026-11-05,False,True,2026-03-11,2026-04-30,91.2684,Supertrend 2.0 Close,data/ohlcv_daily/OMNI.NS.csv
+OMPOWER.NS,Om Power Transmission Limited,6. OOS 5 Mid 2026,True,138,2026-04-17,2026-11-05,False,True,2026-04-21,2026-04-30,-7.0,Hard SL 7%,data/ohlcv_daily/OMPOWER.NS.csv
+ORIENTTECH.NS,Orient Technologies Limited,2. OOS 1 2024 H1,True,542,2024-08-28,2026-11-03,True,True,2024-11-06,2025-01-24,45.9329,Supertrend 2.0 Close,data/ohlcv_daily/ORIENTTECH.NS.csv
+ORKLAINDIA.NS,Orkla India Limited,5. OOS 4 Late 2025,True,246,2025-11-06,2026-11-03,False,False,,,,,data/ohlcv_daily/ORKLAINDIA.NS.csv
+OSWALPUMPS.NS,Oswal Pumps Limited,3. OOS 2 2024 H2,True,341,2025-06-20,2026-11-04,True,True,2025-06-25,2025-08-29,24.87,Supertrend 2.0 Close,data/ohlcv_daily/OSWALPUMPS.NS.csv
+OWAIS.NS,Owais Metal and Mineral Processing,1. IS Dev 2023,True,657,2024-03-04,2026-11-02,True,False,,,,,data/ohlcv_daily/OWAIS.NS.csv
+PACEDIGITK.NS,Pace Digitek Limited,5. OOS 4 Late 2025,True,267,2025-10-06,2026-11-03,False,True,2025-10-27,2025-11-11,-7.0,Hard SL 7%,data/ohlcv_daily/PACEDIGITK.NS.csv
+PARADEEP.NS,Paradeep Phosphates Limited,0.7. Inflation Shock 2022,True,250,2022-05-27,2023-05-30,False,True,2022-07-21,2022-09-20,34.7267,Supertrend 2.0 Close,data/ohlcv_daily/PARADEEP.NS.csv
+PARAS.NS,Paras Defence and Space Technologies Limited,0.5. Mega Frenzy 2021,True,250,2021-10-01,2022-10-03,False,True,2021-10-18,2021-10-28,51.5919,Supertrend 2.0 Close,data/ohlcv_daily/PARAS.NS.csv
+PARKHOSPS.NS,Park Medi World Limited,5. OOS 4 Late 2025,True,217,2025-12-17,2026-11-03,False,True,2026-01-23,2026-01-29,-7.0,Hard SL 7%,data/ohlcv_daily/PARKHOSPS.NS.csv
+PARKHOTELS.NS,PARKHOTELS,1. IS Dev 2023,False,0,2024-02-12,2026-10-26,True,False,,,,,
+PATELRMART.NS,Patel Retail Limited,4. OOS 3 2025 H2,True,295,2025-08-26,2026-11-04,False,True,2025-09-10,2025-09-16,-7.0,Hard SL 7%,data/ohlcv_daily/PATELRMART.NS.csv
+PAYTM.NS,One 97 Communications Limited,0.5. Mega Frenzy 2021,True,250,2021-11-18,2022-11-21,False,True,2021-11-25,2021-12-01,-7.0,Hard SL 7%,data/ohlcv_daily/PAYTM.NS.csv
+PCCL.NS,Petro Carbon and Chemicals Limited,2. OOS 1 2024 H1,True,579,2024-07-02,2026-11-02,True,False,,,,,data/ohlcv_daily/PCCL.NS.csv
+PESB.BO,Pune e-Stock Broking,1. IS Dev 2023,True,648,2024-03-18,2026-11-03,True,False,,,,,data/ohlcv_daily/PESB.BO.csv
+PINELABS.NS,Pine Labs Limited,5. OOS 4 Late 2025,True,240,2025-11-14,2026-11-03,False,False,,,,,data/ohlcv_daily/PINELABS.NS.csv
+PLATIND.NS,Platinum Industries,1. IS Dev 2023,True,658,2024-03-05,2026-11-03,True,True,2024-04-24,2024-05-24,-7.0,Hard SL 7%,data/ohlcv_daily/PLATIND.NS.csv
+PNGJL.NS,P N Gadgil Jewellers Limited,2. OOS 1 2024 H1,False,0,2024-09-16,2026-11-02,True,False,,,,,
+PNGSREVA.NS,PNGS Reva Diamond Jewellery Limited,6. OOS 5 Mid 2026,True,166,2026-03-04,2026-11-05,False,True,2026-04-27,2026-05-12,-2.1497,Supertrend 2.0 Close,data/ohlcv_daily/PNGSREVA.NS.csv
+POLICYBZR.NS,PB Fintech Limited,0.5. Mega Frenzy 2021,True,250,2021-11-15,2022-11-16,False,False,,,,,data/ohlcv_daily/POLICYBZR.NS.csv
+POLYCAB.NS,Polycab India Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1868,2019-04-16,2026-11-05,False,True,2019-04-25,2019-05-16,-7.0,Hard SL 7%,data/ohlcv_daily/POLYCAB.NS.csv
+POWERICA.NS,Powerica Limited,6. OOS 5 Mid 2026,True,148,2026-04-02,2026-11-05,False,True,2026-04-07,2026-06-04,29.0602,Supertrend 2.0 Close,data/ohlcv_daily/POWERICA.NS.csv
+PRATHAM.NS,Pratham EPC Projects,1. IS Dev 2023,True,648,2024-03-18,2026-11-02,True,False,,,,,data/ohlcv_daily/PRATHAM.NS.csv
+PREMIERENE.NS,Premier Energies Limited,2. OOS 1 2024 H1,True,538,2024-09-03,2026-11-03,True,True,2024-09-10,2024-09-10,-7.0,Hard SL 7%,data/ohlcv_daily/PREMIERENE.NS.csv
+PRINCEPIPE.NS,Prince Pipes and Fittings Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1698,2019-12-30,2026-11-05,False,True,2020-01-08,2020-02-26,16.4329,Supertrend 2.0 Close,data/ohlcv_daily/PRINCEPIPE.NS.csv
+PRLIND.NS,Premier Roadlines Limited,2. OOS 1 2024 H1,True,609,2024-05-17,2026-11-02,True,False,,,,,data/ohlcv_daily/PRLIND.NS.csv
+PROSTARM.NS,Prostarm Info Systems Limited,3. OOS 2 2024 H2,True,353,2025-06-03,2026-11-04,True,True,2025-06-10,2025-06-13,-7.7645,Hard SL 7% (Gap),data/ohlcv_daily/PROSTARM.NS.csv
+PROTEAN.NS,Protean eGov Technologies,1. IS Dev 2023,False,0,2025-02-03,2026-10-26,True,False,,,,,
+PRUDENT.NS,Prudent Corporate Advisory Services Limited,0.7. Inflation Shock 2022,True,250,2022-05-20,2023-05-23,False,True,2022-05-31,2022-06-01,-7.0,Hard SL 7%,data/ohlcv_daily/PRUDENT.NS.csv
+PURVFLEXI.NS,PURVFLEXI,1. IS Dev 2023,False,0,2024-03-04,2026-10-26,True,False,,,,,
+PVSL.NS,Popular Vehicles & Services,1. IS Dev 2023,False,0,2024-03-18,2026-10-26,True,False,,,,,
+PWL.NS,PhysicsWallah Limited,5. OOS 4 Late 2025,True,238,2025-11-18,2026-11-03,False,True,2025-11-26,2025-11-27,-7.0,Hard SL 7%,data/ohlcv_daily/PWL.NS.csv
+QUADFUTURE.NS,Quadrant Future Tek Limited,3. OOS 2 2024 H2,True,448,2025-01-14,2026-11-04,True,True,2025-02-05,2025-02-05,-7.0,Hard SL 7%,data/ohlcv_daily/QUADFUTURE.NS.csv
+QUESTLAB.NS,Quest Laboratories Limited,2. OOS 1 2024 H1,False,0,2024-05-20,2026-10-26,True,False,,,,,
+RAILTEL.NS,RailTel Corporation of India Limited,0.5. Mega Frenzy 2021,True,250,2021-02-26,2022-03-02,False,True,2021-03-02,2021-03-09,-7.0,Hard SL 7%,data/ohlcv_daily/RAILTEL.NS.csv
+RAINBOW.NS,Rainbow Children's Medicare Limited,0.7. Inflation Shock 2022,True,250,2022-05-10,2023-05-11,False,True,2022-05-23,2022-06-14,-7.0,Hard SL 7%,data/ohlcv_daily/RAINBOW.NS.csv
+RAMBHAJO.NS,Advit Jewels Limited,6. OOS 5 Mid 2026,True,88,2026-07-01,2026-11-05,False,True,2026-07-07,2026-07-28,10.1529,Supertrend 2.0 Close,data/ohlcv_daily/RAMBHAJO.NS.csv
+RATEGAIN.NS,RateGain Travel Technologies Limited,0.5. Mega Frenzy 2021,True,250,2021-12-17,2022-12-19,False,True,2021-12-22,2021-12-27,-7.0,Hard SL 7%,data/ohlcv_daily/RATEGAIN.NS.csv
+RBA.NS,Restaurant Brands Asia Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1458,2020-12-14,2026-11-05,False,True,2020-12-22,2021-01-11,-7.0,Hard SL 7%,data/ohlcv_daily/RBA.NS.csv
+RBS.NS,Ramdevbaba Solvent Limited,2. OOS 1 2024 H1,True,626,2024-04-23,2026-11-02,True,False,,,,,data/ohlcv_daily/RBS.NS.csv
+RBZJEWEL.NS,RBZ Jewellers,1. IS Dev 2023,True,704,2023-12-27,2026-11-03,True,True,2024-01-02,2024-01-19,60.0941,Supertrend 2.0 Close,data/ohlcv_daily/RBZJEWEL.NS.csv
+REGAAL.NS,Regaal Resources Limited,4. OOS 3 2025 H2,True,299,2025-08-20,2026-11-04,False,False,,,,,data/ohlcv_daily/REGAAL.NS.csv
+RITES.NS,RITES Limited,0. Bear Market 2018,True,250,2018-07-03,2019-07-11,False,True,2018-07-11,2018-09-03,39.2884,Supertrend 2.0 Close,data/ohlcv_daily/RITES.NS.csv
+RKSWAMY.NS,R K Swamy,1. IS Dev 2023,True,654,2024-03-12,2026-11-03,True,True,2024-04-05,2024-05-09,-7.0,Hard SL 7%,data/ohlcv_daily/RKSWAMY.NS.csv
+ROLEXRINGS.NS,Rolex Rings Limited,0.5. Mega Frenzy 2021,True,250,2021-08-09,2022-08-08,False,True,2021-10-28,2021-11-01,-7.0,Hard SL 7%,data/ohlcv_daily/ROLEXRINGS.NS.csv
+ROSSARI.NS,Rossari Biotech Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1558,2020-07-23,2026-11-05,False,True,2020-08-05,2020-08-14,-7.0,Hard SL 7%,data/ohlcv_daily/ROSSARI.NS.csv
+ROUTE.NS,Route Mobile Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1516,2020-09-21,2026-11-05,False,True,2020-10-30,2020-11-05,-0.4762,Supertrend 2.0 Close,data/ohlcv_daily/ROUTE.NS.csv
+ROXHITECH.NS,ROXHITECH,1. IS Dev 2023,True,730,2023-11-16,2026-11-02,True,False,,,,,data/ohlcv_daily/ROXHITECH.NS.csv
+RPTECH.NS,Rashi Peripherals,1. IS Dev 2023,True,672,2024-02-14,2026-11-03,True,True,2024-02-20,2024-03-06,-7.0,Hard SL 7%,data/ohlcv_daily/RPTECH.NS.csv
+RSL.NS,Rajputana Stainless Limited,6. OOS 5 Mid 2026,True,155,2026-03-19,2026-11-05,False,True,2026-04-06,2026-05-27,6.2265,Supertrend 2.0 Close,data/ohlcv_daily/RSL.NS.csv
+RUBICON.NS,Rubicon Research Limited,5. OOS 4 Late 2025,True,258,2025-10-16,2026-11-03,False,True,2025-11-04,2025-11-24,-0.9441,Supertrend 2.0 Close,data/ohlcv_daily/RUBICON.NS.csv
+RULKA.NS,Rulka Electricals Limited,2. OOS 1 2024 H1,False,0,2024-05-20,2026-10-26,True,False,,,,,
+RUSTOMJEE.NS,Keystone Realtors Limited,0.7. Inflation Shock 2022,True,250,2022-11-24,2023-11-28,False,True,2023-07-03,2023-07-21,1.2414,Supertrend 2.0 Close,data/ohlcv_daily/RUSTOMJEE.NS.csv
+RVNL.NS,Rail Vikas Nigam Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1871,2019-04-11,2026-11-05,False,True,2019-04-16,2019-04-30,-7.0,Hard SL 7%,data/ohlcv_daily/RVNL.NS.csv
+SAATVIKGL.NS,Saatvik Green Energy Limited,4. OOS 3 2025 H2,True,273,2025-09-26,2026-11-04,False,True,2025-09-30,2025-10-27,6.9623,Supertrend 2.0 Close,data/ohlcv_daily/SAATVIKGL.NS.csv
+SADHAV.NS,Sadhav Shipping,1. IS Dev 2023,True,657,2024-03-01,2026-11-02,True,False,,,,,data/ohlcv_daily/SADHAV.NS.csv
+SAGILITY.NS,Sagility India Limited,3. OOS 2 2024 H2,True,490,2024-11-12,2026-11-04,True,True,2024-11-19,2024-11-21,-7.0,Hard SL 7%,data/ohlcv_daily/SAGILITY.NS.csv
+SAHAJSOLAR.NS,Sahaj Solar Limited,2. OOS 1 2024 H1,True,568,2024-07-19,2026-11-02,True,False,,,,,data/ohlcv_daily/SAHAJSOLAR.NS.csv
+SAILIFE.NS,Sai Life Sciences Limited,3. OOS 2 2024 H2,True,466,2024-12-18,2026-11-04,True,True,2024-12-24,2025-01-24,-5.6853,Supertrend 2.0 Close,data/ohlcv_daily/SAILIFE.NS.csv
+SAIPARENT.NS,Sai Parenteral's Limited,6. OOS 5 Mid 2026,True,148,2026-04-02,2026-11-05,False,True,2026-04-08,2026-07-07,42.5119,Supertrend 2.0 Close,data/ohlcv_daily/SAIPARENT.NS.csv
+SAMBHV.NS,Sambhv Steel Tubes Limited,4. OOS 3 2025 H2,True,332,2025-07-02,2026-11-04,False,True,2025-07-09,2025-08-06,3.3793,Supertrend 2.0 Close,data/ohlcv_daily/SAMBHV.NS.csv
+SANATHAN.NS,Sanathan Textiles Limited,3. OOS 2 2024 H2,True,460,2024-12-27,2026-11-04,True,True,2025-04-07,2025-06-23,17.9505,Supertrend 2.0 Close,data/ohlcv_daily/SANATHAN.NS.csv
+SANDHAR.NS,Sandhar Technologies Limited,0. Bear Market 2018,True,250,2018-04-02,2019-04-04,False,True,2018-04-11,2018-05-28,7.6712,Supertrend 2.0 Close,data/ohlcv_daily/SANDHAR.NS.csv
+SANSERA.NS,Sansera Engineering Limited,0.5. Mega Frenzy 2021,True,250,2021-09-24,2022-09-26,False,True,2021-11-17,2021-11-26,-4.57,Supertrend 2.0 Close,data/ohlcv_daily/SANSERA.NS.csv
+SANSTAR.NS,Sanstar Limited,2. OOS 1 2024 H1,True,564,2024-07-26,2026-11-03,True,True,2024-07-31,2024-08-06,-7.0,Hard SL 7%,data/ohlcv_daily/SANSTAR.NS.csv
+SAPPHIRE.NS,Sapphire Foods India Limited,0.5. Mega Frenzy 2021,True,250,2021-11-18,2022-11-21,False,True,2021-12-15,2021-12-27,-7.0,Hard SL 7%,data/ohlcv_daily/SAPPHIRE.NS.csv
+SBICARD.NS,SBI Cards and Payment Services Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1645,2020-03-16,2026-11-05,False,True,2020-07-20,2020-09-22,7.497,Supertrend 2.0 Close,data/ohlcv_daily/SBICARD.NS.csv
+SCHLOSS.NS,Schloss Bangalore Limited (The Leela),3. OOS 2 2024 H2,False,0,,,False,False,,,,,
+SCODATUBES.NS,Scoda Tubes Limited,3. OOS 2 2024 H2,True,353,2025-06-04,2026-11-04,True,True,2025-06-10,2025-08-05,12.7008,Supertrend 2.0 Close,data/ohlcv_daily/SCODATUBES.NS.csv
+SEDEMAC.NS,SEDEMAC Mechatronics Limited,6. OOS 5 Mid 2026,True,161,2026-03-11,2026-11-05,False,True,2026-03-18,2026-08-28,98.7855,Supertrend 2.0 Close,data/ohlcv_daily/SEDEMAC.NS.csv
+SENORES.NS,Senores Pharmaceuticals Limited,3. OOS 2 2024 H2,True,459,2024-12-30,2026-11-04,True,True,2025-02-07,2025-02-10,-7.0,Hard SL 7%,data/ohlcv_daily/SENORES.NS.csv
+SHADOWFAX.NS,Shadowfax Technologies Limited,6. OOS 5 Mid 2026,True,191,2026-01-28,2026-11-05,False,True,2026-02-03,2026-03-11,2.9897,Supertrend 2.0 Close,data/ohlcv_daily/SHADOWFAX.NS.csv
+SHANTI.NS,Shanti Spintex,1. IS Dev 2023,False,0,,,False,False,,,,,
+SHANTIGOLD.NS,Shanti Gold International Limited,4. OOS 3 2025 H2,True,311,2025-08-01,2026-11-04,False,True,2025-08-11,2025-08-25,-4.7884,Supertrend 2.0 Close,data/ohlcv_daily/SHANTIGOLD.NS.csv
+SHREE.BO,Shree Karni Fabcom,1. IS Dev 2023,True,685,2024-01-19,2026-11-03,True,False,,,,,data/ohlcv_daily/SHREE.BO.csv
+SHREEJISPG.NS,Shreeji Shipping Global Limited,4. OOS 3 2025 H2,True,295,2025-08-26,2026-11-04,False,True,2025-09-02,2025-09-22,-7.0,Hard SL 7%,data/ohlcv_daily/SHREEJISPG.NS.csv
+SHRINGARMS.BO,Shringar House of Mangalsutra Limited,4. OOS 3 2025 H2,True,279,2025-09-17,2026-11-04,False,True,2025-09-23,2025-09-30,-7.0,Hard SL 7%,data/ohlcv_daily/SHRINGARMS.BO.csv
+SHRIRAMPPS.NS,Shriram Properties Limited,0.5. Mega Frenzy 2021,True,250,2021-12-20,2022-12-20,False,True,2021-12-29,2022-01-24,12.7635,Supertrend 2.0 Close,data/ohlcv_daily/SHRIRAMPPS.NS.csv
+SHYAMMETL.NS,Shyam Metalics and Energy Limited,0.5. Mega Frenzy 2021,True,250,2021-06-24,2022-06-24,False,True,2021-07-07,2021-08-10,3.8648,Supertrend 2.0 Close,data/ohlcv_daily/SHYAMMETL.NS.csv
+SIGACHI.NS,Sigachi Industries Limited,0.5. Mega Frenzy 2021,True,250,2021-11-15,2022-11-16,False,False,,,,,data/ohlcv_daily/SIGACHI.NS.csv
+SJLOGISTIC.NS,SJ Logistics,1. IS Dev 2023,True,707,2023-12-19,2026-11-02,True,False,,,,,data/ohlcv_daily/SJLOGISTIC.NS.csv
+SJS.NS,S.J.S. Enterprises Limited,0.5. Mega Frenzy 2021,True,250,2021-11-15,2022-11-16,False,True,2021-11-25,2021-11-29,-7.0,Hard SL 7%,data/ohlcv_daily/SJS.NS.csv
+SMARTWORKS.NS,Smartworks Coworking Spaces Limited,4. OOS 3 2025 H2,True,321,2025-07-17,2026-11-04,False,True,2025-08-13,2025-10-13,21.3938,Supertrend 2.0 Close,data/ohlcv_daily/SMARTWORKS.NS.csv
+SOLARWORLD.NS,Solarworld Energy Solutions Limited,4. OOS 3 2025 H2,True,270,2025-09-30,2026-11-04,False,False,,,,,data/ohlcv_daily/SOLARWORLD.NS.csv
+SONACOMS.NS,Sona BLW Precision Forgings Limited,0.5. Mega Frenzy 2021,True,250,2021-06-24,2022-06-24,False,True,2021-07-05,2021-08-23,16.7278,Supertrend 2.0 Close,data/ohlcv_daily/SONACOMS.NS.csv
+SONAMAC.NS,Sona Machinery,1. IS Dev 2023,True,650,2024-03-13,2026-11-02,True,False,,,,,data/ohlcv_daily/SONAMAC.NS.csv
+SPANDANA.NS,Spandana Sphoorty Financial Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1786,2019-08-19,2026-11-05,False,True,2019-08-27,2019-11-27,47.1515,Supertrend 2.0 Close,data/ohlcv_daily/SPANDANA.NS.csv
+SPCL.NS,Shivalic Power Control Limited,2. OOS 1 2024 H1,False,0,2024-07-01,2026-10-26,True,False,,,,,
+SPL.BO,SPL,1. IS Dev 2023,False,0,2023-12-04,2026-10-26,True,False,,,,,
+SRM.NS,SRM Contractors Limited,2. OOS 1 2024 H1,True,640,2024-04-03,2026-11-03,True,True,2024-07-25,2024-10-03,4.8558,Supertrend 2.0 Close,data/ohlcv_daily/SRM.NS.csv
+SRTL.NS,Shree Ram Twistex Limited,6. OOS 5 Mid 2026,True,167,2026-03-02,2026-11-05,False,False,,,,,data/ohlcv_daily/SRTL.NS.csv
+SSDL.BO,Saraswati Saree Depot Limited,2. OOS 1 2024 H1,False,0,2024-08-19,2026-11-02,True,False,,,,,
+STAL.BO,Storage Technologies & Automation Limited,2. OOS 1 2024 H1,True,615,2024-05-08,2026-11-02,True,False,,,,,data/ohlcv_daily/STAL.BO.csv
+STALLION.NS,Stallion India Fluorochemicals Limited,3. OOS 2 2024 H2,True,441,2025-01-23,2026-11-04,True,True,2025-07-28,2025-08-11,-7.0,Hard SL 7%,data/ohlcv_daily/STALLION.NS.csv
+STANDARD.NS,Standard Glass Lining Technology Limited,3. OOS 2 2024 H2,False,0,,,False,False,,,,,
+STANLEY.NS,Stanley Lifestyles Limited,2. OOS 1 2024 H1,True,583,2024-06-28,2026-11-03,True,True,2024-07-02,2024-08-06,6.9268,Supertrend 2.0 Close,data/ohlcv_daily/STANLEY.NS.csv
+STARHEALTH.NS,Star Health and Allied Insurance Company Limited,0.5. Mega Frenzy 2021,True,250,2021-12-10,2022-12-12,False,False,,,,,data/ohlcv_daily/STARHEALTH.NS.csv
+STOVEKRAFT.NS,Stove Kraft Limited,0.5. Mega Frenzy 2021,True,250,2021-02-08,2022-02-09,False,True,2021-02-16,2021-02-16,-7.0,Hard SL 7%,data/ohlcv_daily/STOVEKRAFT.NS.csv
+STUDDS.NS,Studds Accessories Limited,5. OOS 4 Late 2025,True,245,2025-11-07,2026-11-03,False,True,2025-11-19,2025-11-24,-7.0,Hard SL 7%,data/ohlcv_daily/STUDDS.NS.csv
+STYL.NS,Seshaasai Technologies Limited,4. OOS 3 2025 H2,True,271,2025-09-30,2026-11-04,False,True,2025-10-14,2025-10-17,-9.3023,Hard SL 7% (Gap),data/ohlcv_daily/STYL.NS.csv
+STYLEBAAZA.NS,Baazar Style Retail Limited,2. OOS 1 2024 H1,False,0,2024-09-02,2026-11-02,True,False,,,,,
+SUDEEPPHRM.NS,Sudeep Pharma Limited,5. OOS 4 Late 2025,True,230,2025-11-28,2026-11-03,False,True,2026-06-02,2026-06-08,-7.0,Hard SL 7%,data/ohlcv_daily/SUDEEPPHRM.NS.csv
+SULA.NS,Sula Vineyards Limited,0.7. Inflation Shock 2022,True,250,2022-12-22,2023-12-27,False,True,2022-12-27,2023-02-01,8.2738,Supertrend 2.0 Close,data/ohlcv_daily/SULA.NS.csv
+SUPREMEPWR.NS,Supreme Power Equipment,1. IS Dev 2023,True,700,2023-12-29,2026-11-02,True,False,,,,,data/ohlcv_daily/SUPREMEPWR.NS.csv
+SUPRIYA.NS,Supriya Lifescience Limited,0.5. Mega Frenzy 2021,True,250,2021-12-28,2022-12-28,False,True,2022-01-04,2022-01-21,-7.0,Hard SL 7%,data/ohlcv_daily/SUPRIYA.NS.csv
+SURAJEST.NS,Suraj Estate Developers,1. IS Dev 2023,True,706,2023-12-26,2026-11-03,True,True,2024-01-03,2024-01-23,-0.8806,Supertrend 2.0 Close,data/ohlcv_daily/SURAJEST.NS.csv
+SURAKSHA.NS,Suraksha Diagnostic Limited,3. OOS 2 2024 H2,True,474,2024-12-06,2026-11-04,True,False,,,,,data/ohlcv_daily/SURAKSHA.NS.csv
+SURYODAY.NS,Suryoday Small Finance Bank Limited,0.5. Mega Frenzy 2021,True,250,2021-03-26,2022-03-30,False,False,,,,,data/ohlcv_daily/SURYODAY.NS.csv
+SWANAGRO.BO,SWANAGRO,1. IS Dev 2023,False,0,2024-01-15,2026-10-26,True,False,,,,,
+SWIGGY.NS,Swiggy Limited,3. OOS 2 2024 H2,True,489,2024-11-13,2026-11-04,True,True,2024-11-27,2025-01-07,8.8141,Supertrend 2.0 Close,data/ohlcv_daily/SWIGGY.NS.csv
+SWSOLAR.NS,Sterling and Wilson Solar Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1785,2019-08-20,2026-11-05,False,True,2019-08-27,2019-09-03,-7.0,Hard SL 7%,data/ohlcv_daily/SWSOLAR.NS.csv
+SYLVANPLY.NS,Sylvan Plyboard (India) Limited,2. OOS 1 2024 H1,True,581,2024-07-01,2026-11-02,True,False,,,,,data/ohlcv_daily/SYLVANPLY.NS.csv
+SYRMA.NS,Syrma SGS Technology Limited,0.7. Inflation Shock 2022,True,250,2022-08-26,2023-08-29,False,True,2022-08-30,2022-08-30,-7.0,Hard SL 7%,data/ohlcv_daily/SYRMA.NS.csv
+TAC.NS,TAC Infosec Limited,2. OOS 1 2024 H1,True,636,2024-04-05,2026-11-02,True,False,,,,,data/ohlcv_daily/TAC.NS.csv
+TARSONS.NS,Tarsons Products Limited,0.5. Mega Frenzy 2021,True,250,2021-11-26,2022-11-28,False,True,2022-07-08,2022-07-26,-7.0,Hard SL 7%,data/ohlcv_daily/TARSONS.NS.csv
+TATACAP.NS,Tata Capital Limited,5. OOS 4 Late 2025,True,262,2025-10-13,2026-11-03,False,True,2025-12-24,2026-01-27,-2.1246,Supertrend 2.0 Close,data/ohlcv_daily/TATACAP.NS.csv
+TATATECH.NS,Tata Technologies,1. IS Dev 2023,False,0,2023-11-27,2026-10-26,True,False,,,,,
+TATVA.NS,Tatva Chintan Pharma Chem Limited,0.5. Mega Frenzy 2021,True,250,2021-07-29,2022-07-28,False,True,2021-10-07,2021-10-19,-4.7456,Supertrend 2.0 Close,data/ohlcv_daily/TATVA.NS.csv
+TBI.NS,TBI Corn Limited,2. OOS 1 2024 H1,True,595,2024-06-07,2026-11-02,True,False,,,,,data/ohlcv_daily/TBI.NS.csv
+TBOTEK.NS,TBO Tek Limited,2. OOS 1 2024 H1,True,613,2024-05-15,2026-11-03,True,True,2024-06-10,2024-07-19,13.0075,Supertrend 2.0 Close,data/ohlcv_daily/TBOTEK.NS.csv
+TEGA.NS,Tega Industries Limited,0.5. Mega Frenzy 2021,True,250,2021-12-13,2022-12-13,False,True,2022-12-06,2022-12-08,-7.0,Hard SL 7%,data/ohlcv_daily/TEGA.NS.csv
+TENNIND.NS,Tenneco Clean Air India Limited,5. OOS 4 Late 2025,True,237,2025-11-19,2026-11-03,False,True,2025-11-25,2025-12-15,-7.0,Hard SL 7%,data/ohlcv_daily/TENNIND.NS.csv
+TGL.NS,Teerth Gopicon Limited,2. OOS 1 2024 H1,True,630,2024-04-16,2026-11-02,True,False,,,,,data/ohlcv_daily/TGL.NS.csv
+THREEMPAPE.BO,Three M Paper Boards Limited,2. OOS 1 2024 H1,False,0,2024-07-22,2026-10-26,True,False,,,,,
+TMB.NS,Tamilnad Mercantile Bank Limited,0.7. Inflation Shock 2022,True,250,2022-09-15,2023-09-15,False,True,2022-09-20,2022-12-16,2.3735,Supertrend 2.0 Close,data/ohlcv_daily/TMB.NS.csv
+TOLINS.NS,Tolins Tyres Limited,2. OOS 1 2024 H1,True,529,2024-09-16,2026-11-03,True,True,2024-09-24,2024-09-26,-7.0,Hard SL 7%,data/ohlcv_daily/TOLINS.NS.csv
+TRACXN.NS,Tracxn Technologies Limited,0.7. Inflation Shock 2022,True,250,2022-10-20,2023-10-23,False,True,2022-12-13,2022-12-16,-7.0,Hard SL 7%,data/ohlcv_daily/TRACXN.NS.csv
+TRANSRAILL.NS,Transrail Lighting Limited,3. OOS 2 2024 H2,True,460,2024-12-27,2026-11-04,True,True,2025-01-02,2025-01-21,-0.298,Supertrend 2.0 Close,data/ohlcv_daily/TRANSRAILL.NS.csv
+TRANSTEEL.NS,Transteel Seating,1. IS Dev 2023,True,736,2023-11-06,2026-11-02,True,False,,,,,data/ohlcv_daily/TRANSTEEL.NS.csv
+TRAVELFOOD.NS,Travel Food Services Limited,4. OOS 3 2025 H2,True,325,2025-07-14,2026-11-04,False,True,2025-07-23,2025-07-30,-7.0,Hard SL 7%,data/ohlcv_daily/TRAVELFOOD.NS.csv
+TRUALT.NS,TruAlt Bioenergy Limited,5. OOS 4 Late 2025,True,267,2025-10-06,2026-11-03,False,True,2026-06-10,2026-06-11,-7.0,Hard SL 7%,data/ohlcv_daily/TRUALT.NS.csv
+TRUST.NS,Trust Fintech Limited,2. OOS 1 2024 H1,True,637,2024-04-04,2026-11-02,True,False,,,,,data/ohlcv_daily/TRUST.NS.csv
+TUNWAL.NS,Tunwal E-Motors Limited,2. OOS 1 2024 H1,False,0,2024-07-22,2026-10-26,True,False,,,,,
+TURTLEMINT.NS,Turtlemint Fintech Solutions Limited,6. OOS 5 Mid 2026,True,90,2026-06-29,2026-11-05,False,True,2026-07-21,2026-07-22,-7.0,Hard SL 7%,data/ohlcv_daily/TURTLEMINT.NS.csv
+UJJIVANSFB.NS,Ujjivan Small Finance Bank Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1709,2019-12-12,2026-11-05,False,True,2019-12-17,2019-12-24,-7.0,Hard SL 7%,data/ohlcv_daily/UJJIVANSFB.NS.csv
+UNIECOM.NS,Unicommerce eSolutions Limited,2. OOS 1 2024 H1,False,0,2024-08-12,2026-11-02,True,False,,,,,
+UNIMECH.NS,Unimech Aerospace and Manufacturing Limited,3. OOS 2 2024 H2,True,458,2024-12-31,2026-11-04,True,True,2026-08-17,2026-08-25,-7.0,Hard SL 7%,data/ohlcv_daily/UNIMECH.NS.csv
+UNIPARTS.NS,Uniparts India Limited,0.7. Inflation Shock 2022,True,250,2022-12-12,2023-12-14,False,True,2022-12-20,2022-12-21,-7.0,Hard SL 7%,data/ohlcv_daily/UNIPARTS.NS.csv
+URBANCO.NS,Urban Company Limited,4. OOS 3 2025 H2,True,280,2025-09-17,2026-11-04,False,False,,,,,data/ohlcv_daily/URBANCO.NS.csv
+UTIAMC.NS,UTI Asset Management Company Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1501,2020-10-13,2026-11-05,False,True,2020-11-24,2021-03-17,10.5038,Supertrend 2.0 Close,data/ohlcv_daily/UTIAMC.NS.csv
+UTLSOLAR.NS,Fujiyama Power Systems Limited,5. OOS 4 Late 2025,True,236,2025-11-20,2026-11-03,False,True,2025-11-25,2025-12-01,-7.0,Hard SL 7%,data/ohlcv_daily/UTLSOLAR.NS.csv
+VARROC.NS,Varroc Engineering Limited,0. Bear Market 2018,True,250,2018-07-09,2019-07-17,False,True,2018-08-24,2018-09-10,-4.9632,Supertrend 2.0 Close,data/ohlcv_daily/VARROC.NS.csv
+VENTIVE.NS,Ventive Hospitality Limited,3. OOS 2 2024 H2,True,459,2024-12-30,2026-11-04,True,True,2025-02-05,2025-02-10,-7.0,Hard SL 7%,data/ohlcv_daily/VENTIVE.NS.csv
+VENUSPIPES.NS,Venus Pipes & Tubes Limited,0.7. Inflation Shock 2022,True,250,2022-05-24,2023-05-25,False,True,2022-06-06,2022-06-28,-0.512,Supertrend 2.0 Close,data/ohlcv_daily/VENUSPIPES.NS.csv
+VERANDA.NS,Veranda Learning Solutions Limited,0.7. Inflation Shock 2022,True,250,2022-04-11,2023-04-13,False,True,2022-04-21,2022-05-06,44.1377,Supertrend 2.0 Close,data/ohlcv_daily/VERANDA.NS.csv
+VIDYAWIRES.NS,Vidya Wires Limited,5. OOS 4 Late 2025,True,222,2025-12-10,2026-11-03,False,True,2025-12-18,2025-12-29,-7.0,Hard SL 7%,data/ohlcv_daily/VIDYAWIRES.NS.csv
+VIJAYA.NS,Vijaya Diagnostic Centre Limited,0.5. Mega Frenzy 2021,True,250,2021-09-14,2022-09-14,False,False,,,,,data/ohlcv_daily/VIJAYA.NS.csv
+VIKRAMSOLR.NS,Vikram Solar Limited,4. OOS 3 2025 H2,True,295,2025-08-26,2026-11-04,False,True,2025-09-09,2025-09-18,-2.5014,Supertrend 2.0 Close,data/ohlcv_daily/VIKRAMSOLR.NS.csv
+VIKRAN.NS,Vikran Engineering Limited,4. OOS 3 2025 H2,True,290,2025-09-03,2026-11-04,False,True,2025-09-09,2025-09-25,0.1583,Supertrend 2.0 Close,data/ohlcv_daily/VIKRAN.NS.csv
+VILAS.NS,Vilas Transcore Limited,2. OOS 1 2024 H1,True,599,2024-06-03,2026-11-02,True,False,,,,,data/ohlcv_daily/VILAS.NS.csv
+VISHAL.NS,Vishal Mega Mart Limited,3. OOS 2 2024 H2,False,0,,,False,False,,,,,
+VISHWARAJ.NS,Vishwaraj Sugar Industries Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1748,2019-10-15,2026-11-05,False,True,2019-10-23,2019-11-08,23.2172,Supertrend 2.0 Close,data/ohlcv_daily/VISHWARAJ.NS.csv
+VMSTMT.NS,VMS TMT Limited,4. OOS 3 2025 H2,True,275,2025-09-24,2026-11-04,False,False,,,,,data/ohlcv_daily/VMSTMT.NS.csv
+VRAJ.NS,Vraj Iron and Steel Limited,2. OOS 1 2024 H1,False,0,2024-07-01,2026-11-02,True,False,,,,,
+VSTL.NS,VSTL,1. IS Dev 2023,False,0,2024-02-19,2026-10-26,True,False,,,,,
+VVIPIL.BO,VVIP Infratech Limited,2. OOS 1 2024 H1,True,560,2024-07-30,2026-11-03,True,False,,,,,data/ohlcv_daily/VVIPIL.BO.csv
+WAAREEENER.NS,Waaree Energies Limited,3. OOS 2 2024 H2,True,501,2024-10-28,2026-11-04,True,True,2024-11-05,2024-11-11,-5.2752,Supertrend 2.0 Close,data/ohlcv_daily/WAAREEENER.NS.csv
+WAKEFIT.NS,Wakefit Innovations Limited,5. OOS 4 Late 2025,True,218,2025-12-15,2026-11-03,False,True,2026-02-11,2026-02-24,-7.0,Hard SL 7%,data/ohlcv_daily/WAKEFIT.NS.csv
+WCIL.NS,Western Carriers (India) Limited,2. OOS 1 2024 H1,False,0,2024-09-23,2026-11-02,True,False,,,,,
+WEWORK.NS,WeWork India Management Limited,5. OOS 4 Late 2025,True,262,2025-10-10,2026-11-03,False,True,2025-10-17,2025-11-12,-7.0,Hard SL 7%,data/ohlcv_daily/WEWORK.NS.csv
+WINDLAS.NS,Windlas Biotech Limited,0.5. Mega Frenzy 2021,True,250,2021-08-16,2022-08-17,False,True,2021-09-01,2021-09-13,-5.778,Supertrend 2.0 Close,data/ohlcv_daily/WINDLAS.NS.csv
+WTICAB.NS,Wise Travel India,1. IS Dev 2023,True,667,2024-02-19,2026-11-02,True,False,,,,,data/ohlcv_daily/WTICAB.NS.csv
+XELPMOC.NS,Xelpmoc Design and Tech Limited,0.2. Pre-COVID & COVID Recovery (2019-2020),True,1914,2019-02-04,2026-11-05,False,True,2019-02-12,2019-02-18,4.1875,Supertrend 2.0 Close,data/ohlcv_daily/XELPMOC.NS.csv
+YASHOPTICS.NS,Yash Optics & Lens Limited,2. OOS 1 2024 H1,True,635,2024-04-08,2026-11-02,True,False,,,,,data/ohlcv_daily/YASHOPTICS.NS.csv
+ZENITHDRUG.NS,Zenith Drugs,1. IS Dev 2023,True,660,2024-02-27,2026-11-02,True,False,,,,,data/ohlcv_daily/ZENITHDRUG.NS.csv
+ZTECH.NS,Z-Tech (India) Limited,2. OOS 1 2024 H1,True,597,2024-06-05,2026-11-02,True,False,,,,,data/ohlcv_daily/ZTECH.NS.csv
+midcap50,midcap50,Unknown,True,941,2023-01-02,2026-11-03,False,False,,,,,data/ohlcv_daily/midcap50.csv
+nifty50,nifty50,Unknown,True,946,2023-01-02,2026-11-03,False,False,,,,,data/ohlcv_daily/nifty50.csv

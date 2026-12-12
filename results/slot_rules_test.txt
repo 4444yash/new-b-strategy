@@ -1,0 +1,36 @@
+=== CHECK: extended simulator with both options off must equal the frozen result (47.65 / -14.92) ===
+frozen                             CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9
+
+=== A. RECHECK SKIPPED SIGNALS (buy next open when a slot frees, if breakout still alive) ===
+recheck W=5 newest                 CAGR  46.3 DD  -17.4 Calmar 2.67 | 18-23  46.0 DD  -17.4 | 24-26  47.0 DD  -16.5 | late entries 13 avg 4.4% pnl 8.6L
+recheck W=5 oldest                 CAGR  46.1 DD  -17.4 Calmar 2.65 | 18-23  46.0 DD  -17.4 | 24-26  46.2 DD  -17.3 | late entries 13 avg 2.5% pnl 5.0L
+recheck W=10 newest                CAGR  47.1 DD  -15.9 Calmar 2.96 | 18-23  44.8 DD  -15.9 | 24-26  51.9 DD  -15.9 | late entries 29 avg 13.9% pnl 76.6L
+recheck W=10 oldest                CAGR  43.5 DD  -18.8 Calmar 2.32 | 18-23  43.9 DD  -18.8 | 24-26  42.7 DD  -15.8 | late entries 30 avg 11.7% pnl 72.6L
+recheck W=20 newest                CAGR  44.5 DD  -17.3 Calmar 2.57 | 18-23  45.4 DD  -17.3 | 24-26  42.7 DD  -15.0 | late entries 39 avg 19.5% pnl 105.9L
+recheck W=20 oldest                CAGR  42.9 DD  -17.7 Calmar 2.43 | 18-23  45.8 DD  -17.7 | 24-26  37.4 DD  -16.4 | late entries 41 avg 16.5% pnl 84.4L
+recheck W=40 newest                CAGR  41.9 DD  -21.2 Calmar 1.97 | 18-23  42.5 DD  -17.3 | 24-26  40.7 DD  -21.2 | late entries 58 avg 14.4% pnl 114.6L
+recheck W=40 oldest                CAGR  40.2 DD  -20.2 Calmar 1.99 | 18-23  46.3 DD  -17.6 | 24-26  28.6 DD  -20.2 | late entries 59 avg 10.2% pnl 76.9L
+recheck W=80 newest                CAGR  46.0 DD  -16.3 Calmar 2.82 | 18-23  48.6 DD  -16.3 | 24-26  41.0 DD  -15.6 | late entries 63 avg 24.1% pnl 185.6L
+recheck W=80 oldest                CAGR  41.6 DD  -20.2 Calmar 2.06 | 18-23  44.4 DD  -18.4 | 24-26  36.1 DD  -20.2 | late entries 67 avg 13.5% pnl 103.9L
+
+=== B. SWAP OUT A STALE HOLDING FOR A NEW SIGNAL ===
+swap held>=10 gain<0%              CAGR  42.6 DD  -16.9 Calmar 2.52 | 18-23  41.1 DD  -16.9 | 24-26  45.6 DD  -16.1 | swapped out 28 (they were at -5.8%)
+swap held>=10 gain<5%              CAGR  36.2 DD  -20.3 Calmar 1.78 | 18-23  35.8 DD  -20.3 | 24-26  37.0 DD  -16.9 | swapped out 59 (they were at -3.0%)
+swap held>=10 gain<10%             CAGR  39.0 DD  -19.5 Calmar 2.00 | 18-23  36.0 DD  -19.5 | 24-26  45.3 DD  -17.2 | swapped out 75 (they were at -0.8%)
+swap held>=10 gain<20%             CAGR  39.4 DD  -19.1 Calmar 2.06 | 18-23  36.4 DD  -19.1 | 24-26  45.4 DD  -13.0 | swapped out 99 (they were at 1.1%)
+swap held>=20 gain<0%              CAGR  47.6 DD  -16.9 Calmar 2.82 | 18-23  46.3 DD  -16.9 | 24-26  50.1 DD  -13.8 | swapped out 14 (they were at -6.9%)
+swap held>=20 gain<5%              CAGR  43.3 DD  -18.4 Calmar 2.36 | 18-23  44.5 DD  -16.9 | 24-26  40.9 DD  -18.4 | swapped out 28 (they were at -2.3%)
+swap held>=20 gain<10%             CAGR  45.6 DD  -18.3 Calmar 2.50 | 18-23  45.7 DD  -16.9 | 24-26  45.6 DD  -18.3 | swapped out 43 (they were at 1.1%)
+swap held>=20 gain<20%             CAGR  46.7 DD  -16.9 Calmar 2.77 | 18-23  43.6 DD  -16.9 | 24-26  53.3 DD  -14.9 | swapped out 59 (they were at 5.4%)
+swap held>=40 gain<0%              CAGR  46.6 DD  -14.9 Calmar 3.13 | 18-23  47.1 DD  -14.4 | 24-26  45.6 DD  -14.9 | swapped out 7 (they were at -4.3%)
+swap held>=40 gain<5%              CAGR  47.9 DD  -14.9 Calmar 3.21 | 18-23  47.1 DD  -14.4 | 24-26  49.5 DD  -14.9 | swapped out 9 (they were at -1.3%)
+swap held>=40 gain<10%             CAGR  46.3 DD  -15.2 Calmar 3.04 | 18-23  44.0 DD  -14.4 | 24-26  51.2 DD  -15.2 | swapped out 17 (they were at 3.8%)
+swap held>=40 gain<20%             CAGR  46.9 DD  -15.0 Calmar 3.13 | 18-23  42.1 DD  -15.0 | 24-26  57.0 DD  -14.1 | swapped out 33 (they were at 9.2%)
+swap held>=60 gain<0%              CAGR  48.3 DD  -14.9 Calmar 3.24 | 18-23  46.8 DD  -14.4 | 24-26  51.4 DD  -14.9 | swapped out 1 (they were at -3.6%)
+swap held>=60 gain<5%              CAGR  48.6 DD  -14.9 Calmar 3.27 | 18-23  46.8 DD  -14.4 | 24-26  52.2 DD  -14.9 | swapped out 2 (they were at 0.4%)
+swap held>=60 gain<10%             CAGR  50.1 DD  -14.8 Calmar 3.38 | 18-23  46.7 DD  -14.4 | 24-26  57.1 DD  -14.8 | swapped out 7 (they were at 5.5%)
+swap held>=60 gain<20%             CAGR  47.8 DD  -15.2 Calmar 3.14 | 18-23  44.0 DD  -14.4 | 24-26  55.8 DD  -15.2 | swapped out 10 (they were at 9.4%)
+swap held>=90 gain<0%              CAGR  47.7 DD  -14.9 Calmar 3.19 | 18-23  46.8 DD  -14.4 | 24-26  49.3 DD  -14.9
+swap held>=90 gain<5%              CAGR  47.9 DD  -14.9 Calmar 3.22 | 18-23  46.8 DD  -14.4 | 24-26  50.1 DD  -14.9 | swapped out 1 (they were at 4.4%)
+swap held>=90 gain<10%             CAGR  48.2 DD  -14.8 Calmar 3.26 | 18-23  46.7 DD  -14.4 | 24-26  51.1 DD  -14.8 | swapped out 3 (they were at 5.6%)
+swap held>=90 gain<20%             CAGR  45.5 DD  -15.2 Calmar 2.99 | 18-23  41.8 DD  -14.4 | 24-26  53.4 DD  -15.2 | swapped out 7 (they were at 11.9%)
