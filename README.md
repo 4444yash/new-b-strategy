@@ -1,116 +1,91 @@
-# Post-IPO 3-Day-High Breakout Strategy (`MB-IPO-D3H-STOP-PCT15`, "NEW-B")
+# NEW-B: Post-IPO 3-Day-High Breakout Strategy
 
-**Main strategy since 2026-12-10.** The previous Week-1-close / Supertrend strategy (`MB-IPO-W1-CLOSE-HYBRID-ST-LOW10`) is archived in `research_archive/base_w1close_supertrend/` (its engine, results and docs, moved unchanged). Its scripts resolve paths relative to their folder, so the data paths need adjusting before rerunning them. `deployment/` still runs the archived rules.
+A rules-based strategy for Indian **mainboard** IPOs. It buys a fresh listing when the price rises above the highest price of its first three trading days. It exits with a 15% stop and a 15% trailing exit.
 
-## Core Strategy Rules (NEW-B)
+**Live dashboard:** https://4444yash.github.io/new-b-strategy/
+The dashboard is updated every trading evening by GitHub Actions.
 
-1. **Universe:** Mainboard Indian IPOs (461: the manifest stocks with price files, plus 29 added from Yahoo (`data/manifests/added_from_yahoo.csv`), 50 Jul–Sep 2026 listings (`data/manifests/oos_2026h2_listings.csv`) and 31 Sep–Dec 2026 listings (`data/manifests/oos_2026q4_listings.csv`, fetched with `engine/fetch_new_listings.py`)). Entry only within 180 sessions of listing. Frozen result: 47.65% CAGR, −14.9% max drawdown (`results/new_b_final_metrics.txt`). The 62 SME/InvIT listings in `data/manifests/sme_excluded.csv` are excluded.
-2. **Base:** the highest high of the listing day, day 2 and day 3.
-3. **Entry:** from day 4, a buy-stop at that level. The fill is at the level, or at the open if the stock opens above it.
-4. **Initial stop:** 15% below the fill (intraday; a gap below fills at the open).
-5. **Trailing exit:** sell at the close when the close is below 85% of the highest close since entry.
-6. **Sizing (recommended):** vol-scaled. Base 15% of equity x (3.92 / entry ATR14%), clipped to 5-30%, max 6 positions, and never more than 5% of the 20-day median traded value.
+> Backtest: ₹10 lakh (Jan 2018) → about ₹3.3 Cr (Dec 2026). That is **48.3% CAGR**, with a **−14.9% max drawdown**, over 466 IPOs and 348 breakout signals.
+> These are simulated results. Missed trades, slippage and a quieter IPO market make **20–30% a year** a more realistic live expectation, with losing years possible.
+> This is a research project, not investment advice.
 
-**Final strategy document (rules, routine, all metrics): `docs/NEW_B_FINAL_STRATEGY.md`.** Sizing-study detail: `docs/new_b_strategy_specification.md`. Research scripts: `research_archive/new_b_research/`.
+## Rules (frozen 10 Dec 2026)
+
+| Part | Rule |
+|---|---|
+| Universe | Every Indian mainboard IPO. SME IPOs, InvITs and REITs are excluded (`data/manifests/sme_excluded.csv`). |
+| Level | The highest high of listing day, day 2 and day 3. |
+| Entry | From session 4 to session 180, a buy-stop at the level. The fill is at the level, or at the open if the stock opens above it. |
+| Hard stop | 15% below the fill, intraday. A gap below the stop fills at the open. |
+| Trailing exit | Sell when a close is more than 15% below the highest close since entry. |
+| One shot | Each IPO is traded at most once. |
+| Slots | At most 6 positions. Signals are taken first come, first served, alphabetically when they fall on the same day. |
+| Size | 15% of equity × (3.92 ÷ ATR14% at entry), clipped to 5–30%. Never more than 5% of the 20-day median traded value. |
+| Costs | 0.25% per side. |
+
+Results by period:
+- **2018–23 (selection period):** 46.8% CAGR.
+- **2024–26 (confirmation period, not used to choose the rules):** 51.2% CAGR.
+
+Ideas tested after the freeze, all rejected:
+- QIB/subscription filters
+- 36 IPO fundamentals
+- Slot rules
+- Early exits
+- Contraction filters
+- Breakeven stops
+- Other stop widths
+
+The full write-up is in `docs/NEW_B_FINAL_STRATEGY.md` (section 6b). The dashboard's Research log page summarises it.
+
+## Live operation
+
+| Piece | What it does |
+|---|---|
+| `engine/daily_run.py` | Runs after the close: IPO calendar → NSE symbol mapping → prices → frozen engine → `site/data/*.json`. Optionally sends a Telegram message. |
+| `site/` | The dashboard. Static HTML/JS with Plotly charts and 13 pages (overview, orders, positions, watchlist, pipeline, performance, trades, scorecard, how it works, risk, research, glossary, system). |
+| `.github/workflows/daily.yml` | Runs at 19:30 IST, Monday–Friday. On Saturday it adds `--full` to refresh the risk statistics. It commits the data and deploys `site/` to GitHub Pages. |
+
+Data sources:
+- **IPO calendar:** [ipo-cloud](https://github.com/4444yash/ipo-cloud) database (mainboard rows only).
+- **Symbols and listing dates:** NSE `EQUITY_L.csv`.
+- **Prices:** NSE daily bhavcopy, with Yahoo Finance as backup.
+
+New listings are recorded in `data/manifests/live_listings.csv`, with prices in `data/ohlcv_daily_live/`. Live tracking starts on **14 Dec 2026**.
 
 ```bash
-python engine/new_b_engine.py
-python engine/sizing_study.py
+pip install -r requirements.txt
+python engine/daily_run.py            # daily update (needs internet)
+python engine/daily_run.py --full     # + risk statistics (slow)
+python engine/daily_run.py --offline  # rebuild the dashboard JSON from local data only
+python -m http.server -d site         # preview the dashboard at http://localhost:8000
 ```
 
----
+Optional Telegram summary: add the repo secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 
-## Live operation (Phase 1): daily job + dashboard
-
-- `engine/daily_run.py` runs after each close:
-  1. It takes new mainboard IPOs from the ipo-cloud database (github.com/4444yash/ipo-cloud).
-  2. It maps each one to its NSE symbol using NSE's EQUITY_L list.
-  3. Prices come from the NSE bhavcopy, with Yahoo Finance as backup.
-  4. It runs the frozen engine and writes `site/data/*.json`.
-  - New listings are recorded in `data/manifests/live_listings.csv`, with prices in `data/ohlcv_daily_live/`.
-  - Flags:
-    - `--full` also recomputes the risk statistics (weekly).
-    - `--offline` rebuilds the JSON from local data only.
-- `site/` is the dashboard: 13 pages, Plotly charts, light/dark mode, a table view for every chart.
-  - To preview locally: `python -m http.server -d site`, then open http://localhost:8000.
-- `.github/workflows/daily.yml` runs the job at 19:30 IST on weekdays and runs `--full` on Saturdays. It then commits the data and deploys `site/` to GitHub Pages.
-- Optional Telegram summary: add the repo secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
-- Live tracking starts on 14 Dec 2026 (`LIVE_START`). From that date, signals feed the dashboard's live scorecard.
-
-## Archived strategy README (for reference)
-
-### (archived) Post-IPO Opening-Week Breakout Strategy (`MB-IPO-W1-CLOSE-HYBRID-ST-LOW10`)
-
-This folder is a self-contained repository for the **Indian Mainboard Post-IPO Breakout Strategy**, organizing all strategy code, normalized OHLCV data across 10 cohorts (2018–2026), unified symbol manifests, verified backtest results, specifications, and production deployment files.
-
----
-
-## Directory Structure
+## Repository layout
 
 ```text
-new_strategy/
-├── README.md                          # This guide
-├── engine/                            # Core strategy engine & primary runners
-│   ├── production_strategy_engine.py  # Frozen strategy logic (W1 Friday Close + Hybrid Trailing Exit)
-│   ├── combine_all_10_cohorts.py      # Combines all 10 cohorts into master 325-trade ledger + MC sim
-│   ├── export_cohort_json.py          # Exports cohort summary + trades JSON for dashboard
-│   ├── sim_fixed_10k.py               # Fixed Rs 10,000/trade on Rs 1,60,000 capital simulation
-│   ├── plot_capital_usage.py          # Capital deployment time series & visualization
-│   └── test_partial_15_clean.py       # 50% profit-booking @ +15% audit across all 325 trades
-├── data/
-│   ├── ohlcv_daily/                   # 417 normalized daily OHLCV CSVs (<SYMBOL>.csv)
-│   ├── ohlcv_weekly/                  # 201 normalized weekly OHLCV CSVs (<SYMBOL>.csv)
-│   ├── benchmarks/                    # nifty50.csv, nifty500.csv
-│   └── manifests/
-│       ├── master_symbol_manifest.json# Unified JSON mapping all 468 symbols, cohorts, caches & trades
-│       ├── master_symbol_universe.csv # Tabular CSV version of master symbol universe
-│       ├── stock_manifest.json        # Original IS manifest
-│       ├── oos_manifest.json          # Original OOS1 manifest
-│       └── cohort_status/             # Per-cohort symbol resolution status CSVs
-├── results/
-│   ├── master_all_325_ipo_trades.csv  # Authoritative 325-trade ledger across all 10 cohorts (2018–2026)
-│   ├── cohort_summary_10_cohorts.csv  # Clean cohort-by-cohort + combined performance metrics
-│   ├── historical_cohort_data.json    # JSON payload used by the web dashboard
-│   ├── simulation_results.json        # 5-slot portfolio & Monte Carlo metrics
-│   ├── capital_usage_daily.csv        # Daily deployed capital & open slot count (2018–2026)
-│   ├── capital_usage_chart.png        # Capital utilization plot
-│   ├── partial_15_clean.csv           # Partial profit-booking (+15%) trade-by-trade evaluation
-│   ├── partial_profit_50pct_comparison.csv
-│   ├── partial_50_trade_deltas.csv
-│   └── cohort_breakdowns/             # Individual cohort breakdown CSVs
-├── docs/
-│   ├── final_production_strategy_report.md
-│   ├── master_ipo_breakout_strategy_specification.md
-│   ├── final_production_report_content.txt
-│   └── audit_tables/                  # Detailed breakout candle, winner & loser audit tables
-├── deployment/                        # Self-contained FastAPI + GitHub Actions deployment package
-│   ├── MIGRATION_GUIDE.md
-│   ├── ipo_breakout_scanner.py
-│   ├── app_routes_snippet.py
-│   ├── templates/breakouts.html
-│   └── data/historical_cohort_data.json
-└── research_archive/                  # Preserved R&D artifacts for full reproducibility
-    ├── scripts/                       # Exploratory, audit & parameter-sweep scripts
-    ├── intermediate_csvs/             # Earlier iteration CSVs
-    └── raw_caches/                    # Original 11 raw cohort cache directories
+engine/
+  new_b_engine.py         # the frozen rules, data loader and portfolio simulator
+  daily_run.py            # daily job feeding the dashboard
+  current_book.py         # open positions + watchlist printout
+  sizing_study.py         # sizing comparison behind the vol-scaled choice
+  fetch_new_listings.py   # one-off loader for the Sep-Dec 2026 listings
+  *_test.py, *_scraper.py # post-freeze research (all rejected), IPO data scrapers
+data/
+  ohlcv_daily*/           # daily OHLCV per stock (base files + Yahoo extensions + live updates)
+  benchmarks/             # Nifty 50 / 500 / Midcap 50 / Smallcap 250
+  manifests/              # universe lists, SME exclusions, live listings
+  ipo_meta/               # NSE subscription + Chittorgarh IPO facts (research)
+  ipo_calendar/           # cached ipo-cloud calendar and NSE equity list
+site/                     # dashboard (index.html, assets/, data/*.json)
+docs/                     # NEW_B_FINAL_STRATEGY.md, new_b_strategy_specification.md
+results/                  # outputs of the research tests
+research_archive/         # earlier research, incl. the archived W1-close/Supertrend strategy
+deployment/               # old FastAPI scanner for the archived strategy (not used by NEW-B)
 ```
 
----
+## Archived strategy
 
-## Core Strategy Rules (Frozen)
-
-1. **Universe:** Mainboard Indian IPOs.
-2. **Reference Anchor:** Closing price of the **First Trading Week (Week 1 Friday Close)**.
-3. **Breakout Entry Signal:** First daily candle from Week 2 onward closing above Week 1 Friday Close with `>= 20%` of its real candle body above the reference price (`(close - ref) / (close - open) >= 0.20`). Enter at next trading day **Open**.
-4. **Initial Hard Stop:** `15%` below Entry Price (monitored intraday / gap open).
-5. **Hybrid Trailing Stop (Evaluated on Daily Close):** `max(Daily Supertrend(10, 3.0), Trailing 10-Day Lowest Low)`.
-
----
-
-## Quick Verification Commands
-
-```bash
-python new_strategy/engine/sim_fixed_10k.py
-python new_strategy/engine/test_partial_15_clean.py
-python new_strategy/engine/export_cohort_json.py
-```
+The earlier Week-1-close + Supertrend strategy (`MB-IPO-W1-CLOSE-HYBRID-ST-LOW10`) was replaced on 10 Dec 2026. Its engine, results, docs and original README are in `research_archive/base_w1close_supertrend/`.
