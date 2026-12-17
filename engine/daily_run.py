@@ -191,6 +191,16 @@ _BHAV = {}
 PATCHED = set()
 
 
+def session_cutoff():
+    """Last date whose bar is final. Before 15:45 IST on a weekday the market is still open (or just closed), so today's
+    Yahoo bar is a partial one and must not be used: a GitHub run that starts late can land in market hours."""
+    ist = pd.Timestamp.now(tz='UTC').tz_convert('Asia/Kolkata').tz_localize(None)
+    day = ist.normalize()
+    if ist.weekday() < 5 and ist < day + pd.Timedelta(hours=15, minutes=45):
+        return day - pd.Timedelta(days=1)
+    return day
+
+
 def bhav(day):
     """All EQ/BE rows of the NSE cash-market bhavcopy for one day, or None (holiday / not published yet)."""
     day = pd.Timestamp(day).normalize()
@@ -226,7 +236,7 @@ def bhav_history(sym, start, end):
 def patch_from_bhav(symbols, days=7):
     """Overwrite/insert the last `days` weekdays of each live file with NSE's official bars."""
     today = pd.Timestamp.today().normalize()
-    bs = bhav_days(today - pd.Timedelta(days=days + 4), today)
+    bs = [b for b in bhav_days(today - pd.Timedelta(days=days + 4), today) if b.date.iloc[0] <= session_cutoff()]
     if not bs:
         log('warn', 'NSE bhavcopy not reachable: recent bars come from Yahoo only'); return None
     n = 0; PATCHED.clear()
@@ -241,15 +251,26 @@ def patch_from_bhav(symbols, days=7):
     return last
 
 
-def map_symbol(row, nse):
-    """Calendar row -> NSE symbol, using the official list (listing date within 3 days + similar name)."""
+def name_score(n, x):
+    """How surely two normalised company names are the same company (0-1). Loose fuzzy ratios matched unrelated
+    companies listing the same week (e.g. 'Meta Tech Ventures' -> 'Mehta Hitech'), so a match needs the same first
+    word, a prefix match, or a near-identical spelling."""
+    if (x.startswith(n) or n.startswith(x)) and min(len(n), len(x)) >= 5:
+        return 1.0
+    r = difflib.SequenceMatcher(None, n, x).ratio()
+    same_first = n.split()[:1] == x.split()[:1] and len(n.split()[0]) >= 3 if n and x else False
+    return r if r >= 0.85 or (same_first and r >= 0.6) else 0.0
+
+
+def map_symbol(row, nse, taken=()):
+    """Calendar row -> NSE symbol, using the official list (listing date within 3 days + same company name).
+    A symbol already assigned to another listing is never reused."""
     if len(nse) and pd.notna(row.listing_date):
-        c = nse[(nse['DATE OF LISTING'] - row.listing_date).abs() <= pd.Timedelta(days=3)]
+        c = nse[((nse['DATE OF LISTING'] - row.listing_date).abs() <= pd.Timedelta(days=3)) & ~nse.SYMBOL.isin(taken)]
         if len(c):
             n = norm(row['name'])
-            sc = c.norm.map(lambda x: max(difflib.SequenceMatcher(None, n, x).ratio(),
-                                          1.0 if (x.startswith(n) or n.startswith(x)) and min(len(n), len(x)) >= 5 else 0))
-            if sc.max() >= 0.6:
+            sc = c.norm.map(lambda x: name_score(n, x))
+            if sc.max() > 0:
                 return c.loc[sc.idxmax(), 'SYMBOL'] + '.NS', 'NSE list', c.loc[sc.idxmax(), 'DATE OF LISTING']
     try:
         import yfinance as yf
@@ -269,6 +290,10 @@ def add_new_listings(cal, nse):
     done = set(man[man.status.isin(['included', 'excluded: SME lot-trading signature', 'review'])].name.map(norm))
     today = pd.Timestamp.today().normalize()
     todo = cal[(cal.listing_date <= today) & (cal.listing_date >= BACKFILL_FROM)]
+    # ipo-cloud sometimes shows a past "listing date" for an issue that has not even closed yet: ignore those rows
+    if 'close_date' in todo.columns:
+        todo = todo[~(pd.to_datetime(todo.close_date) >= todo.listing_date)]
+    man = man[~man.status.str.startswith('pending') | man.name.map(norm).isin(set(todo.name.map(norm)))]
     added = 0
     for _, r in todo.iterrows():
         n = norm(r['name'])
@@ -276,7 +301,8 @@ def add_new_listings(cal, nse):
             continue
         prev = man[man.name.map(norm) == n]
         tries = int(prev.tries.iloc[0]) + 1 if len(prev) else 1
-        sym, how, nse_date = map_symbol(r, nse)
+        taken = set(man[(man.status == 'included') & (man.name.map(norm) != n)].symbol.str.split('.').str[0].str.upper())
+        sym, how, nse_date = map_symbol(r, nse, taken)
         if nse_date is not None and pd.notna(nse_date):
             r = r.copy(); r['listing_date'] = nse_date          # NSE's own listing date is the reference
         rec = dict(symbol=sym or '', name=r['name'], listed=r.listing_date, first_bar='', bars=0, vol_gcd=None,
@@ -341,7 +367,7 @@ def nse_review_list(nse, cal, man):
 # ----------------------------------------------------------------------------- 4-5. prices
 def update_prices(symbols):
     import yfinance as yf
-    os.makedirs(LIVE_DIR, exist_ok=True); ok, bad = 0, []
+    os.makedirs(LIVE_DIR, exist_ok=True); ok, bad = 0, []; cutoff = session_cutoff()
     symbols = sorted(set(symbols))
     for i in range(0, len(symbols), 40):
         chunk = symbols[i:i + 40]
@@ -355,6 +381,7 @@ def update_prices(symbols):
                 x = x.reset_index().rename(columns=str.lower)
                 x['date'] = pd.to_datetime(x['date']).dt.tz_localize(None).dt.normalize()
                 x = x[['date', 'open', 'high', 'low', 'close', 'volume']].dropna(subset=['open', 'high', 'low', 'close'])
+                x = x[x.date <= cutoff]                     # never store a partial (in-session) bar
                 if x.empty:
                     bad.append(s); continue
                 merge_save(os.path.join(LIVE_DIR, s + '.csv'), x); ok += 1
@@ -698,7 +725,7 @@ def telegram(summary, orders):
     tok, chat = os.getenv('TELEGRAM_BOT_TOKEN'), os.getenv('TELEGRAM_CHAT_ID')
     if not tok or not chat:
         return
-    lines = [f"NEW-B | close {summary['as_of'].date()} | slots {summary['open']}/{SLOTS} used"]
+    lines = [f"NEW-B | close {summary['as_of'].date()} | your slots {SLOTS - orders['free_slots']}/{SLOTS} used"]
     for x in orders['sell_next_open']:
         lines.append(f"SELL at open: {x['name']} (closed below its trail line)")
     for x in orders['stopped_today']:
@@ -738,6 +765,9 @@ def main():
         data = load_universe(); T = generate_trades(data)
         today = max(d.date.iloc[-1] for d in data.values())
         active = [sym for sym, d in data.items() if (today - d.date.iloc[0]).days <= 300] + list(T[T.reason == 'open'].symbol)
+        # brand-new listings have < MIN_BARS bars, so load_universe() leaves them out: refresh them anyway, or they never grow
+        man_now = pd.read_csv(LIVE_MAN, parse_dates=['listed']) if os.path.exists(LIVE_MAN) else pd.DataFrame(columns=['symbol', 'listed', 'status'])
+        active += list(man_now[(man_now.status == 'included') & (man_now.listed >= today - pd.Timedelta(days=300))].symbol)
         bad = update_prices(active)
         last_bhav = patch_from_bhav(active)
         bad = [b for b in bad if b not in PATCHED]
@@ -749,12 +779,14 @@ def main():
     T.loc[T.reason == 'open', 'exit'] = pd.Timestamp('2100-01-01')
     daily, L = simulate(T, mkt, SIZING, SLOTS)
     log('ok', f'strategy run: {len(data)} IPOs, {len(T)} signals, {len(L)} portfolio trades, data to {mkt.cal[-1].date()}')
+    mp = os.path.join(SITE_DATA, 'meta.json')
+    prev_asof = json.load(open(mp, encoding='utf-8')).get('as_of') if os.path.exists(mp) else None
     summary, orders = build(data, T, mkt, daily, L, cal, review, man, sources, bad, full)
-    if not offline:
+    if not offline and str(summary['as_of'].date()) != prev_asof:    # one message per new close, however many runs
         telegram(summary, orders)
     log('ok', f'done in {time.time() - t0:.0f}s')
     # re-write meta with the complete log
-    mp = os.path.join(SITE_DATA, 'meta.json'); m = json.load(open(mp, encoding='utf-8')); m['log'] = RUNLOG
+    m = json.load(open(mp, encoding='utf-8')); m['log'] = RUNLOG
     json.dump(m, open(mp, 'w', encoding='utf-8'), separators=(',', ':'))
 
 

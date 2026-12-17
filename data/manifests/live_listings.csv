@@ -1,14 +1,26 @@
 symbol,name,listed,first_bar,bars,vol_gcd,status,daily_file,source,tries
-NITYAS.NS,Nityas Gems & Jewellery,2026-10-08,2026-10-08,43,1,included,data/ohlcv_daily_live/NITYAS.NS.csv,ipo-cloud calendar; symbol via NSE list,1
-MONOMARK.NS,Monomark Engineering,2026-12-09,2026-12-09,3,1,included,data/ohlcv_daily_live/MONOMARK.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-MATANGI.NS,Matangi Rubber,2026-12-08,2026-12-08,4,1,included,data/ohlcv_daily_live/MATANGI.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-SWARA.NS,Swara Baby Products,2026-12-09,2026-12-09,3,1,included,data/ohlcv_daily_live/SWARA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-ENCUBE.NS,Encube Ethicals,2026-12-10,2026-12-10,2,3,included,data/ohlcv_daily_live/ENCUBE.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-INTEGRIS.NS,Integris Medtech,2026-12-11,2026-12-11,1,14913408,included,data/ohlcv_daily_live/INTEGRIS.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-TMCINDIA.NS,Tmc Transformers (India),2026-12-11,2026-12-11,1,4164686,included,data/ohlcv_daily_live/TMCINDIA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-TRAVELPLUS.NS,Travelstack Tech,2026-12-11,2026-12-11,1,14960788,included,data/ohlcv_daily_live/TRAVELPLUS.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-GUJVICTORY.NS,Gujarat Victory Forging,2026-12-14,2026-12-14,2,1,included,data/ohlcv_daily_live/GUJVICTORY.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-MEHTAHITEC.NS,Mehta Hitech,2026-12-15,2026-12-15,1,3243726,included,data/ohlcv_daily_live/MEHTAHITEC.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-MILEGEARS.NS,Milestone Gears,2026-12-15,2026-12-15,1,14621516,included,data/ohlcv_daily_live/MILEGEARS.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-INCRDFIN.NS,InCred Holdings,2026-12-16,2026-12-16,1,55395045,included,data/ohlcv_daily_live/INCRDFIN.NS.csv,ipo-cloud calendar; symbol via NSE list,1
-VERITASFIN.NS,Veritas Finance,2026-12-16,2026-12-16,1,3467251,included,data/ohlcv_daily_live/VERITASFIN.NS.csv,ipo-cloud calendar; symbol via NSE list,1
+NITYAS.NS,Nityas Gems & Jewellery,2026-10-08,2026-10-08,43,1.0,included,data/ohlcv_daily_live/NITYAS.NS.csv,ipo-cloud calendar; symbol via NSE list,1
+MONOMARK.NS,Monomark Engineering,2026-12-09,2026-12-09,3,1.0,included,data/ohlcv_daily_live/MONOMARK.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+MATANGI.NS,Matangi Rubber,2026-12-08,2026-12-08,4,1.0,included,data/ohlcv_daily_live/MATANGI.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+SWARA.NS,Swara Baby Products,2026-12-09,2026-12-09,3,1.0,included,data/ohlcv_daily_live/SWARA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+ENCUBE.NS,Encube Ethicals,2026-12-10,2026-12-10,2,3.0,included,data/ohlcv_daily_live/ENCUBE.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+INTEGRIS.NS,Integris Medtech,2026-12-11,2026-12-11,1,14913408.0,included,data/ohlcv_daily_live/INTEGRIS.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+TMCINDIA.NS,Tmc Transformers (India),2026-12-11,2026-12-11,1,4164686.0,included,data/ohlcv_daily_live/TMCINDIA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+TRAVELPLUS.NS,Travelstack Tech,2026-12-11,2026-12-11,1,14960788.0,included,data/ohlcv_daily_live/TRAVELPLUS.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+GUJVICTORY.NS,Gujarat Victory Forging,2026-12-14,2026-12-14,2,1.0,included,data/ohlcv_daily_live/GUJVICTORY.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+MEHTAHITEC.NS,Mehta Hitech,2026-12-15,2026-12-15,1,3243726.0,included,data/ohlcv_daily_live/MEHTAHITEC.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+MILEGEARS.NS,Milestone Gears,2026-12-15,2026-12-15,1,14621516.0,included,data/ohlcv_daily_live/MILEGEARS.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+INCRDFIN.NS,InCred Holdings,2026-12-16,2026-12-16,1,55395045.0,included,data/ohlcv_daily_live/INCRDFIN.NS.csv,ipo-cloud calendar; symbol via NSE list,1
+VERITASFIN.NS,Veritas Finance,2026-12-16,2026-12-16,1,3467251.0,included,data/ohlcv_daily_live/VERITASFIN.NS.csv,ipo-cloud calendar; symbol via NSE list,1
+FIBE.NS,Social Worth Technologies,2026-12-17,2026-12-17,1,56487545.0,included,data/ohlcv_daily_live/FIBE.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+LALBABA.NS,Lalbaba Engineering,2026-12-17,2026-12-17,1,27829750.0,included,data/ohlcv_daily_live/LALBABA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+,Shreyas Fabtech,2026-12-14,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Cloud Interiors,2026-12-14,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Yogiraj Powertech,2026-12-14,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Aditya Creative Ornaments,2026-12-16,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Mother Agri Food,2026-12-15,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Sobo Films Holdings,2026-12-17,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Atomberg Technologies,2026-12-17,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,1
+,OYO,2026-12-17,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Govindah Nutrition,2026-12-17,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3
+,Transline Technologies,2026-12-17,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,3

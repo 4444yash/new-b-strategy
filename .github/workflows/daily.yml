@@ -3,7 +3,11 @@ name: daily
 
 on:
   schedule:
-    - cron: '0 14 * * 1-5'    # 19:30 IST, Monday-Friday (after NSE publishes the bhavcopy)
+    # GitHub often starts scheduled runs hours late or skips them, so run three times after the close.
+    # Repeat runs are harmless: same data -> no commit; the job ignores any bar from a session still in progress.
+    - cron: '23 11 * * 1-5'   # 16:53 IST, Monday-Friday (bhavcopy is usually out by ~16:30 IST)
+    - cron: '47 13 * * 1-5'   # 19:17 IST
+    - cron: '13 16 * * 1-5'   # 21:43 IST
     - cron: '30 4 * * 6'      # Saturday 10:00 IST: weekly run that also refreshes the risk statistics (--full)
   push:                       # redeploy when the code or the site changes (data-only bot commits do not trigger runs)
     branches: [main]
