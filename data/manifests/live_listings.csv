@@ -15,4 +15,4 @@ VERITASFIN.NS,Veritas Finance,2026-12-16,2026-12-16,1,3467251.0,included,data/oh
 FIBE.NS,Social Worth Technologies,2026-12-17,2026-12-17,1,56487545.0,included,data/ohlcv_daily_live/FIBE.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
 LALBABA.NS,Lalbaba Engineering,2026-12-17,2026-12-17,1,27829750.0,included,data/ohlcv_daily_live/LALBABA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
 ATOMBERG.NS,Atomberg Technologies,2026-12-18,2026-12-18,1,148009580.0,included,data/ohlcv_daily_live/ATOMBERG.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
-,OYO,2026-12-18,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,4
+,OYO,2026-12-18,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,5
