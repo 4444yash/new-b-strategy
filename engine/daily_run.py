@@ -28,6 +28,7 @@ from new_b_engine import (load_universe, generate_trades, generate_trade, Market
 SITE_DATA = os.path.join(ROOT, 'site', 'data')
 LIVE_DIR = os.path.join(ROOT, 'data', 'ohlcv_daily_live')
 LIVE_MAN = os.path.join(ROOT, 'data', 'manifests', 'live_listings.csv')
+OVERRIDES = os.path.join(ROOT, 'data', 'manifests', 'symbol_overrides.csv')   # hand-made: calendar name -> symbol
 CAL_DIR = os.path.join(ROOT, 'data', 'ipo_calendar')
 CAL_URL = 'https://raw.githubusercontent.com/4444yash/ipo-cloud/main/data/ipo_ml_withsme.db'
 NSE_LIST_URL = 'https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv'
@@ -262,9 +263,20 @@ def name_score(n, x):
     return r if r >= 0.85 or (same_first and r >= 0.6) else 0.0
 
 
-def map_symbol(row, nse, taken=()):
+def load_overrides():
+    if not os.path.exists(OVERRIDES):
+        return {}
+    o = pd.read_csv(OVERRIDES)
+    return dict(zip(o.name.map(norm), o.symbol.str.strip()))
+
+
+def map_symbol(row, nse, taken=(), overrides=None):
     """Calendar row -> NSE symbol, using the official list (listing date within 3 days + same company name).
-    A symbol already assigned to another listing is never reused."""
+    A symbol already assigned to another listing is never reused. data/manifests/symbol_overrides.csv wins."""
+    o = (overrides or {}).get(norm(row['name']))
+    if o:
+        hit = nse[nse.SYMBOL == o.split('.')[0]] if len(nse) else nse
+        return o, 'override', (hit['DATE OF LISTING'].iloc[0] if len(hit) else None)
     if len(nse) and pd.notna(row.listing_date):
         c = nse[((nse['DATE OF LISTING'] - row.listing_date).abs() <= pd.Timedelta(days=3)) & ~nse.SYMBOL.isin(taken)]
         if len(c):
@@ -272,6 +284,11 @@ def map_symbol(row, nse, taken=()):
             sc = c.norm.map(lambda x: name_score(n, x))
             if sc.max() > 0:
                 return c.loc[sc.idxmax(), 'SYMBOL'] + '.NS', 'NSE list', c.loc[sc.idxmax(), 'DATE OF LISTING']
+            # brand name inside the symbol, when the legal name differs (OYO -> PRISMOYO, 'Oravel Stays Limited')
+            b = n.replace(' ', '').upper()
+            hit = c[c.SYMBOL.str.contains(b, regex=False)] if len(b) >= 3 else c.iloc[0:0]
+            if len(hit) == 1:
+                return hit.SYMBOL.iloc[0] + '.NS', 'NSE list (brand in symbol)', hit['DATE OF LISTING'].iloc[0]
     try:
         import yfinance as yf
         for q in yf.Search(row['name'], max_results=8).quotes:
@@ -286,8 +303,9 @@ def add_new_listings(cal, nse):
     os.makedirs(LIVE_DIR, exist_ok=True)
     man = pd.read_csv(LIVE_MAN, parse_dates=['listed']) if os.path.exists(LIVE_MAN) else pd.DataFrame(
         columns=['symbol', 'name', 'listed', 'first_bar', 'bars', 'vol_gcd', 'status', 'daily_file', 'source', 'tries'])
-    names, syms = known_listings()
+    names, syms = known_listings(); overrides = load_overrides()
     done = set(man[man.status.isin(['included', 'excluded: SME lot-trading signature', 'review'])].name.map(norm))
+    done -= {k for k in overrides if not (man[(man.name.map(norm) == k)].status == 'included').any()}   # retry overridden rows
     today = pd.Timestamp.today().normalize()
     todo = cal[(cal.listing_date <= today) & (cal.listing_date >= BACKFILL_FROM)]
     # ipo-cloud sometimes shows a past "listing date" for an issue that has not even closed yet: ignore those rows
@@ -302,7 +320,7 @@ def add_new_listings(cal, nse):
         prev = man[man.name.map(norm) == n]
         tries = int(prev.tries.iloc[0]) + 1 if len(prev) else 1
         taken = set(man[(man.status == 'included') & (man.name.map(norm) != n)].symbol.str.split('.').str[0].str.upper())
-        sym, how, nse_date = map_symbol(r, nse, taken)
+        sym, how, nse_date = map_symbol(r, nse, taken, overrides)
         if nse_date is not None and pd.notna(nse_date):
             r = r.copy(); r['listing_date'] = nse_date          # NSE's own listing date is the reference
         rec = dict(symbol=sym or '', name=r['name'], listed=r.listing_date, first_bar='', bars=0, vol_gcd=None,
@@ -330,7 +348,7 @@ def add_new_listings(cal, nse):
                 rec.update(first_bar=d.date.iloc[0].strftime('%Y-%m-%d'), bars=len(d), vol_gcd=g)
                 if d.date.iloc[0] != r.listing_date:
                     rec['status'] = 'review' if d.date.iloc[0] < r.listing_date else 'pending: listing-day bar missing'
-                elif how != 'NSE list' and len(vols) >= 5 and g and g >= 100:   # NSE EQ/BE series is mainboard by definition
+                elif not str(how).startswith(('NSE list', 'override')) and len(vols) >= 5 and g and g >= 100:   # NSE EQ/BE series is mainboard by definition
                     rec['status'] = 'excluded: SME lot-trading signature'
                 else:
                     rec['status'] = 'included'
@@ -738,7 +756,8 @@ def telegram(summary, orders):
     else:
         lines.append('All 6 slots full: no new buy orders.')
     for x in orders['protect']:
-        lines.append(f"Hold {x['name']}: sell if a close is below {x['exit_line']:.2f}")
+        lines.append(f"Hold {x['name']}: stop-loss order at {x['hard_stop']:.2f}; sell next open if a close is below {x['trail']:.2f}"
+                     if x['trail'] > x['hard_stop'] else f"Hold {x['name']}: keep the stop-loss order at {x['hard_stop']:.2f}")
     try:
         requests.post(f'https://api.telegram.org/bot{tok}/sendMessage', data=dict(chat_id=chat, text='\n'.join(lines)), timeout=30)
         log('ok', 'Telegram message sent')

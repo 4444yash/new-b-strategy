@@ -273,7 +273,7 @@ function posCards(P, prefix) {
     return `<div class="card"><div class="pos-head"><span class="big">${esc(p.name)}</span><span class="muted">${esc(tick(p.symbol))} · listed ${dt(p.listed)}</span>
       <span class="big">${pct(p.gain)}</span></div>
       <div class="facts"><span>Bought <b>${dt(p.entry)}</b> at <b>${px(p.entry_px)}</b></span><span>Last close <b>${px(p.last)}</b></span>
-      <span>Held <b>${p.days_held}</b> days</span><span>Sell if it closes below <b>${px(p.exit_line)}</b></span><span>Room left <b>${pct(p.room_pct)}</b></span></div>
+      <span>Held <b>${p.days_held}</b> days</span><span>Stop-loss order <b>${px(p.hard_stop)}</b></span>${p.trail > p.hard_stop ? `<span>Sell if it closes below <b>${px(p.trail)}</b></span>` : ''}<span>Room left <b>${pct(p.room_pct)}</b></span></div>
       <div class="chart-head"><div></div><div class="chart-tools"><button class="btn" data-tbl="${id}">Table</button></div></div>
       <div id="card-${id}"><div class="chart" id="${id}"></div><div class="chart-table" id="${id}-tbl"></div></div></div>`; }).join('');
 }
