@@ -685,7 +685,9 @@ def build(data, T, mkt, daily, L, cal, review, man, sources, bad_prices, full):
 
     # ---- scorecard: live (forward) trades vs backtest expectations
     hist = [x for x in sig if not x['live'] and x['exit_type'] != 'open']
-    live = [x for x in sig if x['live']]
+    # 'Taken?' on the live page = did YOUR live account take it (the backtest model's slots are a separate book)
+    live_taken = set(LL.symbol) if LL is not None and len(LL) else set()
+    live = [dict(x, taken=x['symbol'] in live_taken) for x in sig if x['live']]
     exp = {k: sum(1 for x in hist if x['exit_type'] == k) / len(hist) * 100 for k in ['stop', 'trail_loss', 'trail_profit']}
     lc = [x for x in live if x['exit_type'] != 'open']
     eq_live = dL.equity if dL is not None else e.iloc[0:0]
