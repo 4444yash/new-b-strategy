@@ -18,3 +18,7 @@ ATOMBERG.NS,Atomberg Technologies,2026-12-18,2026-12-18,1,148009580.0,included,d
 PRISMOYO.NS,OYO,2026-12-18,2026-12-18,4,2.0,included,data/ohlcv_daily_live/PRISMOYO.NS.csv,ipo-cloud calendar; symbol via override; prices from NSE bhavcopy,11
 SVATANTRA.NS,Svatantra Microfin,2026-12-23,2026-12-23,1,105916269.0,included,data/ohlcv_daily_live/SVATANTRA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
 SILLVERTON.NS,Sillverton Industries,2026-12-23,2026-12-23,1,55254635.0,included,data/ohlcv_daily_live/SILLVERTON.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+APPLCONTNR.NS,Appl Containers,2026-12-24,2026-12-24,1,5855303.0,included,data/ohlcv_daily_live/APPLCONTNR.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+HOTELPOLO.NS,Hotel Polo Towers,2026-12-24,2026-12-24,1,4678118.0,included,data/ohlcv_daily_live/HOTELPOLO.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+CARLINDIA.NS,Carlsberg India,2026-12-24,2026-12-24,1,73231917.0,included,data/ohlcv_daily_live/CARLINDIA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+UJINPHARMA.NS,Ujin Pharma,2026-12-24,2026-12-24,1,39830185.0,included,data/ohlcv_daily_live/UJINPHARMA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
