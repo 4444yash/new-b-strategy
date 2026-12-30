@@ -24,3 +24,6 @@ CARLINDIA.NS,Carlsberg India,2026-12-24,2026-12-24,1,73231917.0,included,data/oh
 UJINPHARMA.NS,Ujin Pharma,2026-12-24,2026-12-24,1,39830185.0,included,data/ohlcv_daily_live/UJINPHARMA.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
 ANJALILAB.NS,Anjali Labtech,2026-12-28,2026-12-28,1,23789887.0,included,data/ohlcv_daily_live/ANJALILAB.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
 ,NSE,2026-09-24,,0,,pending: no symbol yet,,ipo-cloud calendar; symbol via None,1
+KBUILD.NS,Krishna Buildspace,2026-12-30,2026-12-30,1,2936429.0,included,data/ohlcv_daily_live/KBUILD.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+SDE.NS,Sagar Defence Engineering,2026-12-30,2026-12-30,1,100379349.0,included,data/ohlcv_daily_live/SDE.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
+SUPREET.NS,Supreet Chemicals,2026-12-30,2026-12-30,1,30223501.0,included,data/ohlcv_daily_live/SUPREET.NS.csv,ipo-cloud calendar; symbol via NSE list; prices from NSE bhavcopy,1
